@@ -45,8 +45,10 @@ jobs:
           assert len(export_lm_eval_docs(root / "harbor_tasks_public_30")) == 30
           print("CI_PUBLIC_GATES_PASS: 30 Harbor tasks, 0 sealed leaks, 0 slop tells, adapters OK")
           PY
-      - name: Run synthetic forge AST and naming gates
-        run: pytest -v synthetic_forge/tests/test_synthetic_forge_gates.py -k "ast or naming"
+      - name: Run container isolation and synthetic forge AST/naming gates
+        run: |
+          pytest -v tests/test_container_isolation_audit_gate.py
+          pytest -v synthetic_forge/tests/test_synthetic_forge_gates.py -k "ast or naming"
       - name: Check external links with lychee
         uses: lycheeverse/lychee-action@v2
         with:

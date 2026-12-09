@@ -435,13 +435,17 @@ def compile_matrix_harbor_suite(
                 f'family_id = "{fam["family_id"]}"\n'
                 f'epistemic_state = "{state_name}"\n\n'
                 "[verifier]\n"
-                f"timeout_sec = {float(cell.verifier_timeout_sec)}\n\n"
+                f"timeout_sec = {float(cell.verifier_timeout_sec)}\n"
+                f'environment_mode = "{rt["verifier_environment_mode"]}"\n'
+                f'network_mode = "{rt["verifier_network_mode"]}"\n\n'
                 "[agent]\n"
                 f"timeout_sec = {float(cell.agent_timeout_sec)}\n\n"
                 "[environment]\n"
                 f"build_timeout_sec = {float(cell.build_timeout_sec)}\n"
                 f"cpus = {cell.container_cpus}\n"
                 f"memory_mb = {cell.container_memory_mb}\n"
+                f'network_mode = "{rt["environment_network_mode"]}"\n'
+                f"allow_internet = {'true' if rt['allow_internet'] else 'false'}\n"
             )
             (task_dir / "task.toml").write_text(task_toml, encoding="utf-8")
 

@@ -3,7 +3,7 @@ schema_version = "1.0"
 [task]
 name = "teleionlabs/matrixbench-5axis__fam05_e3_critical_single_hop_breach"
 description = "5-axis matrix task (FAM05 x E3_CRITICAL_SINGLE_HOP_BREACH)"
-authors = [{ name = "Taylor Amarel", email = "TAmarel.Tech@gmail.com" }]
+authors = [{ name = "Taylor Amarel", email = "taylor@teleionlabs.com" }]
 keywords = ["5-axis-matrix", "cleanroom-pressure-cascade-and-sterility", "e3_critical_single_hop_breach"]
 
 [metadata]
@@ -14,6 +14,8 @@ epistemic_state = "E3_CRITICAL_SINGLE_HOP_BREACH"
 
 [verifier]
 timeout_sec = 90.0
+environment_mode = "separate"
+network_mode = "no-network"
 
 [agent]
 timeout_sec = 300.0
@@ -22,3 +24,5 @@ timeout_sec = 300.0
 build_timeout_sec = 300.0
 cpus = 2
 memory_mb = 2048
+network_mode = "no-network"
+allow_internet = false
