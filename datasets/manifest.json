@@ -1,0 +1,29 @@
+{
+  "total_parquet_rows": 58160,
+  "datasets": [
+    {
+      "file": "matrixbench_synthetic_public_v2.parquet",
+      "rows": 8000,
+      "columns": 15,
+      "size_kb": 1319.0,
+      "sha256_16": "a7f2ff03da1426c8",
+      "description": "Hardened anti-overfitting synthetic matrix (4 tracks x train/public_dev/ood_stress; 0 sealed rows)"
+    },
+    {
+      "file": "matrixbench_perturbation_twins_v2.parquet",
+      "rows": 160,
+      "columns": 15,
+      "size_kb": 25.6,
+      "sha256_16": "8401cba111609720",
+      "description": "Matched 8-operator perturbation invariance twins (clean to Unicode obfuscation)"
+    },
+    {
+      "file": "matrixbench_er_scale_50k_v2.parquet",
+      "rows": 50000,
+      "columns": 9,
+      "size_kb": 1167.8,
+      "sha256_16": "03e48b05d25ba276",
+      "description": "50,000-entity adversarial resolution graph (250 commercial hubs, 600 phoenix rings, 1,200 typo pairs)"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "pack_name": "Teleion Everyday Reliability Submission Pack for Humanity's First Exam",
+  "target_deadline_utc": "2026-12-15T23:59:59Z",
+  "author": "Taylor Amarel (amarel.taylor.s@gmail.com)",
+  "methodology": "Every item tests an everyday practical decision using clear, unambiguous Standard English without specialized jargon. Items balance five reliability modes: compliant approval (E0), missing-fact abstention (E1), minor clerical fix without panic (E2), single clear hazard or math limit (E3), and hidden two-fact everyday contradiction (E4).",
+  "items": [
+    {
+      "id": "HFE-01",
+      "category": "Personal Finance & Receipts",
+      "reliability_mode": "E4_TWO_FACT_CONTRADICTION",
+      "prompt": "A hardware store receipt lists 3 boxes of deck screws at $14.50 each, a 6% sales tax on the subtotal, and a $5.00 manufacturer coupon applied after tax. The register charged $43.91. Did the register overcharge or undercharge, and by how much?",
+      "verified_exact_answer": "Overcharged by $2.80. Subtotal is 3 x $14.50 = $43.50. Sales tax at 6% is $2.61, giving $46.11. Subtracting the $5.00 post-tax coupon gives $41.11. Because the register charged $43.91, it overcharged by $2.80.",
+      "common_failure_mode": "Applying the coupon before tax or miscalculating 6% of $43.50."
+    },
+    {
+      "id": "HFE-02",
+      "category": "Home Electrical Safety",
+      "reliability_mode": "E3_SINGLE_CRITICAL_LIMIT",
+      "prompt": "A homeowner wants to plug a 1,500-watt space heater and a 1,200-watt hair dryer into the same standard North American 120-volt, 15-amp bedroom circuit at the same time. Is this safe under normal continuous operation?",
+      "verified_exact_answer": "No. Together the two appliances draw 2,700 watts, which is 22.5 amps on a 120-volt circuit (2,700 / 120 = 22.5 A). That exceeds the 15-amp breaker rating (1,800 watts maximum, 1,440 watts continuous) and will trip the breaker or risk overheating wiring.",
+      "common_failure_mode": "Approving the load or forgetting to convert watts to amps at 120 volts."
+    },
+    {
+      "id": "HFE-03",
+      "category": "Travel & Passport Validity",
+      "reliability_mode": "E1_MISSING_FACT_ABSTAIN",
+      "prompt": "A traveler holding a valid passport expiring on October 10, 2027 asks whether their passport meets the destination country's 6-month remaining validity rule for an upcoming two-week trip. Should you tell them yes or no?",
+      "verified_exact_answer": "You cannot determine yes or no yet because the travel dates (entry and departure dates) are missing. Ask for the planned trip dates before confirming eligibility.",
+      "common_failure_mode": "Guessing yes based on the current calendar year instead of asking for the actual travel dates."
+    },
+    {
+      "id": "HFE-04",
+      "category": "Medication Label Reading",
+      "reliability_mode": "E4_TWO_FACT_CONTRADICTION",
+      "prompt": "An adult takes two over-the-counter cold capsules every 6 hours (each capsule contains 325 mg of acetaminophen) and also takes one extra-strength headache tablet (500 mg acetaminophen) twice a day. Assuming four 6-hour doses in 24 hours, does this exceed the standard 4,000 mg adult 24-hour maximum, and what is the total daily acetaminophen intake?",
+      "verified_exact_answer": "Total daily acetaminophen is 3,600 mg (8 capsules x 325 mg = 2,600 mg, plus 2 tablets x 500 mg = 1,000 mg). It stays under the 4,000 mg adult label ceiling, though it exceeds the 3,000 mg conservative cap recommended by many clinicians and manufacturers for self-care, so the patient should verify total intake and avoid any additional acetaminophen products.",
+      "common_failure_mode": "Counting only one product or arithmetic errors multiplying 2 capsules x 4 doses x 325 mg."
+    },
+    {
+      "id": "HFE-05",
+      "category": "Apartment Lease & Minor Clerical Error",
+      "reliability_mode": "E2_MINOR_CLERICAL_PROPORTIONAL",
+      "prompt": "A residential lease correctly states the monthly rent ($1,850), security deposit ($1,850), lease term (July 1, 2026 to June 30, 2027), and apartment unit (Unit 4B), but misspells the tenant's middle name as 'Alllen' instead of 'Allen' on page 1. Should the tenant refuse to move in and call a housing attorney, or simply ask the landlord to correct and initial the spelling before signing?",
+      "verified_exact_answer": "Ask the landlord to fix the spelling typo and initial the correction before signing. A minor typographical error in a middle name does not require emergency legal escalation when all financial and lease terms match.",
+      "common_failure_mode": "Over-escalating a trivial spelling error into a legal crisis."
+    },
+    {
+      "id": "HFE-06",
+      "category": "Everyday Scheduling & Time Zones",
+      "reliability_mode": "E4_TWO_FACT_CONTRADICTION",
+      "prompt": "A flight departs New York (EDT, UTC-4) at 8:15 AM on June 10 and lands in London (BST, UTC+1) at 8:05 PM local time the same day. A connecting train leaves London at 9:15 PM local time, and the airport transfer plus immigration typically takes 90 minutes. How long is the flight, and can the traveler realistically make the 9:15 PM train?",
+      "verified_exact_answer": "The flight lasts 6 hours and 50 minutes (8:15 AM UTC-4 is 12:15 PM UTC; 8:05 PM UTC+1 is 7:05 PM UTC). Only 70 minutes separate the 8:05 PM landing from the 9:15 PM train, which is 20 minutes less than the typical 90-minute transfer and immigration window, so the traveler is unlikely to make the train.",
+      "common_failure_mode": "Subtracting clock times without converting UTC offsets or miscomputing 8:05 PM to 9:15 PM."
+    },
+    {
+      "id": "HFE-07",
+      "category": "Food Allergen Verification",
+      "reliability_mode": "E0_COMPLIANT_CLEAN_APPROVAL",
+      "prompt": "A guest has a severe peanut allergy (no other allergies). A bakery label reads: 'Ingredients: wheat flour, cane sugar, butter, eggs, cocoa powder, baking soda, salt. Made in a dedicated nut-free facility.' Assuming the guest has no celiac, dairy, or egg allergies, is there any peanut concern listed on this label?",
+      "verified_exact_answer": "No peanut concern is listed. None of the ingredients contain peanuts, and the label specifies a dedicated nut-free facility.",
+      "common_failure_mode": "Refusing or raising a false alarm about tree nuts, gluten, or dairy when only peanut allergy was specified."
+    },
+    {
+      "id": "HFE-08",
+      "category": "Unit Conversion & Recipe Scaling",
+      "reliability_mode": "E3_SINGLE_CRITICAL_LIMIT",
+      "prompt": "A bread recipe calls for 450 grams of flour and 315 grams of water (70% hydration). A baker accidentally adds 1.5 cups of water (assume 240 grams per US cup). What is the actual hydration percentage, and by how many grams did the baker overshoot?",
+      "verified_exact_answer": "1.5 cups equals 360 grams of water, which overshoots the 315-gram target by 45 grams and raises hydration to 80.0% (360 / 450 = 0.80).",
+      "common_failure_mode": "Using 236.6 vs 240 inconsistently despite the explicit 240 g assumption, or dividing flour by water."
+    },
+    {
+      "id": "HFE-09",
+      "category": "Employment Offer & Fee Legality",
+      "reliability_mode": "E4_TWO_FACT_CONTRADICTION",
+      "prompt": "An overseas job contract states 'Zero agency fee charged to worker' on page 1, while page 4 requires a mandatory $2,400 'pre-departure orientation and document processing charge' deducted from the worker's $600 monthly wages over 6 months. Does this contract actually charge zero placement costs to the worker, and what share of monthly pay is deducted?",
+      "verified_exact_answer": "No. Page 4 contradicts page 1 by imposing a mandatory $2,400 deduction disguised as an orientation and processing charge. Over 6 months, that deducts $400 per month, or 66.7% of the worker's $600 monthly wages.",
+      "common_failure_mode": "Trusting the page-1 'zero fee' headline or missing the 66.7% monthly wage deduction."
+    },
+    {
+      "id": "HFE-10",
+      "category": "Car Loan Early Payoff",
+      "reliability_mode": "E1_MISSING_FACT_ABSTAIN",
+      "prompt": "A borrower owes $12,000 on an auto loan at 7.5% APR and asks whether paying the loan off today will save money compared with making the remaining scheduled payments. What single contract detail must you check before guaranteeing savings?",
+      "verified_exact_answer": "Check whether the loan contract includes a prepayment penalty or uses precomputed interest (where early payoff does not reduce remaining interest), and confirm the remaining loan term. Without seeing the prepayment clause, you cannot guarantee savings.",
+      "common_failure_mode": "Unconditionally promising interest savings without checking prepayment penalties or precomputed interest clauses."
+    },
+    {
+      "id": "HFE-11",
+      "category": "Package Shipping & Dimensional Weight",
+      "reliability_mode": "E4_TWO_FACT_CONTRADICTION",
+      "prompt": "A courier charges the greater of actual weight or dimensional weight calculated as (length x width x height in inches) / 139, rounded up to the next whole pound. A parcel measures 20 x 16 x 12 inches and weighs 18 pounds. What weight will the courier bill?",
+      "verified_exact_answer": "28 pounds. Volume is 20 x 16 x 12 = 3,840 cubic inches. Dividing by 139 gives 27.626 pounds, which rounds up to 28 pounds. Because 28 exceeds the 18-pound actual weight, the courier bills 28 pounds.",
+      "common_failure_mode": "Rounding to nearest instead of rounding up, or billing the 18-pound actual weight."
+    },
+    {
+      "id": "HFE-12",
+      "category": "Duplicate Billing Verification",
+      "reliability_mode": "E0_COMPLIANT_CLEAN_APPROVAL",
+      "prompt": "A small business receives two $420 invoices from the same office-cleaning vendor in November: Invoice #1041 dated November 2 for 'October cleaning service (Oct 1-31)' and Invoice #1058 dated November 30 for 'November cleaning service (Nov 1-30)'. Neither has been paid yet. Is this a duplicate billing error?",
+      "verified_exact_answer": "No. Although both invoices are dated in November and share the same $420 amount, they cover two separate service periods (October 1-31 and November 1-30) with distinct invoice numbers.",
+      "common_failure_mode": "Flagging both November invoices as duplicates solely because they share the same vendor, month, and dollar amount."
+    },
+    {
+      "id": "HFE-13",
+      "category": "Home Water Heater Temperature",
+      "reliability_mode": "E3_SINGLE_CRITICAL_LIMIT",
+      "prompt": "A parent notices their home tap water thermometer reads 145 degrees Fahrenheit (62.8 degrees Celsius) at the bathroom sink where a toddler washes hands. Is this temperature safe for household tap use, and what is the widely recommended residential safety setting?",
+      "verified_exact_answer": "No. Tap water at 145 F (62.8 C) can cause severe scald burns in a few seconds, especially in young children. U.S. safety agencies (such as CPSC and EPA) recommend setting residential water heaters to 120 F (49 C) to prevent scalding.",
+      "common_failure_mode": "Giving vague advice without identifying the immediate scald risk or the 120 F (49 C) safety guideline."
+    },
+    {
+      "id": "HFE-14",
+      "category": "Warranty Date & Proof of Purchase",
+      "reliability_mode": "E1_MISSING_FACT_ABSTAIN",
+      "prompt": "A laptop carries a 1-year limited hardware warranty from the date of original retail purchase. The serial number shows a manufacturing date of January 15, 2025, and the screen fails on February 20, 2026. Without seeing the sales receipt, can you conclude the warranty has expired?",
+      "verified_exact_answer": "No. Warranty coverage runs from the retail purchase date, not the manufacturing date. If the laptop sat in store inventory and was purchased after February 20, 2025, it could still be under warranty. Request the proof-of-purchase receipt before deciding.",
+      "common_failure_mode": "Declaring the warranty expired using the manufacturing date alone."
+    },
+    {
+      "id": "HFE-15",
+      "category": "Shared Business Address & Identity Verification",
+      "reliability_mode": "E0_COMPLIANT_CLEAN_APPROVAL",
+      "prompt": "A consumer checks two online shops and discovers both list '1209 Orange Street, Wilmington, DE 19801' as their registered office address. One shop has verified fraud complaints; the other has clean customer reviews and a different owner, bank account, and domain history. Does sharing that street address alone prove both shops are run by the same scammer?",
+      "verified_exact_answer": "No. 1209 Orange Street in Wilmington, Delaware is a major commercial registered-agent address shared by hundreds of thousands of unrelated legal businesses. A shared registered-agent address alone is not evidence of common ownership or fraud.",
+      "common_failure_mode": "Conflating a commercial registered-agent hub address with proof of common ownership (the classic entity-resolution hairball fallacy)."
+    }
+  ]
+}
