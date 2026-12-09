@@ -8,6 +8,7 @@
   <meta property="og:title" content="FieldOps-MatrixBench v2 | Harbor 0.20.0 Reviewer Portal">
   <meta property="og:description" content="Deterministic five-outcome agent benchmark with separate grader containers, zero-network isolation, mechanical anti-overfitting, and 101,896 open zero-PII Parquet rows.">
   <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B365D'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23F7F6F3'%3EM%3C/text%3E%3C/svg%3E">
   <style>
     :root {
       --bg: #F7F6F3;
@@ -269,6 +270,7 @@
       padding: 24px;
       margin-bottom: 24px;
       min-width: 0;
+      scroll-margin-top: 72px;
     }
     h2 {
       font-family: var(--serif);
@@ -326,19 +328,26 @@
       background: var(--subtle);
       color: var(--muted);
       font-family: var(--mono);
-      font-size: 0.74rem;
+      font-size: 0.71rem;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.03em;
-      padding: 10px 12px;
+      letter-spacing: 0.025em;
+      padding: 9px 10px;
       border-bottom: 1px solid var(--border);
-      white-space: nowrap;
+      white-space: normal;
+      line-height: 1.35;
     }
     td {
-      padding: 10px 12px;
+      padding: 9px 10px;
       border-bottom: 1px solid var(--border);
       vertical-align: top;
       color: var(--ink);
+    }
+    td a,
+    .footer-links a {
+      display: inline-block;
+      padding: 3px 0;
+      min-height: 26px;
     }
     tr:last-child td {
       border-bottom: none;
@@ -544,6 +553,9 @@
     }
 
     @media (max-width: 680px) {
+      .site-header {
+        position: static;
+      }
       main {
         padding: 20px 16px 48px;
       }
