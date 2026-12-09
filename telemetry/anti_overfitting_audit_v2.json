@@ -1,0 +1,69 @@
+{
+  "audit_utc": "2026-12-09T03:20:48.281940+00:00",
+  "total_records_audited": 10160,
+  "disjoint_entity_leakage_count": 0,
+  "split_entity_counts": {
+    "ood_stress": 35,
+    "public_dev": 28,
+    "sealed_private_holdout": 25,
+    "train": 41
+  },
+  "normalized_entropy_by_split": {
+    "train": 1.0,
+    "public_dev": 1.0,
+    "ood_stress": 1.0,
+    "sealed_private_holdout": 1.0
+  },
+  "shortcut_attacker_tfidf": {
+    "public_dev_accuracy": 0.2795,
+    "ood_stress_accuracy": 0.2535,
+    "ood_max_allowed": 0.55,
+    "per_track_ood_accuracy": {
+      "TRK01": 0.22,
+      "TRK02": 0.202,
+      "TRK03": 0.428,
+      "TRK04": 0.544
+    }
+  },
+  "adversarial_validation_auc": {
+    "public_dev_vs_ood_stress": {
+      "roc_auc": 1.0,
+      "top_shift_terms": [
+        "dev",
+        "ood",
+        "bar",
+        "mm",
+        "o1",
+        "d1",
+        "o2",
+        "rt ood"
+      ]
+    },
+    "canonical_p0_vs_adversarial_p3_p7": {
+      "roc_auc": 1.0,
+      "top_shift_terms": [
+        "verify",
+        "exp",
+        "structural",
+        "cal",
+        "sign off",
+        "off",
+        "sign",
+        "rules"
+      ]
+    }
+  },
+  "perturbation_invariance": {
+    "matched_twin_groups": 20,
+    "invariance_failures": 0
+  },
+  "pii_hits": 0,
+  "gates": {
+    "disjoint_split_leakage_zero": true,
+    "entropy_balance_verified": true,
+    "shortcut_immunity_verified": true,
+    "perturbation_invariance_verified": true,
+    "zero_pii_verified": true
+  },
+  "all_gates_passed": true
+}

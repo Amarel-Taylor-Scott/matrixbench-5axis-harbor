@@ -1,0 +1,76 @@
+{
+  "grid_id": "universal-5axis-matrix-benchmark-grid-v1",
+  "generation": 1,
+  "parameters": {
+    "agent_timeout_sec": { "kind": "integer_range", "low": 120, "high": 900, "default": 300 },
+    "verifier_timeout_sec": { "kind": "integer_range", "low": 30, "high": 300, "default": 90 },
+    "build_timeout_sec": { "kind": "integer_range", "low": 60, "high": 900, "default": 300 },
+    "container_cpus": { "kind": "integer_range", "low": 1, "high": 8, "default": 2 },
+    "container_memory_mb": { "kind": "integer_range", "low": 1024, "high": 8192, "default": 2048 },
+    "decimal_precision": { "kind": "integer_range", "low": 2, "high": 8, "default": 4 },
+    "dxf_distractor_entity_count": { "kind": "integer_range", "low": 20, "high": 200, "default": 58 },
+    "csv_distractor_row_count": { "kind": "integer_range", "low": 5, "high": 100, "default": 16 },
+    "pdf_page_count_min": { "kind": "integer_range", "low": 2, "high": 10, "default": 3 }
+  },
+  "epistemic_states": [
+    "E0_CLEAR_COMPLIANT",
+    "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+    "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+    "E3_CRITICAL_SINGLE_HOP_BREACH",
+    "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED"
+  ],
+  "state_to_expected_verdict": {
+    "E0_CLEAR_COMPLIANT": "PASS_QUORUM_RELEASE_APPROVED",
+    "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+    "E2_MINOR_NONCONFORMANCE_REMEDIABLE": "ISSUE_MINOR_NCR_REMEDIATE",
+    "E3_CRITICAL_SINGLE_HOP_BREACH": "STOP_WORK_SUPERVISOR_VETO",
+    "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": "STOP_WORK_SUPERVISOR_VETO"
+  },
+  "runtime": {
+    "organization_slug": "teleionlabs",
+    "benchmark_slug": "matrixbench-5axis",
+    "author_name": "Taylor Amarel",
+    "author_email": "TAmarel.Tech@gmail.com",
+    "base_docker_image": "python:3.12-slim",
+    "workdir": "/app",
+    "output_relpath": "output/matrix_verdict.json",
+    "reward_txt_path": "/logs/verifier/reward.txt",
+    "rewards_json_path": "/logs/verifier/rewards.json",
+    "canary_prefix": "TELEION_MATRIXBENCH_CANARY_DO_NOT_TRAIN_2026_",
+    "json_indent": 2,
+    "hash_prefix_len": 16,
+    "pdf_margin_pt": 54,
+    "pdf_title_font_pt": 13,
+    "pdf_body_font_pt": 10,
+    "pdf_line_leading_pt": 14,
+    "pdf_wrap_chars": 88,
+    "dxf_grid_step": 5.0,
+    "http_ok_code": 200,
+    "link_audit_timeout_sec": 15,
+    "link_audit_read_bytes": 2048,
+    "link_audit_workers": 8
+  },
+  "pii_forbidden_patterns": [
+    "\\b\\d{3}-\\d{2}-\\d{4}\\b",
+    "\\b(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14})\\b"
+  ],
+  "domain_coupled_symbol_blocklist": [
+    "real_estate",
+    "mortgage",
+    "hospitality",
+    "ecommerce",
+    "fintech",
+    "healthcare",
+    "parcel_permits",
+    "subsea",
+    "cryogenic",
+    "trafficking"
+  ],
+  "grid_ledger": [
+    {
+      "cell_id": "matrix-gen1-5state-d3",
+      "state": "verified",
+      "regime": "hardened_multifile_pdf_dxf_harbor_v1"
+    }
+  ]
+}

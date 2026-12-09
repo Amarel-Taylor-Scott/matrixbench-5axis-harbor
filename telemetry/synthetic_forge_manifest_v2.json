@@ -1,0 +1,77 @@
+{
+  "grid_id": "universal-synthetic-matrix-forge-grid-v2",
+  "generated_utc": "2026-12-09T03:20:43.254068+00:00",
+  "public_record_count": 8000,
+  "sealed_holdout_count": 2000,
+  "perturbation_twin_count": 160,
+  "total_records_forged": 10160,
+  "public_parquet_path": "/run/media/username/New Volume/teleion_matrixbench_synthetic/matrixbench_synthetic_public_v2.parquet",
+  "public_parquet_sha256": "a7f2ff03da1426c8a32f7bfb27287eb28e151555a7a9b875a9954a95445762a2",
+  "public_parquet_bytes": 1350663,
+  "twins_parquet_path": "/run/media/username/New Volume/teleion_matrixbench_synthetic/matrixbench_perturbation_twins_v2.parquet",
+  "twins_parquet_sha256": "8401cba1116097202f60fff6645505fdb529cd394ea10683becdf7cb302ed998",
+  "duckdb_path": "/run/media/username/New Volume/teleion_matrixbench_synthetic/matrixbench_synthetic_v2.duckdb",
+  "sealed_parquet_sha256": "3c3ff09f8e2374b8d78a93b33c20f840ada1e8b5bc2ca2b8c804950bf110b2c7",
+  "breakdown": [
+    {
+      "track_id": "TRK01",
+      "split": "ood_stress",
+      "count": 500
+    },
+    {
+      "track_id": "TRK01",
+      "split": "public_dev",
+      "count": 500
+    },
+    {
+      "track_id": "TRK01",
+      "split": "train",
+      "count": 1000
+    },
+    {
+      "track_id": "TRK02",
+      "split": "ood_stress",
+      "count": 500
+    },
+    {
+      "track_id": "TRK02",
+      "split": "public_dev",
+      "count": 500
+    },
+    {
+      "track_id": "TRK02",
+      "split": "train",
+      "count": 1000
+    },
+    {
+      "track_id": "TRK03",
+      "split": "ood_stress",
+      "count": 500
+    },
+    {
+      "track_id": "TRK03",
+      "split": "public_dev",
+      "count": 500
+    },
+    {
+      "track_id": "TRK03",
+      "split": "train",
+      "count": 1000
+    },
+    {
+      "track_id": "TRK04",
+      "split": "ood_stress",
+      "count": 500
+    },
+    {
+      "track_id": "TRK04",
+      "split": "public_dev",
+      "count": 500
+    },
+    {
+      "track_id": "TRK04",
+      "split": "train",
+      "count": 1000
+    }
+  ]
+}

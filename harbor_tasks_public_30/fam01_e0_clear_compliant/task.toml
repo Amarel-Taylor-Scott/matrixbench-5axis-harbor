@@ -1,0 +1,24 @@
+schema_version = "1.0"
+
+[task]
+name = "teleionlabs/matrixbench-5axis__fam01_e0_clear_compliant"
+description = "5-axis matrix task (FAM01 x E0_CLEAR_COMPLIANT)"
+authors = [{ name = "Taylor Amarel", email = "TAmarel.Tech@gmail.com" }]
+keywords = ["5-axis-matrix", "spatial-cad-and-governance", "e0_clear_compliant"]
+
+[metadata]
+difficulty = "hard"
+category = "spatial-cad-and-governance"
+family_id = "FAM01"
+epistemic_state = "E0_CLEAR_COMPLIANT"
+
+[verifier]
+timeout_sec = 90.0
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048

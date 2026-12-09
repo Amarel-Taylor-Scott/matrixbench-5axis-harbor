@@ -1,0 +1,185 @@
+{
+  "timestamp_utc": "2026-12-09T04:00:08.699375+00:00",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "seeds": 10,
+  "epochs": 120,
+  "elapsed_s": 350.59,
+  "train_id_vocab": [
+    0,
+    32
+  ],
+  "ood_clean_id_vocab": [
+    32,
+    64
+  ],
+  "ood_adversarial_id_vocab": [
+    48,
+    80
+  ],
+  "arms": {
+    "StaticMLP_1Pass": {
+      "params": 25733,
+      "ood_clean_acc": {
+        "mean": 0.9167,
+        "std": 0.0116,
+        "min": 0.8925,
+        "max": 0.931
+      },
+      "ood_adversarial_acc": {
+        "mean": 0.2,
+        "std": 0.0,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "ood_adv_e4_3hop_acc": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "ood_adv_e0_false_alarm": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "ood_adv_ece": {
+        "mean": 0.7995,
+        "std": 0.0005,
+        "min": 0.7985,
+        "max": 0.7999
+      },
+      "mean_adaptive_passes": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "StaticTransformer_1Pass": {
+      "params": 34373,
+      "ood_clean_acc": {
+        "mean": 0.9919,
+        "std": 0.0072,
+        "min": 0.9795,
+        "max": 0.9995
+      },
+      "ood_adversarial_acc": {
+        "mean": 0.3328,
+        "std": 0.0922,
+        "min": 0.208,
+        "max": 0.4945
+      },
+      "ood_adv_e4_3hop_acc": {
+        "mean": 0.9808,
+        "std": 0.0609,
+        "min": 0.8075,
+        "max": 1.0
+      },
+      "ood_adv_e0_false_alarm": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "ood_adv_ece": {
+        "mean": 0.6073,
+        "std": 0.1283,
+        "min": 0.4069,
+        "max": 0.7567
+      },
+      "mean_adaptive_passes": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "RecursivePACER_NoReRead": {
+      "params": 56074,
+      "ood_clean_acc": {
+        "mean": 0.9962,
+        "std": 0.0028,
+        "min": 0.99,
+        "max": 0.999
+      },
+      "ood_adversarial_acc": {
+        "mean": 0.2566,
+        "std": 0.0741,
+        "min": 0.2,
+        "max": 0.394
+      },
+      "ood_adv_e4_3hop_acc": {
+        "mean": 0.8797,
+        "std": 0.3135,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "ood_adv_e0_false_alarm": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "ood_adv_ece": {
+        "mean": 0.7048,
+        "std": 0.0887,
+        "min": 0.5627,
+        "max": 0.7963
+      },
+      "mean_adaptive_passes": {
+        "mean": 2.7085,
+        "std": 0.8169,
+        "min": 1.3161,
+        "max": 3.7376
+      }
+    },
+    "RecursivePACER_MoE_Full": {
+      "params": 56074,
+      "ood_clean_acc": {
+        "mean": 0.99,
+        "std": 0.0187,
+        "min": 0.937,
+        "max": 0.998
+      },
+      "ood_adversarial_acc": {
+        "mean": 0.219,
+        "std": 0.0283,
+        "min": 0.2,
+        "max": 0.2785
+      },
+      "ood_adv_e4_3hop_acc": {
+        "mean": 0.8193,
+        "std": 0.3808,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "ood_adv_e0_false_alarm": {
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "ood_adv_ece": {
+        "mean": 0.7149,
+        "std": 0.0602,
+        "min": 0.6301,
+        "max": 0.8
+      },
+      "mean_adaptive_passes": {
+        "mean": 2.7327,
+        "std": 0.8372,
+        "min": 1.6892,
+        "max": 3.8725
+      }
+    }
+  },
+  "paired_deltas_ood_adversarial_pp": {
+    "pacer_full_vs_static_mlp": 1.9,
+    "pacer_full_vs_static_transformer": -11.38,
+    "pacer_full_vs_no_reread_ablation": -3.75,
+    "pacer_full_beats_transformer_seeds": "1/10",
+    "pacer_full_beats_mlp_seeds": "8/10"
+  }
+}

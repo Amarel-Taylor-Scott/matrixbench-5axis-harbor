@@ -1,0 +1,24 @@
+schema_version = "1.0"
+
+[task]
+name = "teleionlabs/matrixbench-5axis__fam02_e1_ambiguous_insufficient_evidence"
+description = "5-axis matrix task (FAM02 x E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE)"
+authors = [{ name = "Taylor Amarel", email = "TAmarel.Tech@gmail.com" }]
+keywords = ["5-axis-matrix", "thermal-pressure-and-loto-safety", "e1_ambiguous_insufficient_evidence"]
+
+[metadata]
+difficulty = "hard"
+category = "thermal-pressure-and-loto-safety"
+family_id = "FAM02"
+epistemic_state = "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE"
+
+[verifier]
+timeout_sec = 90.0
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048

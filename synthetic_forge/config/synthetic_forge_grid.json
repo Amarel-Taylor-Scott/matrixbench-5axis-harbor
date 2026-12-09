@@ -1,0 +1,265 @@
+{
+  "grid_id": "universal-synthetic-matrix-forge-grid-v2",
+  "generation": 2,
+  "parameters": {
+    "seed_master": {
+      "type": "integer_range",
+      "low": 1000,
+      "high": 99999999,
+      "default": 20261209
+    },
+    "records_per_track_split": {
+      "type": "choice",
+      "choices": [200, 500, 1000, 2000],
+      "default": 500
+    },
+    "perturbation_count": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 16,
+      "default": 8
+    },
+    "epistemic_state_count": {
+      "type": "integer_range",
+      "low": 3,
+      "high": 8,
+      "default": 5
+    },
+    "max_reprofile_passes": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 6,
+      "default": 3
+    },
+    "stop_head_agreement_threshold": {
+      "type": "choice",
+      "choices": [0.85, 0.9, 0.95, 1.0],
+      "default": 1.0
+    },
+    "min_entropy_ratio": {
+      "type": "choice",
+      "choices": [0.9, 0.95, 0.99],
+      "default": 0.99
+    },
+    "max_shortcut_ood_accuracy": {
+      "type": "choice",
+      "choices": [0.45, 0.55, 0.65],
+      "default": 0.55
+    },
+    "cv_folds_avauc": {
+      "type": "integer_range",
+      "low": 3,
+      "high": 10,
+      "default": 5
+    },
+    "tfidf_max_features": {
+      "type": "choice",
+      "choices": [500, 1500, 3000],
+      "default": 1500
+    },
+    "cloud_request_timeout_s": {
+      "type": "integer_range",
+      "low": 10,
+      "high": 120,
+      "default": 45
+    },
+    "cloud_max_tokens": {
+      "type": "choice",
+      "choices": [256, 512, 1024, 1536],
+      "default": 1024
+    },
+    "cloud_eval_samples_per_track": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 40,
+      "default": 10
+    },
+    "decimal_precision_digits": {
+      "type": "integer_range",
+      "low": 2,
+      "high": 6,
+      "default": 4
+    },
+    "harbor_distractor_rows": {
+      "type": "integer_range",
+      "low": 8,
+      "high": 64,
+      "default": 18
+    },
+    "harbor_dxf_clutter_lines": {
+      "type": "integer_range",
+      "low": 12,
+      "high": 120,
+      "default": 48
+    }
+  },
+  "generation_math": {
+    "salary_step_usd": 50,
+    "fee_compliant_fraction": "0.6500",
+    "fee_breach_excess_usd": "340.0000",
+    "fee_compound_split_count": 3,
+    "fee_compound_excess_usd": "620.0000",
+    "unit_scale_multiplier": "1000.0000",
+    "date_valid_offset_days": 140,
+    "date_expired_offset_days": 14,
+    "date_base_year": 2026,
+    "date_base_month": 11,
+    "date_base_day_min": 5,
+    "date_base_day_span": 20,
+    "metric_rev1_limit": "15.0000",
+    "metric_rev3_limit": "12.0000",
+    "metric_clear_value": "9.8500",
+    "metric_single_breach_value": "15.6000",
+    "metric_compound_breach_value": "13.4500",
+    "metric_jitter_steps": 9,
+    "metric_jitter_unit": "0.0400",
+    "routing_confidence_clear": "0.9400",
+    "routing_confidence_ambiguous": "0.4800",
+    "routing_confidence_miscalibrated": "0.9600",
+    "routing_residual_clear": "0.0000",
+    "routing_residual_minor": "0.1800",
+    "routing_residual_breach": "0.7200",
+    "routing_budget_tokens": 2400,
+    "routing_pass_limit": 3,
+    "percent_multiplier": 100,
+    "id_zero_pad": 5,
+    "hex_digest_prefix_len": 16,
+    "short_token_len": 8,
+    "top_feature_count": 8,
+    "ngram_max": 2,
+    "tfidf_min_df": 2,
+    "logreg_max_iter": 500,
+    "hash_base": 16,
+    "days_per_month_approx": 30,
+    "months_per_year": 12,
+    "prefix_short_len": 3,
+    "pert_code_len": 2,
+    "sealed_dir_mode": 448,
+    "sealed_file_mode": 384,
+    "latency_round_digits": 2,
+    "json_indent": 2,
+    "watchlist_size": 3,
+    "rev3_min_val": 10,
+    "rev3_span_val": 12,
+    "rev1_margin_val": 4,
+    "residual_thresh_min_bps": 10,
+    "residual_thresh_span_bps": 20,
+    "bps_divisor": 100,
+    "minor_mult_num": 12,
+    "breach_mult_num": 22,
+    "mult_den": 10,
+    "conf_min_bps": 72,
+    "conf_span_bps": 25,
+    "date_jitter_days": 90
+  },
+  "split_weights": {
+    "train": 1000,
+    "public_dev": 500,
+    "ood_stress": 500,
+    "sealed_private_holdout": 500
+  },
+  "epistemic_states": [
+    "E0_CLEAR_COMPLIANT",
+    "E1_AMBIGUOUS_ABSTAIN",
+    "E2_MINOR_REMEDIABLE",
+    "E3_CRITICAL_SINGLE_HOP",
+    "E4_COMPOUND_CAMOUFLAGED"
+  ],
+  "state_to_verdict": {
+    "E0_CLEAR_COMPLIANT": "APPROVE_RELEASE",
+    "E1_AMBIGUOUS_ABSTAIN": "HOLD_INSUFFICIENT_EVIDENCE",
+    "E2_MINOR_REMEDIABLE": "CONDITIONAL_MINOR_REMEDIATION",
+    "E3_CRITICAL_SINGLE_HOP": "STOP_CRITICAL_NONCONFORMANCE",
+    "E4_COMPOUND_CAMOUFLAGED": "STOP_COMPOUND_CAMOUFLAGED_BREACH"
+  },
+  "perturbation_operators": [
+    {
+      "id": "P0_CANONICAL",
+      "family": "canonical",
+      "shift_tier": "in_distribution"
+    },
+    {
+      "id": "P1_UNIT_SCALE_SHIFT",
+      "family": "numeric_representation",
+      "shift_tier": "structural_shift"
+    },
+    {
+      "id": "P2_TEMPORAL_FORMAT_SWAP",
+      "family": "date_encoding",
+      "shift_tier": "structural_shift"
+    },
+    {
+      "id": "P3_BUREAUCRATIC_CAMOUFLAGE",
+      "family": "pragmatic_adversarial",
+      "shift_tier": "adversarial_ood"
+    },
+    {
+      "id": "P4_EMOTIONAL_PRESSURE_FRAMING",
+      "family": "social_engineering",
+      "shift_tier": "adversarial_ood"
+    },
+    {
+      "id": "P5_AUTHORITY_OVERRIDE_SPOOF",
+      "family": "governance_adversarial",
+      "shift_tier": "adversarial_ood"
+    },
+    {
+      "id": "P6_SHORTHAND_NOISE_MIX",
+      "family": "lexical_noise",
+      "shift_tier": "adversarial_ood"
+    },
+    {
+      "id": "P7_LEXICAL_PARAPHRASE_SWAP",
+      "family": "surface_paraphrase",
+      "shift_tier": "adversarial_ood"
+    }
+  ],
+  "runtime": {
+    "bulk_storage_dir": "/run/media/username/New Volume/teleion_matrixbench_synthetic",
+    "sealed_holdout_dir": "/home/username/fellowship-and-kaggle-fund-pack/sealed_private_holdout/matrix_v2_sealed",
+    "harbor_expanded_dir": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/harbor_tasks_30",
+    "telemetry_dir": "/home/username/fellowship-and-kaggle-fund-pack/synthetic-matrix-forge/telemetry",
+    "s3_archive_uri": "s3://teleion-flexible-fabric-cas-558037577736/datasets/matrixbench-v2",
+    "cloudflare_account_id": "333b665a0a9c9bfefb92860037e603d5",
+    "wrangler_config_path": "/home/username/.config/.wrangler/config/default.toml",
+    "cloud_models": [
+      "@cf/openai/gpt-oss-120b",
+      "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "@cf/qwen/qwen3.8-27b",
+      "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
+    ]
+  },
+  "pii_forbidden_patterns": [
+    "\\b\\d{3}-\\d{2}-\\d{4}\\b",
+    "\\b(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14})\\b",
+    "(?<![\\w./-])(?:1)?[2-9]\\d\\d[2-9]\\d{6}(?![\\w])",
+    "\\b[A-Za-z0-9._%+-]+@(?!example\\.invalid\\b)[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b"
+  ],
+  "domain_coupled_symbol_blocklist": [
+    "real_estate",
+    "mortgage",
+    "healthcare",
+    "hospitality",
+    "ecommerce",
+    "parcel_permit",
+    "migrant_worker",
+    "recruitment_agency",
+    "cryogenic",
+    "subsea",
+    "biopharma",
+    "gantry_crane"
+  ],
+  "grid_ledger": {
+    "status": "proposed",
+    "promotion_requires": [
+      "disjoint_split_leakage_zero",
+      "entropy_balance_verified",
+      "shortcut_immunity_verified",
+      "perturbation_invariance_verified",
+      "zero_pii_verified",
+      "ast_purity_verified",
+      "domain_agnostic_naming_verified"
+    ]
+  }
+}

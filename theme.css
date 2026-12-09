@@ -1,0 +1,34 @@
+@theme {
+  --color-primary: #18181b;
+  --color-secondary: #57534e;
+  --color-tertiary: #1b365d;
+  --color-neutral: #f7f6f3;
+  --color-surface: #ffffff;
+  --color-subtle: #efede7;
+  --color-border: #e4e2da;
+  --color-passBg: #e7f3ec;
+  --color-passInk: #14532d;
+  --color-failBg: #f9eae8;
+  --color-failInk: #991b1b;
+  --color-warnBg: #f7efe2;
+  --color-warnInk: #854d0e;
+  --font-h1: "Charter, Georgia, serif";
+  --font-h2: "Charter, Georgia, serif";
+  --font-body-md: "SF Pro Display, Helvetica Neue, sans-serif";
+  --font-mono-metric: "SF Mono, JetBrains Mono, monospace";
+  --text-h1: 2.125rem;
+  --text-h2: 1.25rem;
+  --text-body-md: 0.90625rem;
+  --text-mono-metric: 0.8125rem;
+  --tracking-h1: -0.02em;
+  --font-weight-h1: 700;
+  --font-weight-h2: 700;
+  --font-weight-body-md: 400;
+  --font-weight-mono-metric: 600;
+  --radius-sm: 4px;
+  --radius-md: 7px;
+  --radius-lg: 9px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+}

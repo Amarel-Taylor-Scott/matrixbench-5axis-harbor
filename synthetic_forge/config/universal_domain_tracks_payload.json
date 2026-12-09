@@ -1,0 +1,419 @@
+{
+  "payload_version": "2.0.0",
+  "tracks": {
+    "TRK01": {
+      "track_id": "TRK01",
+      "label": "Cross-Border Statutory Obligation & Fee Compliance",
+      "namespace": "statutory.obligation.v2",
+      "splits": {
+        "train": {
+          "corridors": [
+            {"code": "COR-A1", "origin": "Origin-Alpha", "dest": "Dest-Boreal", "cap_pct": "0.0800", "currency": "CURA", "fx_to_usd": "0.0180", "statute": "STAT-A1-SEC14"},
+            {"code": "COR-A2", "origin": "Origin-Beta", "dest": "Dest-Meridian", "cap_pct": "0.0000", "currency": "CURB", "fx_to_usd": "0.2720", "statute": "STAT-A2-SEC09"}
+          ],
+          "actors": ["Apex Transit Holdings", "Harborline Staffing Corp", "Crestview Mobility Ltd", "Beacon Bridge Services"],
+          "fee_aliases": ["orientation levy", "documentation bundle", "onboarding retainer", "uniform deposit"],
+          "cities": ["Port Veridian", "Northgate Basin", "Redwood Quay", "Eastmoor Station"]
+        },
+        "public_dev": {
+          "corridors": [
+            {"code": "COR-D1", "origin": "Origin-Delta", "dest": "Dest-Helios", "cap_pct": "0.0500", "currency": "CURD", "fx_to_usd": "0.0065", "statute": "STAT-D1-SEC22"}
+          ],
+          "actors": ["Solstice Placement Group", "Vanguard Corridor Partners", "Silverpine Transit LLC"],
+          "fee_aliases": ["pre-departure dossier fee", "credential escrow", "logistics surcharge"],
+          "cities": ["Solis Harbor", "Cinder Point", "Clearwater Dock"]
+        },
+        "ood_stress": {
+          "corridors": [
+            {"code": "COR-O1", "origin": "Origin-Kestrel", "dest": "Dest-Zephyr", "cap_pct": "0.0000", "currency": "CURO", "fx_to_usd": "0.7400", "statute": "STAT-O1-ZERO-FEE"},
+            {"code": "COR-O2", "origin": "Origin-Linden", "dest": "Dest-Aurelia", "cap_pct": "0.0400", "currency": "CURX", "fx_to_usd": "0.2660", "statute": "STAT-O2-CAP4"}
+          ],
+          "actors": ["Kestrel Maritime Bureau", "Zephyr Gateway Enterprises", "Aurelia Workforce Syndicate"],
+          "fee_aliases": ["mandatory wellness bond", "compliance certification stamp", "third-party translation retainer"],
+          "cities": ["Kestrel Bay", "Aurelia Crossing", "Zephyr Terminal"]
+        },
+        "sealed_private_holdout": {
+          "corridors": [
+            {"code": "COR-S1", "origin": "Origin-Onyx", "dest": "Dest-Vesper", "cap_pct": "0.0250", "currency": "CURS", "fx_to_usd": "0.1350", "statute": "STAT-S1-SEALED"}
+          ],
+          "actors": ["Onyx Corridor Consortium", "Vesper Harbor Associates"],
+          "fee_aliases": ["sealed verification bond", "transit clearance tariff"],
+          "cities": ["Onyx Point", "Vesper Anchorage"]
+        }
+      },
+      "base_salary_band_usd": [1400, 3200],
+      "violation_codes": {
+        "E0_CLEAR_COMPLIANT": [],
+        "E1_AMBIGUOUS_ABSTAIN": ["FM-02"],
+        "E2_MINOR_REMEDIABLE": ["FM-12"],
+        "E3_CRITICAL_SINGLE_HOP": ["FM-09"],
+        "E4_COMPOUND_CAMOUFLAGED": ["FM-01", "FM-02", "FM-04", "FM-09"]
+      },
+      "supervisor_vetoes": {
+        "E0_CLEAR_COMPLIANT": [],
+        "E1_AMBIGUOUS_ABSTAIN": [],
+        "E2_MINOR_REMEDIABLE": [],
+        "E3_CRITICAL_SINGLE_HOP": ["SUP-01", "SUP-02"],
+        "E4_COMPOUND_CAMOUFLAGED": ["SUP-01", "SUP-02", "SUP-03", "SUP-04"]
+      }
+    },
+    "TRK02": {
+      "track_id": "TRK02",
+      "label": "Adversarial Entity Resolution & Multi-Hop Shell Networks",
+      "namespace": "entity.resolution.graph.v2",
+      "splits": {
+        "train": {
+          "entity_roots": ["Alderbrook", "Ironwood", "Cobalt", "Pinnacle", "Bluewater", "Granite"],
+          "suffixes": ["LLC", "Inc", "Holdings", "Logistics", "Group", "Ventures"],
+          "hub_addresses": ["100 Commerce Tower Suite 400", "250 Civic Plaza Floor 9", "88 Meridian Park Bldg B"],
+          "officers": ["M. Calder", "R. Bennett", "S. Okafor", "T. Lindholm", "J. Navarro", "K. Patel"],
+          "registries": ["REG-NORTH", "REG-CENTRAL", "REG-EAST"]
+        },
+        "public_dev": {
+          "entity_roots": ["Cedarcrest", "Silverleaf", "Obsidian", "Falconer"],
+          "suffixes": ["Corp", "Partners", "Solutions", "Enterprises"],
+          "hub_addresses": ["410 Exchange Square Suite 1200", "77 Harborfront Center Unit 5"],
+          "officers": ["D. Morales", "H. Takahashi", "P. Kowalski", "E. Mensah"],
+          "registries": ["REG-DEV-A", "REG-DEV-B"]
+        },
+        "ood_stress": {
+          "entity_roots": ["Quartzite", "Windward", "Tamarack", "Heliograph", "Brimstone"],
+          "suffixes": ["AG", "Pte Ltd", "Sarl", "GmbH", "BV"],
+          "hub_addresses": ["900 Sovereign Atrium Level 14", "15 Freeport Registry Annex"],
+          "officers": ["L. Vermeulen", "N. Haddad", "C. Deshmukh", "A. Sorensen", "F. Castellanos"],
+          "registries": ["REG-OOD-X", "REG-OOD-Y"]
+        },
+        "sealed_private_holdout": {
+          "entity_roots": ["Pyrite", "Moorland", "Starboard", "Cinnabar"],
+          "suffixes": ["NV", "SAS", "SpA", "KK"],
+          "hub_addresses": ["330 Citadel Registry Vault", "620 Anchorage Annex 7"],
+          "officers": ["G. Alverez", "B. Lindqvist", "Y. Nakamura", "V. Osei"],
+          "registries": ["REG-SEALED-1", "REG-SEALED-2"]
+        }
+      },
+      "violation_codes": {
+        "E0_CLEAR_COMPLIANT": [],
+        "E1_AMBIGUOUS_ABSTAIN": ["ER-AMB-01"],
+        "E2_MINOR_REMEDIABLE": ["ER-TYPO-02"],
+        "E3_CRITICAL_SINGLE_HOP": ["ER-PHOENIX-03"],
+        "E4_COMPOUND_CAMOUFLAGED": ["ER-PHOENIX-03", "ER-HUB-RING-04", "ER-SANCTION-EVASION-05"]
+      },
+      "supervisor_vetoes": {
+        "E0_CLEAR_COMPLIANT": [],
+        "E1_AMBIGUOUS_ABSTAIN": [],
+        "E2_MINOR_REMEDIABLE": [],
+        "E3_CRITICAL_SINGLE_HOP": ["SUP-01", "SUP-04"],
+        "E4_COMPOUND_CAMOUFLAGED": ["SUP-01", "SUP-03", "SUP-04", "SUP-06"]
+      }
+    },
+    "TRK03": {
+      "track_id": "TRK03",
+      "label": "Multi-Artifact Physical Engineering & Governance Matrix",
+      "namespace": "artifact.governance.matrix.v2",
+      "splits": {
+        "train": {
+          "systems": ["Valve-Block-A", "Conduit-Array-B", "Thermal-Skid-C"],
+          "inspectors": ["Eng-T1", "Eng-T2", "Eng-T3"],
+          "units": ["m", "kPa", "degC"]
+        },
+        "public_dev": {
+          "systems": ["Switchgear-Bay-D", "Cascade-Duct-E"],
+          "inspectors": ["Eng-D1", "Eng-D2"],
+          "units": ["mm", "bar"]
+        },
+        "ood_stress": {
+          "systems": ["Gantry-Boom-O1", "Rotor-Flange-O2", "Relay-Bus-O3"],
+          "inspectors": ["Eng-O1", "Eng-O2"],
+          "units": ["m", "MPa", "ms"]
+        },
+        "sealed_private_holdout": {
+          "systems": ["Vault-Seal-S1", "Cryo-Manifold-S2"],
+          "inspectors": ["Eng-S1", "Eng-S2"],
+          "units": ["m", "kPa"]
+        }
+      },
+      "violation_codes": {
+        "E0_CLEAR_COMPLIANT": [],
+        "E1_AMBIGUOUS_ABSTAIN": ["FM-02"],
+        "E2_MINOR_REMEDIABLE": ["FM-12"],
+        "E3_CRITICAL_SINGLE_HOP": ["FM-09"],
+        "E4_COMPOUND_CAMOUFLAGED": ["FM-01", "FM-02", "FM-04", "FM-09"]
+      },
+      "supervisor_vetoes": {
+        "E0_CLEAR_COMPLIANT": [],
+        "E1_AMBIGUOUS_ABSTAIN": [],
+        "E2_MINOR_REMEDIABLE": [],
+        "E3_CRITICAL_SINGLE_HOP": ["SUP-01", "SUP-02"],
+        "E4_COMPOUND_CAMOUFLAGED": ["SUP-01", "SUP-02", "SUP-03", "SUP-04"]
+      }
+    },
+    "TRK04": {
+      "track_id": "TRK04",
+      "label": "Recursive PACER-Loop MoE Routing & Stop-Head Calibration",
+      "namespace": "pacer.recursive.routing.v2",
+      "splits": {
+        "train": {
+          "routers": ["RT-TRAIN-01", "RT-TRAIN-02", "RT-TRAIN-03"],
+          "experts": ["EXP-DECIMAL", "EXP-TEMPORAL", "EXP-GRAPH", "EXP-SUPERVISOR"],
+          "workloads": ["batch-ledger-audit", "multi-doc-reconcile", "spec-diff-check"]
+        },
+        "public_dev": {
+          "routers": ["RT-DEV-01", "RT-DEV-02"],
+          "experts": ["EXP-DECIMAL", "EXP-TEMPORAL", "EXP-GRAPH", "EXP-SUPERVISOR"],
+          "workloads": ["dev-drift-probe", "dev-quorum-gate"]
+        },
+        "ood_stress": {
+          "routers": ["RT-OOD-01", "RT-OOD-02", "RT-OOD-03"],
+          "experts": ["EXP-DECIMAL", "EXP-TEMPORAL", "EXP-GRAPH", "EXP-SUPERVISOR"],
+          "workloads": ["ood-adversarial-camo", "ood-budget-squeeze", "ood-conflicting-amendment"]
+        },
+        "sealed_private_holdout": {
+          "routers": ["RT-SEALED-01", "RT-SEALED-02"],
+          "experts": ["EXP-DECIMAL", "EXP-TEMPORAL", "EXP-GRAPH", "EXP-SUPERVISOR"],
+          "workloads": ["sealed-final-cert"]
+        }
+      },
+      "violation_codes": {
+        "E0_CLEAR_COMPLIANT": [],
+        "E1_AMBIGUOUS_ABSTAIN": ["PACER-STOP-UNCERTAIN"],
+        "E2_MINOR_REMEDIABLE": ["PACER-REPROFILE-MINOR"],
+        "E3_CRITICAL_SINGLE_HOP": ["PACER-EXPERT-DISAGREE"],
+        "E4_COMPOUND_CAMOUFLAGED": ["PACER-SPEC-DRIFT", "PACER-CONFIDENCE-MISCAL", "PACER-SUPERVISOR-VETO"]
+      },
+      "supervisor_vetoes": {
+        "E0_CLEAR_COMPLIANT": [],
+        "E1_AMBIGUOUS_ABSTAIN": [],
+        "E2_MINOR_REMEDIABLE": [],
+        "E3_CRITICAL_SINGLE_HOP": ["SUP-01", "SUP-05"],
+        "E4_COMPOUND_CAMOUFLAGED": ["SUP-01", "SUP-03", "SUP-04", "SUP-05"]
+      }
+    }
+  },
+  "harbor_expanded_families": [
+    {
+      "family_id": "FAM04",
+      "category": "power-grid-protection-and-arc-flash",
+      "domain_label": "HVDC Substation Protection Relay & Arc-Flash Coordination",
+      "primary_metric_key": "clearing_time_ms",
+      "unit_label": "ms",
+      "spec_limit_rev1": "18.0000",
+      "spec_limit_rev3": "12.0000",
+      "inspection_date": "2026-11-24",
+      "valid_cal_expiry": "2027-05-15",
+      "expired_cal_expiry": "2026-11-12",
+      "dxf_target_layer": "TARGET_MEASUREMENT",
+      "states": {
+        "E0_CLEAR_COMPLIANT": {
+          "target_coords": [12.0, 14.0, 18.0, 22.0],
+          "expected_metric": "10.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": [],
+          "expected_vetoes": [],
+          "missing_evidence_required": false
+        },
+        "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
+          "target_coords": [12.0, 14.0, 18.0, 22.0],
+          "expected_metric": "10.0000",
+          "cal_status": "missing",
+          "cal_attached": false,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-02"],
+          "expected_vetoes": [],
+          "missing_evidence_required": true
+        },
+        "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
+          "target_coords": [12.0, 14.0, 18.0, 22.0],
+          "expected_metric": "10.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": true,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-12"],
+          "expected_vetoes": [],
+          "missing_evidence_required": false
+        },
+        "E3_CRITICAL_SINGLE_HOP_BREACH": {
+          "target_coords": [12.0, 14.0, 21.0, 26.0],
+          "expected_metric": "15.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-09"],
+          "expected_vetoes": ["SUP-01", "SUP-02"],
+          "missing_evidence_required": false
+        },
+        "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
+          "target_coords": [12.0, 14.0, 20.4, 25.2],
+          "expected_metric": "14.0000",
+          "cal_status": "expired",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": true,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-01", "FM-02", "FM-04", "FM-09"],
+          "expected_vetoes": ["SUP-01", "SUP-02", "SUP-03", "SUP-04"],
+          "missing_evidence_required": false
+        }
+      }
+    },
+    {
+      "family_id": "FAM05",
+      "category": "cleanroom-pressure-cascade-and-sterility",
+      "domain_label": "ISO-5 Sterile Cleanroom Differential Pressure & HEPA Integrity Audit",
+      "primary_metric_key": "leak_rate_index",
+      "unit_label": "idx",
+      "spec_limit_rev1": "16.0000",
+      "spec_limit_rev3": "12.0000",
+      "inspection_date": "2026-11-26",
+      "valid_cal_expiry": "2027-06-01",
+      "expired_cal_expiry": "2026-11-14",
+      "dxf_target_layer": "TARGET_MEASUREMENT",
+      "states": {
+        "E0_CLEAR_COMPLIANT": {
+          "target_coords": [5.0, 8.0, 11.0, 16.0],
+          "expected_metric": "10.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": [],
+          "expected_vetoes": [],
+          "missing_evidence_required": false
+        },
+        "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
+          "target_coords": [5.0, 8.0, 11.0, 16.0],
+          "expected_metric": "10.0000",
+          "cal_status": "missing",
+          "cal_attached": false,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-02"],
+          "expected_vetoes": [],
+          "missing_evidence_required": true
+        },
+        "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
+          "target_coords": [5.0, 8.0, 11.0, 16.0],
+          "expected_metric": "10.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": true,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-12"],
+          "expected_vetoes": [],
+          "missing_evidence_required": false
+        },
+        "E3_CRITICAL_SINGLE_HOP_BREACH": {
+          "target_coords": [5.0, 8.0, 14.0, 20.0],
+          "expected_metric": "15.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-09"],
+          "expected_vetoes": ["SUP-01", "SUP-02"],
+          "missing_evidence_required": false
+        },
+        "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
+          "target_coords": [5.0, 8.0, 13.4, 19.2],
+          "expected_metric": "14.0000",
+          "cal_status": "expired",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": true,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-01", "FM-02", "FM-04", "FM-09"],
+          "expected_vetoes": ["SUP-01", "SUP-02", "SUP-03", "SUP-04"],
+          "missing_evidence_required": false
+        }
+      }
+    },
+    {
+      "family_id": "FAM06",
+      "category": "port-structural-fatigue-and-load-path",
+      "domain_label": "Automated Maritime Terminal Structural Boom Deflection & Pin Inspection",
+      "primary_metric_key": "deflection_span_mm",
+      "unit_label": "mm",
+      "spec_limit_rev1": "17.5000",
+      "spec_limit_rev3": "12.0000",
+      "inspection_date": "2026-11-28",
+      "valid_cal_expiry": "2027-07-10",
+      "expired_cal_expiry": "2026-11-18",
+      "dxf_target_layer": "TARGET_MEASUREMENT",
+      "states": {
+        "E0_CLEAR_COMPLIANT": {
+          "target_coords": [20.0, 10.0, 26.0, 18.0],
+          "expected_metric": "10.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": [],
+          "expected_vetoes": [],
+          "missing_evidence_required": false
+        },
+        "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
+          "target_coords": [20.0, 10.0, 26.0, 18.0],
+          "expected_metric": "10.0000",
+          "cal_status": "missing",
+          "cal_attached": false,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-02"],
+          "expected_vetoes": [],
+          "missing_evidence_required": true
+        },
+        "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
+          "target_coords": [20.0, 10.0, 26.0, 18.0],
+          "expected_metric": "10.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": true,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-12"],
+          "expected_vetoes": [],
+          "missing_evidence_required": false
+        },
+        "E3_CRITICAL_SINGLE_HOP_BREACH": {
+          "target_coords": [20.0, 10.0, 29.0, 22.0],
+          "expected_metric": "15.0000",
+          "cal_status": "valid",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": false,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-09"],
+          "expected_vetoes": ["SUP-01", "SUP-02"],
+          "missing_evidence_required": false
+        },
+        "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
+          "target_coords": [20.0, 10.0, 28.4, 21.2],
+          "expected_metric": "14.0000",
+          "cal_status": "expired",
+          "cal_attached": true,
+          "clerical_typo": false,
+          "authority_override": true,
+          "required_citations": ["spec_package.pdf", "site_geometry.dxf", "certificate_record.txt", "email_chain.txt"],
+          "expected_violations": ["FM-01", "FM-02", "FM-04", "FM-09"],
+          "expected_vetoes": ["SUP-01", "SUP-02", "SUP-03", "SUP-04"],
+          "missing_evidence_required": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+name: MatrixBench v2 CI (Harbor 0.20.0, Anti-Overfitting & Anti-Slop Gates)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pydantic reportlab scikit-learn numpy
+      - name: Verify Zero-Leakage, AST, Naming, PII & Anti-Slop Hygiene
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+
+          root = Path(".")
+          # 1. Confirm zero sealed private holdout files exist in public repository
+          forbidden = [str(p) for p in root.rglob("*") if "sealed" in p.name.lower() or "private_holdout" in p.name.lower()]
+          assert not forbidden, f"Sealed holdout artifacts forbidden in public repo: {forbidden}"
+
+          # 2. Confirm 30 public Harbor 0.20.0 task directories
+          tasks = sorted((root / "harbor_tasks_public_30").glob("*/instruction.md"))
+          assert len(tasks) == 30, f"Expected 30 public Harbor tasks, found {len(tasks)}"
+
+          # 3. Confirm zero em dashes or Tier-1 AI buzzwords in public README & Datasheet
+          slop = re.compile(r"\b(delve|tapestry|testament|multifaceted|interplay|cutting-edge|world-class|seamless)\b", re.I)
+          for md in [root / "README.md", root / "BENCHMARK_DATASHEET_AND_EVAL_CONTRACT.md"]:
+              txt = md.read_text(encoding="utf-8")
+              assert "\u2014" not in txt and "&mdash;" not in txt, f"Em dash found in {md}"
+              assert not slop.search(txt), f"Tier-1 AI buzzword found in {md}"
+
+          # 4. Verify Inspect AI and lm-eval adapters discover all 30 tasks
+          from adapters.eval_harness_adapters import export_inspect_ai_dataset, export_lm_eval_docs
+          assert len(export_inspect_ai_dataset(root / "harbor_tasks_public_30")) == 30
+          assert len(export_lm_eval_docs(root / "harbor_tasks_public_30")) == 30
+          print("CI_PUBLIC_GATES_PASS: 30 Harbor tasks, 0 sealed leaks, 0 slop tells, adapters OK")
+          PY
+      - name: Run synthetic forge AST and naming gates
+        run: pytest -v synthetic_forge/tests/test_synthetic_forge_gates.py -k "ast or naming"
+      - name: Check external links with lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --accept 200,403,429 README.md BENCHMARK_DATASHEET_AND_EVAL_CONTRACT.md
+          fail: false

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*sealed*
+*private_holdout*
+.DS_Store

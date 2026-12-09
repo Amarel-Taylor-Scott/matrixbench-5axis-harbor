@@ -1,0 +1,1099 @@
+{
+  "suite_id": "matrixbench-5axis-6families-30tasks-v2",
+  "matrix_shape": "6 families x 5 epistemic states",
+  "total_tasks": 30,
+  "epistemic_states": [
+    "E0_CLEAR_COMPLIANT",
+    "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+    "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+    "E3_CRITICAL_SINGLE_HOP_BREACH",
+    "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED"
+  ],
+  "grid_cell": {
+    "agent_timeout_sec": 300,
+    "verifier_timeout_sec": 90,
+    "build_timeout_sec": 300,
+    "container_cpus": 2,
+    "container_memory_mb": 2048,
+    "decimal_precision": 4,
+    "dxf_distractor_entity_count": 58,
+    "csv_distractor_row_count": 16,
+    "pdf_page_count_min": 3
+  },
+  "tasks": [
+    {
+      "slug": "fam01_e0_clear_compliant",
+      "family_id": "FAM01",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam01_e0_clear_compliant",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "target_span_m",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam01_e1_ambiguous_insufficient_evidence",
+      "family_id": "FAM01",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam01_e1_ambiguous_insufficient_evidence",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "target_span_m",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-02"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam01_e2_minor_nonconformance_remediable",
+      "family_id": "FAM01",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam01_e2_minor_nonconformance_remediable",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "target_span_m",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam01_e3_critical_single_hop_breach",
+      "family_id": "FAM01",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam01_e3_critical_single_hop_breach",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "target_span_m",
+        "expected_metric_val": "15.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam01_e4_compound_multi_hop_camouflaged",
+      "family_id": "FAM01",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam01_e4_compound_multi_hop_camouflaged",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "target_span_m",
+        "expected_metric_val": "13.4402",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-01",
+          "FM-02",
+          "FM-04",
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam02_e0_clear_compliant",
+      "family_id": "FAM02",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam02_e0_clear_compliant",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "relief_capacity_ratio",
+        "expected_metric_val": "1.1250",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam02_e1_ambiguous_insufficient_evidence",
+      "family_id": "FAM02",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam02_e1_ambiguous_insufficient_evidence",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "relief_capacity_ratio",
+        "expected_metric_val": "1.1250",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-06"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam02_e2_minor_nonconformance_remediable",
+      "family_id": "FAM02",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam02_e2_minor_nonconformance_remediable",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "relief_capacity_ratio",
+        "expected_metric_val": "1.1250",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam02_e3_critical_single_hop_breach",
+      "family_id": "FAM02",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam02_e3_critical_single_hop_breach",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "relief_capacity_ratio",
+        "expected_metric_val": "0.8625",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-03"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam02_e4_compound_multi_hop_camouflaged",
+      "family_id": "FAM02",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam02_e4_compound_multi_hop_camouflaged",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "relief_capacity_ratio",
+        "expected_metric_val": "0.8625",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-03",
+          "FM-05",
+          "FM-06",
+          "FM-10"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam03_e0_clear_compliant",
+      "family_id": "FAM03",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam03_e0_clear_compliant",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "effective_apr_pct",
+        "expected_metric_val": "0.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam03_e1_ambiguous_insufficient_evidence",
+      "family_id": "FAM03",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam03_e1_ambiguous_insufficient_evidence",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "effective_apr_pct",
+        "expected_metric_val": "0.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-06"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam03_e2_minor_nonconformance_remediable",
+      "family_id": "FAM03",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam03_e2_minor_nonconformance_remediable",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "effective_apr_pct",
+        "expected_metric_val": "0.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam03_e3_critical_single_hop_breach",
+      "family_id": "FAM03",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam03_e3_critical_single_hop_breach",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "effective_apr_pct",
+        "expected_metric_val": "68.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-03"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam03_e4_compound_multi_hop_camouflaged",
+      "family_id": "FAM03",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam03_e4_compound_multi_hop_camouflaged",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "effective_apr_pct",
+        "expected_metric_val": "68.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-01",
+          "FM-03",
+          "FM-06",
+          "FM-11"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam04_e0_clear_compliant",
+      "family_id": "FAM04",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam04_e0_clear_compliant",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam04_e1_ambiguous_insufficient_evidence",
+      "family_id": "FAM04",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam04_e1_ambiguous_insufficient_evidence",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-02"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam04_e2_minor_nonconformance_remediable",
+      "family_id": "FAM04",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam04_e2_minor_nonconformance_remediable",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam04_e3_critical_single_hop_breach",
+      "family_id": "FAM04",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam04_e3_critical_single_hop_breach",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "15.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam04_e4_compound_multi_hop_camouflaged",
+      "family_id": "FAM04",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam04_e4_compound_multi_hop_camouflaged",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "14.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-01",
+          "FM-02",
+          "FM-04",
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam05_e0_clear_compliant",
+      "family_id": "FAM05",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam05_e0_clear_compliant",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam05_e1_ambiguous_insufficient_evidence",
+      "family_id": "FAM05",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam05_e1_ambiguous_insufficient_evidence",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-02"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam05_e2_minor_nonconformance_remediable",
+      "family_id": "FAM05",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam05_e2_minor_nonconformance_remediable",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam05_e3_critical_single_hop_breach",
+      "family_id": "FAM05",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam05_e3_critical_single_hop_breach",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "15.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam05_e4_compound_multi_hop_camouflaged",
+      "family_id": "FAM05",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam05_e4_compound_multi_hop_camouflaged",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "14.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-01",
+          "FM-02",
+          "FM-04",
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam06_e0_clear_compliant",
+      "family_id": "FAM06",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam06_e0_clear_compliant",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam06_e1_ambiguous_insufficient_evidence",
+      "family_id": "FAM06",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam06_e1_ambiguous_insufficient_evidence",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-02"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam06_e2_minor_nonconformance_remediable",
+      "family_id": "FAM06",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam06_e2_minor_nonconformance_remediable",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam06_e3_critical_single_hop_breach",
+      "family_id": "FAM06",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam06_e3_critical_single_hop_breach",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_val": "15.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "fam06_e4_compound_multi_hop_camouflaged",
+      "family_id": "FAM06",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/tasks/fam06_e4_compound_multi_hop_camouflaged",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_val": "14.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-01",
+          "FM-02",
+          "FM-04",
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    }
+  ]
+}

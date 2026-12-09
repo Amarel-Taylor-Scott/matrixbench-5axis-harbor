@@ -1,0 +1,59 @@
+{
+  "timestamp_utc": "2026-12-09T03:23:08.385181+00:00",
+  "device": "cpu",
+  "seeds": 10,
+  "epochs": 80,
+  "elapsed_s": 42.23,
+  "train_rows": 4000,
+  "public_dev_rows": 2000,
+  "ood_stress_rows": 2000,
+  "perturbation_twins_rows": 160,
+  "static_mlp_baseline": {
+    "noisy_ood_acc": {
+      "mean": 0.9842,
+      "std": 0.0033,
+      "min": 0.98,
+      "max": 0.99
+    },
+    "noisy_ood_ece": {
+      "mean": 0.0131,
+      "std": 0.0014,
+      "min": 0.0108,
+      "max": 0.0152
+    },
+    "noisy_twins_acc": {
+      "mean": 0.9887,
+      "std": 0.0087,
+      "min": 0.9688,
+      "max": 1.0
+    }
+  },
+  "recursive_pacer_moe": {
+    "noisy_ood_acc": {
+      "mean": 0.9691,
+      "std": 0.0053,
+      "min": 0.961,
+      "max": 0.975
+    },
+    "noisy_ood_ece": {
+      "mean": 0.0214,
+      "std": 0.0048,
+      "min": 0.016,
+      "max": 0.031
+    },
+    "noisy_twins_acc": {
+      "mean": 0.9681,
+      "std": 0.019,
+      "min": 0.9375,
+      "max": 1.0
+    },
+    "mean_adaptive_passes": {
+      "mean": 1.9801,
+      "std": 0.1548,
+      "min": 1.7787,
+      "max": 2.2628
+    }
+  },
+  "ood_acc_delta_pp": -1.51,
+  "ece_reduction_delta": -0.0084
+}

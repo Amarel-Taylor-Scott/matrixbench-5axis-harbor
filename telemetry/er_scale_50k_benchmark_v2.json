@@ -1,0 +1,57 @@
+{
+  "timestamp_utc": "2026-12-09T03:24:13.707289+00:00",
+  "elapsed_s": 6.25,
+  "total_entities": 50000,
+  "true_positive_pairs": 3000,
+  "phoenix_rings": 600,
+  "benign_typo_pairs": 1200,
+  "commercial_hubs": 250,
+  "parquet_path": "/run/media/username/New Volume/teleion_matrixbench_synthetic/matrixbench_er_scale_50k_v2.parquet",
+  "parquet_bytes": 1195815,
+  "strategies": [
+    {
+      "strategy": "naive_address_blocking_union_find",
+      "predicted_pairs": 2258100,
+      "true_positive_pairs": 3000,
+      "pairwise_precision_pct": 0.1329,
+      "pairwise_recall_pct": 100.0,
+      "pairwise_f1_pct": 0.2654,
+      "watchlist_ring_recall_pct": 100.0,
+      "max_cluster_size": 192,
+      "hairball_clusters_gt_cap": 175
+    },
+    {
+      "strategy": "strict_exact_name_only",
+      "predicted_pairs": 0,
+      "true_positive_pairs": 0,
+      "pairwise_precision_pct": 0.0,
+      "pairwise_recall_pct": 0.0,
+      "pairwise_f1_pct": 0.0,
+      "watchlist_ring_recall_pct": 0.0,
+      "max_cluster_size": 1,
+      "hairball_clusters_gt_cap": 0
+    },
+    {
+      "strategy": "fellegi_sunter_unguarded_hubs",
+      "predicted_pairs": 11700,
+      "true_positive_pairs": 3000,
+      "pairwise_precision_pct": 25.641,
+      "pairwise_recall_pct": 100.0,
+      "pairwise_f1_pct": 40.8163,
+      "watchlist_ring_recall_pct": 100.0,
+      "max_cluster_size": 12,
+      "hairball_clusters_gt_cap": 175
+    },
+    {
+      "strategy": "teleion_hub_degree_guarded_graph",
+      "predicted_pairs": 3000,
+      "true_positive_pairs": 3000,
+      "pairwise_precision_pct": 100.0,
+      "pairwise_recall_pct": 100.0,
+      "pairwise_f1_pct": 100.0,
+      "watchlist_ring_recall_pct": 100.0,
+      "max_cluster_size": 3,
+      "hairball_clusters_gt_cap": 0
+    }
+  ]
+}
