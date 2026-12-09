@@ -16,7 +16,7 @@ jobs:
       - name: Install test dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pytest pydantic reportlab scikit-learn numpy
+          pip install pytest pydantic reportlab scikit-learn numpy pyarrow
       - name: Verify Zero-Leakage, AST, Naming, PII & Anti-Slop Hygiene
         run: |
           python - <<'PY'
