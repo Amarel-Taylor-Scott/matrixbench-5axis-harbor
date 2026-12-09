@@ -7,7 +7,7 @@
 
 FieldOps-MatrixBench v2 is a containerized Harbor 0.20.0 benchmark suite and recursive verification harness (**PACER-MoE**: Profile, Adapt, Compute with deterministic micro-experts, and Evaluate or Re-profile) for multi-document physical engineering, cross-border labor compliance, and adversarial entity resolution.
 
-Live benchmark explorer: [https://app.teleionlabs.com/matrixbench](https://app.teleionlabs.com/matrixbench)
+Reviewer Portal (GitHub Pages): [https://amarel-taylor-scott.github.io/matrixbench-5axis-harbor/](https://amarel-taylor-scott.github.io/matrixbench-5axis-harbor/) · Live Interactive Explorer: [https://app.teleionlabs.com/matrixbench](https://app.teleionlabs.com/matrixbench) · Ranked PI Portfolio Hub: [https://amarel-taylor-scott.github.io/](https://amarel-taylor-scott.github.io/)
 
 ## Why a five-outcome matrix instead of binary pass or fail
 
