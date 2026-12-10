@@ -101,10 +101,15 @@
       justify-content: space-between;
       gap: 12px 20px;
     }
+    code {
+      overflow-wrap: anywhere;
+    }
+
     .brand {
       display: flex;
-      align-items: baseline;
-      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
       text-decoration: none;
       color: var(--ink);
     }
@@ -320,6 +325,7 @@
     }
     table {
       width: 100%;
+      min-width: 640px;
       border-collapse: collapse;
       font-size: 0.875rem;
       text-align: left;
@@ -467,9 +473,46 @@
       font-size: 0.75rem;
       font-variant-numeric: tabular-nums;
       color: var(--muted);
-      width: 148px;
+      width: 215px;
       flex-shrink: 0;
       text-align: right;
+      white-space: nowrap;
+    }
+
+    .verify-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      margin-bottom: 8px;
+    }
+    .verify-head h2 {
+      margin: 0;
+    }
+    .verify-kicker {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--accent);
+      margin: 0 0 5px;
+    }
+    .verify-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+    .verify-links a {
+      display: inline-block;
+      padding: 3px 0;
+      min-height: 26px;
+      overflow-wrap: anywhere;
     }
 
     .cards-2 {
@@ -487,7 +530,15 @@
       border: 1px solid var(--border);
       border-radius: 7px;
       padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 4px;
       min-width: 0;
+    }
+    .subcard > .verify-links,
+    .subcard > a:last-child {
+      margin-top: auto;
     }
     .subcard-title {
       font-family: var(--serif);
@@ -578,6 +629,7 @@
       .bar-caption {
         width: auto;
         text-align: left;
+        white-space: normal;
       }
     }
 
@@ -608,7 +660,7 @@
 
   <main id="main">
     <section class="hero">
-      <p class="kicker">Teleion Labs Incorporated · Reviewer Portal · Verified December 9, 2026</p>
+      <p class="kicker">Teleion Labs Incorporated · Reviewer Portal · Release v2.0.0 · Verified December 10, 2026</p>
       <h1>Deterministic multi-document agent benchmark with separate-container verification</h1>
       <p class="lead">
         FieldOps-MatrixBench v2 evaluates whether AI agents reconcile realistic six-file technical packets (a revision-tracked Portable Document Format specification, an ASCII Drawing Exchange Format Computer-Aided Design drawing, a Comma-Separated Values inspection or financial ledger, an email thread, a calibration or statutory certificate, and a field memo) across five counterfactual outcome states (E0 through E4) inside network-isolated Harbor 0.20.0 containers.
@@ -645,6 +697,66 @@
       </article>
     </section>
 
+    <section id="alignment" class="panel" aria-labelledby="alignment-heading">
+      <div class="verify-head">
+        <h2 id="alignment-heading">Empirical Alignment &amp; Release Verification</h2>
+        <span class="tag tag-pass">5/5 Releases · 12 Citations/TR</span>
+      </div>
+      <p class="section-intro">
+        All five flagship repositories pass 8/8 binary governance checks (92.30/100 mean hybrid score) with semantic GitHub Releases, paired with five peer-cited technical reports (100.0/100 alignment), our open 101,896-row Kaggle dataset, and live Cloudflare Edge v55 verification studios.
+      </p>
+      <div class="cards-2">
+        <article class="subcard">
+          <div>
+            <p class="verify-kicker">Semantic GitHub Releases · 5/5 CI Green</p>
+            <h3 class="subcard-title">Tagged releases with CITATION.cff and governance CI</h3>
+            <p>Every flagship repository ships tagged releases, Continuous Integration (CI) checks, MIT or CC-BY 4.0 licensing, issue templates, and security policies.</p>
+          </div>
+          <div class="verify-links">
+            <a href="https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor/releases/tag/v2.0.0">MatrixBench v2.0.0</a>
+            <a href="https://github.com/Amarel-Taylor-Scott/harbor-audit-shield/releases/tag/v0.1.0">Audit Shield v0.1.0</a>
+            <a href="https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets/releases/tag/v2.0.0">Datasets v2.0.0</a>
+            <a href="https://github.com/Amarel-Taylor-Scott/ai-safety-papers-and-monographs-2026/releases/tag/v2026.12">Papers v2026.12</a>
+            <a href="https://github.com/Amarel-Taylor-Scott/Amarel-Taylor-Scott.github.io/releases/tag/v2026.12">Portfolio v2026.12</a>
+          </div>
+        </article>
+        <article class="subcard">
+          <div>
+            <p class="verify-kicker">2026 Technical Report Series · 12 External Citations Each</p>
+            <h3 class="subcard-title">Five two-column STIXGeneral reports (100.0/100, 9/9 gates)</h3>
+            <p>Includes TR 2026-02 (<em>When Inference-Time Verification Works and Fails: Recursive PACER-MoE with Deterministic Micro-Experts</em>) and TR 2026-03 (<em>Degree-Guarded Graph Blocking for Adversarial Entity Resolution: Preventing Commercial-Hub Hairballs</em>), each grounded in 12 external peer-reviewed citations.</p>
+          </div>
+          <div class="verify-links">
+            <a href="./Recursive_PACER_MoE_Deterministic_Verification_2026.pdf">TR 2026-02 PDF</a>
+            <a href="./Hub_Guarded_Adversarial_Entity_Resolution_2026.pdf">TR 2026-03 PDF</a>
+            <a href="https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/">2026 Reading Room</a>
+          </div>
+        </article>
+        <article class="subcard">
+          <div>
+            <p class="verify-kicker">Open Zero-PII Corpus · 101,896 Parquet Rows</p>
+            <h3 class="subcard-title">Live Kaggle dataset and automated privacy gates</h3>
+            <p>Twelve Zstandard Apache Parquet tables (~3.4 MB total, 0 Personally Identifiable Information hits) covering the 50,000-entity resolution graph, 12,000 supervisor DAGs, and 25,000 engineering rows.</p>
+          </div>
+          <div class="verify-links">
+            <a href="https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets">Open 101,896-Row Kaggle Dataset</a>
+            <a href="https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets/releases/tag/v2.0.0">Release v2.0.0</a>
+          </div>
+        </article>
+        <article class="subcard">
+          <div>
+            <p class="verify-kicker">Live Edge v55 Studio · HTTP 200 Verified</p>
+            <h3 class="subcard-title">Cognitive Execution Graph compiler &amp; MatrixBench Explorer</h3>
+            <p>Interactive Cloudflare Edge v55 studio serving 160-node, 302-edge Directed Acyclic Graphs (DAGs) with six supervisors (four unilateral vetoes) beside the 100/100/100/100 Lighthouse MatrixBench Explorer.</p>
+          </div>
+          <div class="verify-links">
+            <a href="https://app.teleionlabs.com/procedures-graph">Open Live Edge v55 Studio</a>
+            <a href="https://app.teleionlabs.com/matrixbench">Launch MatrixBench Explorer</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section id="top-links" class="panel">
       <h2>60-second reviewer path (Tier S ranked links)</h2>
       <p class="section-intro">
@@ -664,8 +776,8 @@
             <tr>
               <td class="mono">#1</td>
               <td><a href="https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor">Amarel-Taylor-Scott/matrixbench-5axis-harbor</a></td>
-              <td>30 runnable Harbor 0.20.0 tasks, native isolation CI gate, Inspect AI and EleutherAI <code>lm-evaluation-harness</code> adapters, Kaggle companion notebook, and SHA-256 receipts.</td>
-              <td><span class="tag tag-pass">CI Green</span></td>
+              <td>30 runnable Harbor 0.20.0 tasks (Release <code>v2.0.0</code>), native isolation CI gate, Inspect AI and EleutherAI <code>lm-evaluation-harness</code> adapters, Kaggle companion notebook, and SHA-256 receipts.</td>
+              <td><span class="tag tag-pass">v2.0.0 · CI Green</span></td>
             </tr>
             <tr>
               <td class="mono">#2</td>
@@ -676,14 +788,14 @@
             <tr>
               <td class="mono">#3</td>
               <td><a href="https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets">teleion-open-engineering-and-safety-datasets</a></td>
-              <td>12 Zstandard Parquet files totaling 101,896 verified zero-PII rows: 50,000-entity resolution graph, 12,000 supervisor graphs, 25,000 engineering records, 3,036 mined DOT/EPA clauses, and 2,000 CAD DXF/SVG/BOM packets.</td>
-              <td><span class="tag tag-pass">CI Green · 0 PII</span></td>
+              <td>12 Zstandard Parquet files (Release <code>v2.0.0</code>) totaling 101,896 verified zero-PII rows: 50,000-entity resolution graph, 12,000 supervisor graphs, 25,000 engineering records, 3,036 mined DOT/EPA clauses, and 2,000 CAD DXF/SVG/BOM packets.</td>
+              <td><span class="tag tag-pass">v2.0.0 · 0 PII</span></td>
             </tr>
             <tr>
               <td class="mono">#4</td>
               <td><a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">FieldOps-MatrixBench v2 ArXiv-Style Technical Report (PDF)</a></td>
-              <td>Full Google Research style paper with formal equations, vector figures, 95% confidence intervals, Docker isolation traces, recursive PACER-MoE lifts, and negative controls.</td>
-              <td><span class="tag tag-pass">ArXiv-Style PDF</span></td>
+              <td>Full Google Research style paper (TR 2026-01, Release <code>v2026.12</code>) with 12 external peer-reviewed citations, formal equations, vector figures, 95% confidence intervals, Docker isolation traces, recursive PACER-MoE lifts, and negative controls.</td>
+              <td><span class="tag tag-pass">v2026.12 · 12 Refs</span></td>
             </tr>
             <tr>
               <td class="mono">#5</td>
@@ -748,10 +860,10 @@
       </p>
 
       <div class="tablist" role="tablist" aria-label="Empirical result sections">
-        <button class="tab-btn" role="tab" id="tab-matrix" aria-selected="true" aria-controls="panel-matrix" data-hash="matrix">1. Five-Outcome Matrix &amp; 90-Run Sweep</button>
-        <button class="tab-btn" role="tab" id="tab-pacer" aria-selected="false" aria-controls="panel-pacer" data-hash="pacer">2. PACER-MoE &amp; Negative Controls</button>
-        <button class="tab-btn" role="tab" id="tab-anti-overfit" aria-selected="false" aria-controls="panel-anti-overfit" data-hash="anti-overfit">3. Anti-Overfitting &amp; 50K Entity Scale</button>
-        <button class="tab-btn" role="tab" id="tab-roadmap" aria-selected="false" aria-controls="panel-roadmap" data-hash="roadmap">4. Flexible 300 to 1,000+ Task Roadmap</button>
+        <button class="tab-btn" role="tab" id="tab-matrix" aria-selected="true" tabindex="0" aria-controls="panel-matrix" data-hash="matrix">1. Five-Outcome Matrix &amp; 90-Run Sweep</button>
+        <button class="tab-btn" role="tab" id="tab-pacer" aria-selected="false" tabindex="-1" aria-controls="panel-pacer" data-hash="pacer">2. PACER-MoE &amp; Negative Controls</button>
+        <button class="tab-btn" role="tab" id="tab-anti-overfit" aria-selected="false" tabindex="-1" aria-controls="panel-anti-overfit" data-hash="anti-overfit">3. Anti-Overfitting &amp; 50K Entity Scale</button>
+        <button class="tab-btn" role="tab" id="tab-roadmap" aria-selected="false" tabindex="-1" aria-controls="panel-roadmap" data-hash="roadmap">4. Flexible 300 to 1,000+ Task Roadmap</button>
       </div>
 
       <div id="panel-matrix" class="tab-panel" role="tabpanel" aria-labelledby="tab-matrix">
@@ -1039,19 +1151,19 @@
       </p>
       <div class="cards-3">
         <article class="subcard">
-          <h3 class="subcard-title">ArXiv-style research reports</h3>
-          <p>Five two-column STIXGeneral PDFs covering MatrixBench v2, PACER-MoE, 50K Entity Resolution, Harbor Audit Shield, and Cognitive Execution Graphs.</p>
+          <h3 class="subcard-title">ArXiv-style research reports (v2026.12)</h3>
+          <p>Five two-column STIXGeneral PDFs (12 external peer-reviewed citations per report) covering MatrixBench v2, Recursive PACER-MoE, Degree-Guarded 50K Entity Resolution, Harbor Audit Shield, and Cognitive Execution Graphs.</p>
           <a href="https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/">Open 2026 Reading Room</a>
         </article>
         <article class="subcard">
-          <h3 class="subcard-title">Harbor Audit Shield CLI</h3>
+          <h3 class="subcard-title">Harbor Audit Shield CLI (v0.1.0)</h3>
           <p>Zero-dependency MIT container-isolation linter auditing Harbor 0.20.0 suites against credential leaks, grader tampering, and web lookup.</p>
           <a href="https://amarel-taylor-scott.github.io/harbor-audit-shield/">Inspect Audit Shield</a>
         </article>
         <article class="subcard">
-          <h3 class="subcard-title">Open zero-PII Parquet datasets</h3>
-          <p>101,896 verified rows across 12 Zstandard Parquet files with SHA-256 manifests and automated privacy gates.</p>
-          <a href="https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets">Open Dataset Repo</a>
+          <h3 class="subcard-title">Open zero-PII Parquet datasets (v2.0.0)</h3>
+          <p>101,896 verified rows across 12 Zstandard Parquet files with SHA-256 manifests, automated privacy gates, and live Kaggle mirror.</p>
+          <div class="verify-links" style="border-top:none;padding-top:0;"><a href="https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets">Open Kaggle Dataset</a><a href="https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets">GitHub Repo</a></div>
         </article>
         <article class="subcard">
           <h3 class="subcard-title">Inspect AI &amp; lm-eval adapters</h3>
