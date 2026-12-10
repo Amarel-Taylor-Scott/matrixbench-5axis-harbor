@@ -1,0 +1,28 @@
+schema_version = "1.0"
+
+[task]
+name = "teleionlabs/matrixbench-5axis__fam02_e0_clear_compliant"
+description = "5-axis matrix task (FAM02 x E0_CLEAR_COMPLIANT)"
+authors = [{ name = "Taylor Amarel", email = "taylor@teleionlabs.com" }]
+keywords = ["5-axis-matrix", "thermal-pressure-and-loto-safety", "e0_clear_compliant"]
+
+[metadata]
+difficulty = "hard"
+category = "thermal-pressure-and-loto-safety"
+family_id = "FAM02"
+epistemic_state = "E0_CLEAR_COMPLIANT"
+
+[verifier]
+timeout_sec = 90.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048
+network_mode = "no-network"
+allow_internet = false

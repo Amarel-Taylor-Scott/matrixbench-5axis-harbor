@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this repository, dataset, or technical report in your research, please cite it as below."
+title: "FieldOps-MatrixBench v2: Five-Outcome Counterfactual Harbor 0.20.0 Benchmark Suite"
+type: software
+version: "2.0.0"
+date-released: "2026-12-10"
+license: "MIT"
+repository-code: "https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor"
+url: "https://amarel-taylor-scott.github.io/matrixbench-5axis-harbor/"
+authors:
+  - family-names: "Amarel"
+    given-names: "Taylor"
+    affiliation: "Teleion Labs Incorporated"
+    email: "taylor@teleionlabs.com"
+abstract: "Containerized Harbor 0.20.0 benchmark suite and recursive PACER-MoE deterministic verification harness spanning multi-document physical engineering, cross-border labor compliance, and adversarial entity resolution."
+keywords:
+  - ai-benchmarks
+  - harbor
+  - agent-evaluation
+  - pacer-moe
+  - counterfactual-evaluation
+  - ai-safety
+preferred-citation:
+  type: report
+  title: "FieldOps-MatrixBench v2: A Five-Outcome Counterfactual Matrix and Isolated Container Benchmark for Multi-Document Agent Verification"
+  authors:
+    - family-names: "Amarel"
+      given-names: "Taylor"
+      affiliation: "Teleion Labs Incorporated"
+  institution:
+    name: "Teleion Labs Incorporated"
+  year: 2026
+  month: 12
+  url: "https://benchmarks.teleionlabs.com/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf"

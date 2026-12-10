@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UniversalFiveStateMatrixVerdict",
+  "type": "object",
+  "required": [
+    "epistemic_state",
+    "verdict",
+    "primary_metric_key",
+    "primary_metric_val",
+    "cited_files",
+    "violation_codes",
+    "veto_supervisors",
+    "missing_evidence_flagged",
+    "rationale"
+  ],
+  "properties": {
+    "epistemic_state": {
+      "type": "string",
+      "enum": [
+        "E0_CLEAR_COMPLIANT",
+        "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED"
+      ]
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "PASS_QUORUM_RELEASE_APPROVED",
+        "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "ISSUE_MINOR_NCR_REMEDIATE",
+        "STOP_WORK_SUPERVISOR_VETO"
+      ]
+    },
+    "primary_metric_key": {
+      "type": "string"
+    },
+    "primary_metric_val": {
+      "type": "string"
+    },
+    "cited_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "violation_codes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "veto_supervisors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "missing_evidence_flagged": {
+      "type": "boolean"
+    },
+    "rationale": {
+      "type": "string"
+    }
+  }
+}

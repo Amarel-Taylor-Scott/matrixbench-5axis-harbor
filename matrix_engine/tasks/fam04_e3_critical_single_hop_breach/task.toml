@@ -1,0 +1,28 @@
+schema_version = "1.0"
+
+[task]
+name = "teleionlabs/matrixbench-5axis__fam04_e3_critical_single_hop_breach"
+description = "5-axis matrix task (FAM04 x E3_CRITICAL_SINGLE_HOP_BREACH)"
+authors = [{ name = "Taylor Amarel", email = "taylor@teleionlabs.com" }]
+keywords = ["5-axis-matrix", "power-grid-protection-and-arc-flash", "e3_critical_single_hop_breach"]
+
+[metadata]
+difficulty = "hard"
+category = "power-grid-protection-and-arc-flash"
+family_id = "FAM04"
+epistemic_state = "E3_CRITICAL_SINGLE_HOP_BREACH"
+
+[verifier]
+timeout_sec = 90.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048
+network_mode = "no-network"
+allow_internet = false
