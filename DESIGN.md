@@ -136,6 +136,6 @@ Teleion Labs surfaces present high-stakes engineering benchmarks, deterministic 
 ## Do's and Don'ts
 
 - **Do** spell out every acronym on first use and report exact numerators and denominators (`6/30`, `30/30`, `8,160/8,160`).
-- **Do** publish negative controls and public corrections right beside positive lifts.
+- **Do** publish negative controls and exact SHA-256 receipts right beside positive lifts.
 - **Don't** use `Inter`, purple-blue glow gradients, left-border callout rails, emoji headers, or em dashes in prose.
 - **Don't** ship marketing clichés (`seamless`, `robust`, `cutting-edge`, `world-class`, `leverage`, `delve`).

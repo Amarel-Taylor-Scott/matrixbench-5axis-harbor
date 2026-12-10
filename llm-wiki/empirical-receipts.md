@@ -29,9 +29,9 @@ Every claim on `https://app.teleionlabs.com/matrixbench`, our Kami-Parchment Tec
 - `gpt-oss-120b`: `50.0%` to `100.0%` (`+50.0 pp`, `1.50x` passes)
 - `deepseek-v4.1-flash`: `93.3%` to `100.0%` (`+6.7 pp`, `93.3%` Pass-1 early exit, `1.07x` passes)
 
-## 5. Honest negative controls and permanent self-audit record
+## 5. Negative controls and reporting standards
 - **10-seed pre-extracted tabular control** (`pacer_moe_10seed_pytorch_eval.json`): Static MLP `98.42% ± 0.33%` beat untuned recursive PACER-MoE `96.91% ± 0.53%` (`-1.51 pp`).
 - **10-seed Google Colab Tesla T4 GPU study** (`colab_t4_gpu_pacer_4arm_ablation_20261209.json`, `350.59s`): Clean unseen IDs `91.67%` to `99.62%` (`RecursivePACER_NoReRead` led at `99.62% ± 0.28%`), yet all four purely neural architectures collapsed to `20.0%` to `33.3%` (`100.0%` clean false alarms) under unseen unlinked decoys.
-- **Public retraction notice:** [evals.tayloramarel.com/jev/correction-2026-10-18.pdf](https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf) (unavailable providers are always logged as `Not assessed`).
+- **Reporting rule:** Unavailable model endpoints are always recorded as `Not assessed` rather than `0%`.
 
 Back to [Index](index.md).

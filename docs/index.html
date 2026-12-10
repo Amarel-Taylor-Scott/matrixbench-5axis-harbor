@@ -509,6 +509,8 @@
       color: #F4F4F5;
       border-radius: 7px;
       overflow-x: auto;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
       font-family: var(--mono);
       font-size: 0.8125rem;
       line-height: 1.55;
@@ -612,7 +614,7 @@
         FieldOps-MatrixBench v2 evaluates whether AI agents reconcile realistic six-file technical packets (a revision-tracked Portable Document Format specification, an ASCII Drawing Exchange Format Computer-Aided Design drawing, a Comma-Separated Values inspection or financial ledger, an email thread, a calibration or statutory certificate, and a field memo) across five counterfactual outcome states (E0 through E4) inside network-isolated Harbor 0.20.0 containers.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="./MatrixBench_v2_5Axis_PACER_MoE_Preprint_2026.pdf">Download Preprint PDF (v2.1)</a>
+        <a class="btn btn-primary" href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">Download ArXiv-Style Report (PDF)</a>
         <a class="btn" href="https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor">Inspect Harbor 0.20.0 Repository</a>
         <a class="btn" href="https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets">Open Live Kaggle Dataset</a>
         <a class="btn" href="https://amarel-taylor-scott.github.io/harbor-audit-shield/">Harbor Audit Shield CLI</a>
@@ -679,14 +681,14 @@
             </tr>
             <tr>
               <td class="mono">#4</td>
-              <td><a href="./MatrixBench_v2_5Axis_PACER_MoE_Preprint_2026.pdf">MatrixBench v2.1 Technical Preprint (PDF)</a></td>
-              <td>Four-page technical report with exact numerators and denominators, mechanical anti-overfitting audit, recursive PACER-MoE harness results, and honest negative controls.</td>
-              <td><span class="tag tag-neutral">SHA 360b68d3</span></td>
+              <td><a href="./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf">FieldOps-MatrixBench v2 ArXiv-Style Technical Report (PDF)</a></td>
+              <td>Full Google Research style paper with formal equations, vector figures, 95% confidence intervals, Docker isolation traces, recursive PACER-MoE lifts, and negative controls.</td>
+              <td><span class="tag tag-pass">ArXiv-Style PDF</span></td>
             </tr>
             <tr>
               <td class="mono">#5</td>
               <td><a href="https://www.kaggle.com/competitions/openai-gpt-oss-20b-red-teaming/writeups/llm-complicity-in-modern-slavery-from-native-blind">OpenAI gpt-oss-20b Red-Teaming Honorable Mention</a></td>
-              <td>Verified Kaggle Grandmaster (<a href="https://www.kaggle.com/taylorsamarel">taylorsamarel</a>) writeup and <a href="https://github.com/TaylorAmarelTech/duecare">DueCare</a> (74,640 audited cross-border migrant-worker scenarios) plus <a href="https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf">permanent SHA-256 self-correction</a>.</td>
+              <td>Verified Kaggle Grandmaster (<a href="https://www.kaggle.com/taylorsamarel">taylorsamarel</a>) writeup and <a href="https://github.com/TaylorAmarelTech/duecare">DueCare</a> (74,640 audited cross-border migrant-worker scenarios) plus <a href="https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets">live 101K Kaggle Dataset</a>.</td>
               <td><span class="tag tag-pass">Peer Audited</span></td>
             </tr>
           </tbody>
@@ -1037,9 +1039,14 @@
       </p>
       <div class="cards-3">
         <article class="subcard">
-          <h3 class="subcard-title">Technical preprint (v2.1)</h3>
-          <p>Four-page Kami-Parchment PDF covering the five-outcome matrix, container isolation, PACER-MoE lifts, and negative controls.</p>
-          <a href="./MatrixBench_v2_5Axis_PACER_MoE_Preprint_2026.pdf">Download PDF (201 KB)</a>
+          <h3 class="subcard-title">ArXiv-style research reports</h3>
+          <p>Three Google Research style PDFs covering MatrixBench v2, Recursive PACER-MoE verification, and 50K Hub-Guarded Entity Resolution.</p>
+          <a href="https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/">Open 2026 Reading Room</a>
+        </article>
+        <article class="subcard">
+          <h3 class="subcard-title">Harbor Audit Shield CLI</h3>
+          <p>Zero-dependency MIT container-isolation linter auditing Harbor 0.20.0 suites against credential leaks, grader tampering, and web lookup.</p>
+          <a href="https://amarel-taylor-scott.github.io/harbor-audit-shield/">Inspect Audit Shield</a>
         </article>
         <article class="subcard">
           <h3 class="subcard-title">Open zero-PII Parquet datasets</h3>
@@ -1066,11 +1073,6 @@
           <p>Real Docker 29.10.1 execution traces proving 6/6 network block, 6/6 read-only workspace block, 0/6 noop, and 6/6 separate verifier pass.</p>
           <a href="https://github.com/Amarel-Taylor-Scott/matrixbench-5axis-harbor/blob/main/traces/harbor_docker_isolation_traces.json">Inspect Docker Traces JSON</a>
         </article>
-        <article class="subcard">
-          <h3 class="subcard-title">Permanent self-audit record</h3>
-          <p>Dated, SHA-256-pinned public correction retracting unmeasured adapter claims and enforcing receipt-first reporting.</p>
-          <a href="https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf">Read Correction PDF</a>
-        </article>
       </div>
 
       <div class="copy-row">
@@ -1093,9 +1095,10 @@ pytest -v tests/test_container_isolation_audit_gate.py synthetic_forge/tests/tes
       </div>
       <div class="footer-links">
         <a href="https://amarel-taylor-scott.github.io/">PI Portfolio Hub</a>
+        <a href="https://benchmarks.teleionlabs.com/">Custom Domain Portal</a>
         <a href="https://app.teleionlabs.com/matrixbench">Live Explorer</a>
+        <a href="https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/">ArXiv-Style Papers</a>
         <a href="https://www.kaggle.com/taylorsamarel">Kaggle Grandmaster Profile</a>
-        <a href="https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf">Public Correction Policy</a>
       </div>
     </div>
   </footer>

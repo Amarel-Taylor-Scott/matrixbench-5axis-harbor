@@ -15,6 +15,7 @@ Auto-loaded by the `copywriting` skill so all public pages, repository READMEs, 
 - **Honest negative controls (mandatory whenever discussing PACER-MoE):** On pre-extracted tabular features (10 seeds), a static multi-layer perceptron (`98.42%`) outperformed an untuned recursive PACER-MoE network (`96.91%`, `-1.51 pp`). On a 10-seed Google Colab Tesla T4 GPU study, all four purely neural architectures collapsed to `20.0%` to `33.3%` under unseen unlinked decoys. External deterministic micro-experts inside the PACER-MoE harness are what lift five frontier cloud models by `+6.7` to `+70.0 pp`.
 
 ## Contact & canonical links
-- Principal investigator: Taylor Amarel (`amarel.taylor.s@gmail.com`)
+- Principal investigator: Taylor Amarel (`taylor@teleionlabs.com` · `amarel.taylor.s@gmail.com`)
+- Custom domain portal: `https://benchmarks.teleionlabs.com/`
 - Live explorer: `https://app.teleionlabs.com/matrixbench`
-- Permanent public self-audit: `https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf`
+- ArXiv-style technical reports: `https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/`

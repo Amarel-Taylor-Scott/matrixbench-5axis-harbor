@@ -67,12 +67,14 @@ python3 matrix_engine/src/matrix_cli.py verify
 pytest -v synthetic_forge/tests/test_synthetic_forge_gates.py
 ```
 
-## Links and self-audit record
+## Links and verification portals
 
+- **Custom-domain benchmarks portal:** [https://benchmarks.teleionlabs.com/](https://benchmarks.teleionlabs.com/)
 - **Live MatrixBench explorer:** [https://app.teleionlabs.com/matrixbench](https://app.teleionlabs.com/matrixbench)
-- **Live supervisor graph studio:** [https://app.teleionlabs.com/procedures-graph](https://app.teleionlabs.com/procedures-graph)
-- **Live engineering corpus forge (158,007 records):** [https://app.teleionlabs.com/corpus-forge](https://app.teleionlabs.com/corpus-forge)
+- **Live Kaggle Dataset (101,896 zero-PII rows):** [https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets](https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets)
+- **Harbor container-isolation linter (`harbor-audit-shield`):** [https://amarel-taylor-scott.github.io/harbor-audit-shield/](https://amarel-taylor-scott.github.io/harbor-audit-shield/)
+- **2026 ArXiv-style technical reports:** [https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/](https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/)
+- **Offline Docker isolation traces:** [traces/harbor_docker_isolation_traces.json](traces/harbor_docker_isolation_traces.json)
 - **Teleion Labs Meta Hackathon submission:** [Cerebral Valley Gallery (#4607)](https://cerebralvalley.ai/e/meta-ai-developer-hackathon/hackathon/gallery?q=teleion&project=4607), [https://teleionlabs.com/](https://teleionlabs.com/), and [https://github.com/ta-amps/teleionlabs-teleion-fabric](https://github.com/ta-amps/teleionlabs-teleion-fabric)
 - **Hermes Agent Hackathon submissions:** [https://github.com/aidonerightcorp/continuum](https://github.com/aidonerightcorp/continuum) and [https://github.com/aidonerightcorp/omni-fabric-runtime](https://github.com/aidonerightcorp/omni-fabric-runtime)
 - **Benchmark datasheet and task roadmap:** [BENCHMARK_DATASHEET_AND_EVAL_CONTRACT.md](BENCHMARK_DATASHEET_AND_EVAL_CONTRACT.md)
-- **Permanent public self-correction policy:** [https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf](https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf)

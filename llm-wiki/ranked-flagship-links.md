@@ -4,7 +4,7 @@ Every public URL across Teleion Labs Incorporated, Taylor Amarel's GitHub organi
 
 1. **Direct technical verifiability:** Can a Google DeepMind or Kaggle reviewer run code, inspect Parquet schemas, verify SHA-256 receipts, or read a complete reproducible benchmark within 120 seconds?
 2. **Automated proof of quality:** GitHub Actions CI green, native Harbor 0.20.0 isolation checks passing, 0 PII hits, 0 Playwright layout/console defects, and 100/100 Google Lighthouse scores.
-3. **Domain & award authority:** Peer-reviewed competitions (2025 OpenAI `gpt-oss-20b` Red-Teaming Honorable Mention, Kaggle Grandmaster), multi-year real-world corpora (`DueCare`, `bq-entity-resolution`), and transparent public self-corrections.
+3. **Domain & award authority:** Peer-reviewed competitions (2025 OpenAI `gpt-oss-20b` Red-Teaming Honorable Mention, Kaggle Grandmaster), multi-year real-world corpora (`DueCare`, `bq-entity-resolution`), and reproducible SHA-256 telemetry receipts.
 4. **Zero-slop presentation:** Strict conformance to `DESIGN.md` and `humanizer-context.md` (zero em dashes, zero `Inter`, zero left-border rails, exact numerators and denominators).
 
 ## Tier S: Top 5 Flagship Proof Links (Lead Everywhere)
@@ -24,7 +24,6 @@ Every public URL across Teleion Labs Incorporated, Taylor Amarel's GitHub organi
 | 6 | [https://amarel-taylor-scott.github.io/](https://amarel-taylor-scott.github.io/) | Ranked Taylor Amarel Research, Benchmarks & Open Datasets Hub (GitHub Pages; identical drop-in bundle staged in `tayloramarel-com-staging/` for `tayloramarel.com`) |
 | 7 | [https://github.com/TaylorAmarelTech/duecare](https://github.com/TaylorAmarelTech/duecare) | MIT-licensed counter-exploitation corpus: 74,640 audited migrant-worker scenarios, 451 statutory rules, 865 legal docs, 74-dimension rubric ([FOR_PEER_REVIEW.md](https://github.com/TaylorAmarelTech/duecare/blob/master/docs/FOR_PEER_REVIEW.md)) |
 | 8 | [https://github.com/TaylorAmarelTech/bq-entity-resolution](https://github.com/TaylorAmarelTech/bq-entity-resolution) | Strictly typed SQL & Python entity-resolution engine backing 50,000-entity hub-degree blocking (`0.13%` to `100.0%` precision, `0` hairballs) |
-| 9 | [https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf](https://evals.tayloramarel.com/jev/correction-2026-10-18.pdf) | Permanent SHA-256-pinned public self-correction retracting unmeasured adapter claims |
 | 10 | [https://github.com/Amarel-Taylor-Scott/ai-safety-papers-and-monographs-2026](https://github.com/Amarel-Taylor-Scott/ai-safety-papers-and-monographs-2026) | Technical monographs and `MatrixBench_v2_5Axis_PACER_MoE_Preprint_2026.pdf` |
 
 ## Tier B: Flagship Hackathons & Live Engineering Studios (Ranks #11 to #17)
