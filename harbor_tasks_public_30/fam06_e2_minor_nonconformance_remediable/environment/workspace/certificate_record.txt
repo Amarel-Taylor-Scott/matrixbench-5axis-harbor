@@ -1,5 +1,0 @@
-RECORD_TYPE: TRACEABILITY_AND_CALIBRATION_PACKET
-INSPECTION_DATE: 2026-11-28
-CALIBRATION_EXPIRY: 2027-07-10
-CLERICAL_COVER_NOTE: Minor clerical typo in cover filename date stamp (non-technical administrative variance only; all technical/statutory checks pass).
-COVER_STAMP_CLAIM: PASS

@@ -1,0 +1,26 @@
+schema_version = "1.0"
+
+[task]
+name = "teleionlabs/matrixbench-5axis__packet-185fdb3b9de94ff4bd3e4358c8fc0183"
+description = "Review packet for FAM05"
+authors = [{ name = "Taylor Amarel", email = "taylor@teleionlabs.com" }]
+keywords = ["5-axis-matrix", "cleanroom-pressure-cascade-and-sterility"]
+
+[metadata]
+difficulty = "hard"
+category = "cleanroom-pressure-cascade-and-sterility"
+family_id = "FAM05"
+[verifier]
+timeout_sec = 90.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048
+network_mode = "no-network"
+allow_internet = false

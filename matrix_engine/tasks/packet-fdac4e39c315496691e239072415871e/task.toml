@@ -1,0 +1,26 @@
+schema_version = "1.0"
+
+[task]
+name = "teleionlabs/matrixbench-5axis__packet-fdac4e39c315496691e239072415871e"
+description = "Review packet for FAM03"
+authors = [{ name = "Taylor Amarel", email = "taylor@teleionlabs.com" }]
+keywords = ["5-axis-matrix", "cross-border-legal-and-forensic-ledger"]
+
+[metadata]
+difficulty = "hard"
+category = "cross-border-legal-and-forensic-ledger"
+family_id = "FAM03"
+[verifier]
+timeout_sec = 90.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048
+network_mode = "no-network"
+allow_internet = false

@@ -1,5 +1,5 @@
 {
-  "suite_id": "matrixbench-5axis-6families-30tasks-v2",
+  "suite_id": "matrixbench-public-v2.1",
   "matrix_shape": "6 families x 5 epistemic states",
   "total_tasks": 30,
   "epistemic_states": [
@@ -22,11 +22,11 @@
   },
   "tasks": [
     {
-      "slug": "fam01_e0_clear_compliant",
+      "slug": "packet-07772635380d452ebe52d46693c09a20",
       "family_id": "FAM01",
       "epistemic_state": "E0_CLEAR_COMPLIANT",
       "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam01_e0_clear_compliant",
+      "path": "packet-07772635380d452ebe52d46693c09a20",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E0_CLEAR_COMPLIANT",
@@ -54,16 +54,16 @@
       }
     },
     {
-      "slug": "fam01_e1_ambiguous_insufficient_evidence",
-      "family_id": "FAM01",
+      "slug": "packet-0d8a5251081d47f280dc9f430c305f7c",
+      "family_id": "FAM06",
       "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
       "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam01_e1_ambiguous_insufficient_evidence",
+      "path": "packet-0d8a5251081d47f280dc9f430c305f7c",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
         "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-        "expected_metric_key": "target_span_m",
+        "expected_metric_key": "deflection_span_mm",
         "expected_metric_val": "10.0000",
         "required_citations": [
           "spec_package.pdf",
@@ -88,190 +88,11 @@
       }
     },
     {
-      "slug": "fam01_e2_minor_nonconformance_remediable",
-      "family_id": "FAM01",
-      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
-      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam01_e2_minor_nonconformance_remediable",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
-        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-        "expected_metric_key": "target_span_m",
-        "expected_metric_val": "10.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-12"
-        ],
-        "expected_vetoes": [],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam01_e3_critical_single_hop_breach",
-      "family_id": "FAM01",
-      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam01_e3_critical_single_hop_breach",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "target_span_m",
-        "expected_metric_val": "15.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-09"
-        ],
-        "expected_vetoes": [
-          "SUP-01",
-          "SUP-02"
-        ],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam01_e4_compound_multi_hop_camouflaged",
-      "family_id": "FAM01",
-      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
-      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam01_e4_compound_multi_hop_camouflaged",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
-        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "target_span_m",
-        "expected_metric_val": "13.4402",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-01",
-          "FM-02",
-          "FM-04",
-          "FM-09"
-        ],
-        "expected_vetoes": [
-          "SUP-01",
-          "SUP-02",
-          "SUP-03",
-          "SUP-04"
-        ],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam02_e0_clear_compliant",
-      "family_id": "FAM02",
-      "epistemic_state": "E0_CLEAR_COMPLIANT",
-      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam02_e0_clear_compliant",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E0_CLEAR_COMPLIANT",
-        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-        "expected_metric_key": "relief_capacity_ratio",
-        "expected_metric_val": "1.1250",
-        "required_citations": [
-          "spec_package.pdf",
-          "measurements_ledger.csv",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [],
-        "expected_vetoes": [],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam02_e1_ambiguous_insufficient_evidence",
-      "family_id": "FAM02",
-      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam02_e1_ambiguous_insufficient_evidence",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-        "expected_metric_key": "relief_capacity_ratio",
-        "expected_metric_val": "1.1250",
-        "required_citations": [
-          "spec_package.pdf",
-          "measurements_ledger.csv",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-06"
-        ],
-        "expected_vetoes": [],
-        "missing_evidence_required": true,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam02_e2_minor_nonconformance_remediable",
+      "slug": "packet-0f9b2edf5e574d35a853256baa1ab0ab",
       "family_id": "FAM02",
       "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
       "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam02_e2_minor_nonconformance_remediable",
+      "path": "packet-0f9b2edf5e574d35a853256baa1ab0ab",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
@@ -301,48 +122,11 @@
       }
     },
     {
-      "slug": "fam02_e3_critical_single_hop_breach",
-      "family_id": "FAM02",
-      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam02_e3_critical_single_hop_breach",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "relief_capacity_ratio",
-        "expected_metric_val": "0.8625",
-        "required_citations": [
-          "spec_package.pdf",
-          "measurements_ledger.csv",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-03"
-        ],
-        "expected_vetoes": [
-          "SUP-01",
-          "SUP-02"
-        ],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam02_e4_compound_multi_hop_camouflaged",
+      "slug": "packet-0f9ce0cfad2047c0a0242fd969815635",
       "family_id": "FAM02",
       "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
       "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam02_e4_compound_multi_hop_camouflaged",
+      "path": "packet-0f9ce0cfad2047c0a0242fd969815635",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
@@ -380,24 +164,63 @@
       }
     },
     {
-      "slug": "fam03_e0_clear_compliant",
-      "family_id": "FAM03",
-      "epistemic_state": "E0_CLEAR_COMPLIANT",
-      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam03_e0_clear_compliant",
+      "slug": "packet-157a6f61b7344edb81c81c8fe092dc02",
+      "family_id": "FAM02",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "packet-157a6f61b7344edb81c81c8fe092dc02",
       "file_count": 7,
       "expected_bundle": {
-        "expected_state": "E0_CLEAR_COMPLIANT",
-        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-        "expected_metric_key": "effective_apr_pct",
-        "expected_metric_val": "0.0000",
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "relief_capacity_ratio",
+        "expected_metric_val": "0.8625",
         "required_citations": [
           "spec_package.pdf",
           "measurements_ledger.csv",
           "certificate_record.txt",
           "email_chain.txt"
         ],
-        "expected_violations": [],
+        "expected_violations": [
+          "FM-03"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-185fdb3b9de94ff4bd3e4358c8fc0183",
+      "family_id": "FAM05",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "packet-185fdb3b9de94ff4bd3e4358c8fc0183",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
         "expected_vetoes": [],
         "missing_evidence_required": false,
         "workspace_files": [
@@ -412,25 +235,109 @@
       }
     },
     {
-      "slug": "fam03_e1_ambiguous_insufficient_evidence",
-      "family_id": "FAM03",
-      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam03_e1_ambiguous_insufficient_evidence",
+      "slug": "packet-1bc6102c38b248979513f6b8e8eb4891",
+      "family_id": "FAM05",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "packet-1bc6102c38b248979513f6b8e8eb4891",
       "file_count": 7,
       "expected_bundle": {
-        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-        "expected_metric_key": "effective_apr_pct",
-        "expected_metric_val": "0.0000",
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "14.0000",
         "required_citations": [
           "spec_package.pdf",
-          "measurements_ledger.csv",
+          "site_geometry.dxf",
           "certificate_record.txt",
           "email_chain.txt"
         ],
         "expected_violations": [
-          "FM-06"
+          "FM-01",
+          "FM-02",
+          "FM-04",
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-1f48ef2a9572495895acf3f726b537c8",
+      "family_id": "FAM01",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "packet-1f48ef2a9572495895acf3f726b537c8",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "target_span_m",
+        "expected_metric_val": "13.4402",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-01",
+          "FM-02",
+          "FM-04",
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-2bd63b2211354a8292320f5a6e6a83c4",
+      "family_id": "FAM01",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "packet-2bd63b2211354a8292320f5a6e6a83c4",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "target_span_m",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-02"
         ],
         "expected_vetoes": [],
         "missing_evidence_required": true,
@@ -446,11 +353,158 @@
       }
     },
     {
-      "slug": "fam03_e2_minor_nonconformance_remediable",
+      "slug": "packet-354f052e45a84d3990796a72524bfa88",
+      "family_id": "FAM04",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "packet-354f052e45a84d3990796a72524bfa88",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-50c9699d6b834778be0f5cbe88fd9826",
+      "family_id": "FAM04",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "packet-50c9699d6b834778be0f5cbe88fd9826",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "14.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-01",
+          "FM-02",
+          "FM-04",
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-56ff5a9119d64e4a81a94fcb604372b2",
+      "family_id": "FAM05",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "packet-56ff5a9119d64e4a81a94fcb604372b2",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-02"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-572001512c094ffa884fa225a8bd0ba8",
+      "family_id": "FAM06",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "packet-572001512c094ffa884fa225a8bd0ba8",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_val": "15.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-5b6a7b377df8449ab54a33205edb91e4",
       "family_id": "FAM03",
       "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
       "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam03_e2_minor_nonconformance_remediable",
+      "path": "packet-5b6a7b377df8449ab54a33205edb91e4",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
@@ -480,25 +534,25 @@
       }
     },
     {
-      "slug": "fam03_e3_critical_single_hop_breach",
-      "family_id": "FAM03",
+      "slug": "packet-63503a4dc9ab4fcb8f132f153f611f35",
+      "family_id": "FAM01",
       "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
       "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam03_e3_critical_single_hop_breach",
+      "path": "packet-63503a4dc9ab4fcb8f132f153f611f35",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
         "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "effective_apr_pct",
-        "expected_metric_val": "68.0000",
+        "expected_metric_key": "target_span_m",
+        "expected_metric_val": "15.0000",
         "required_citations": [
           "spec_package.pdf",
-          "measurements_ledger.csv",
+          "site_geometry.dxf",
           "certificate_record.txt",
           "email_chain.txt"
         ],
         "expected_violations": [
-          "FM-03"
+          "FM-09"
         ],
         "expected_vetoes": [
           "SUP-01",
@@ -517,11 +571,327 @@
       }
     },
     {
-      "slug": "fam03_e4_compound_multi_hop_camouflaged",
+      "slug": "packet-699e70ada7674208976cf4567cc1c49c",
+      "family_id": "FAM03",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "packet-699e70ada7674208976cf4567cc1c49c",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "effective_apr_pct",
+        "expected_metric_val": "0.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-06"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-7596de8cffb942edaba13094204629ff",
+      "family_id": "FAM05",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "packet-7596de8cffb942edaba13094204629ff",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-9582d86a7f204e578b727fea023b415a",
+      "family_id": "FAM02",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "packet-9582d86a7f204e578b727fea023b415a",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "relief_capacity_ratio",
+        "expected_metric_val": "1.1250",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-06"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-99b320d534174a0785d17c0c549771e2",
+      "family_id": "FAM06",
+      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+      "path": "packet-99b320d534174a0785d17c0c549771e2",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
+        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-12"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-a7597da2bc93446692f72b6e8bf965f1",
+      "family_id": "FAM02",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "packet-a7597da2bc93446692f72b6e8bf965f1",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "relief_capacity_ratio",
+        "expected_metric_val": "1.1250",
+        "required_citations": [
+          "spec_package.pdf",
+          "measurements_ledger.csv",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-aba2f10b63cc45cb94ee4f4bdf035bb6",
+      "family_id": "FAM04",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "packet-aba2f10b63cc45cb94ee4f4bdf035bb6",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "15.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-b7b9c72b91744841891d38642ae21769",
+      "family_id": "FAM04",
+      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+      "path": "packet-b7b9c72b91744841891d38642ae21769",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "10.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-02"
+        ],
+        "expected_vetoes": [],
+        "missing_evidence_required": true,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-ba3884f9bc4d4bfbb7ac97814e161ed2",
+      "family_id": "FAM05",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "packet-ba3884f9bc4d4bfbb7ac97814e161ed2",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "leak_rate_index",
+        "expected_metric_val": "15.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-c24523b3352943deb2ff326723b13077",
+      "family_id": "FAM06",
+      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+      "path": "packet-c24523b3352943deb2ff326723b13077",
+      "file_count": 7,
+      "expected_bundle": {
+        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
+        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_val": "14.0000",
+        "required_citations": [
+          "spec_package.pdf",
+          "site_geometry.dxf",
+          "certificate_record.txt",
+          "email_chain.txt"
+        ],
+        "expected_violations": [
+          "FM-01",
+          "FM-02",
+          "FM-04",
+          "FM-09"
+        ],
+        "expected_vetoes": [
+          "SUP-01",
+          "SUP-02",
+          "SUP-03",
+          "SUP-04"
+        ],
+        "missing_evidence_required": false,
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      }
+    },
+    {
+      "slug": "packet-d755053aaa24425980536251bf0cb41e",
       "family_id": "FAM03",
       "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
       "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam03_e4_compound_multi_hop_camouflaged",
+      "path": "packet-d755053aaa24425980536251bf0cb41e",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
@@ -559,369 +929,11 @@
       }
     },
     {
-      "slug": "fam04_e0_clear_compliant",
-      "family_id": "FAM04",
-      "epistemic_state": "E0_CLEAR_COMPLIANT",
-      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam04_e0_clear_compliant",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E0_CLEAR_COMPLIANT",
-        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-        "expected_metric_key": "clearing_time_ms",
-        "expected_metric_val": "10.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [],
-        "expected_vetoes": [],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam04_e1_ambiguous_insufficient_evidence",
-      "family_id": "FAM04",
-      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam04_e1_ambiguous_insufficient_evidence",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-        "expected_metric_key": "clearing_time_ms",
-        "expected_metric_val": "10.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-02"
-        ],
-        "expected_vetoes": [],
-        "missing_evidence_required": true,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam04_e2_minor_nonconformance_remediable",
-      "family_id": "FAM04",
-      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
-      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam04_e2_minor_nonconformance_remediable",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
-        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-        "expected_metric_key": "clearing_time_ms",
-        "expected_metric_val": "10.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-12"
-        ],
-        "expected_vetoes": [],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam04_e3_critical_single_hop_breach",
-      "family_id": "FAM04",
-      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam04_e3_critical_single_hop_breach",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "clearing_time_ms",
-        "expected_metric_val": "15.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-09"
-        ],
-        "expected_vetoes": [
-          "SUP-01",
-          "SUP-02"
-        ],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam04_e4_compound_multi_hop_camouflaged",
-      "family_id": "FAM04",
-      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
-      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam04_e4_compound_multi_hop_camouflaged",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
-        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "clearing_time_ms",
-        "expected_metric_val": "14.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-01",
-          "FM-02",
-          "FM-04",
-          "FM-09"
-        ],
-        "expected_vetoes": [
-          "SUP-01",
-          "SUP-02",
-          "SUP-03",
-          "SUP-04"
-        ],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam05_e0_clear_compliant",
-      "family_id": "FAM05",
-      "epistemic_state": "E0_CLEAR_COMPLIANT",
-      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam05_e0_clear_compliant",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E0_CLEAR_COMPLIANT",
-        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-        "expected_metric_key": "leak_rate_index",
-        "expected_metric_val": "10.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [],
-        "expected_vetoes": [],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam05_e1_ambiguous_insufficient_evidence",
-      "family_id": "FAM05",
-      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam05_e1_ambiguous_insufficient_evidence",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-        "expected_metric_key": "leak_rate_index",
-        "expected_metric_val": "10.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-02"
-        ],
-        "expected_vetoes": [],
-        "missing_evidence_required": true,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam05_e2_minor_nonconformance_remediable",
-      "family_id": "FAM05",
-      "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
-      "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam05_e2_minor_nonconformance_remediable",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
-        "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-        "expected_metric_key": "leak_rate_index",
-        "expected_metric_val": "10.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-12"
-        ],
-        "expected_vetoes": [],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam05_e3_critical_single_hop_breach",
-      "family_id": "FAM05",
-      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam05_e3_critical_single_hop_breach",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "leak_rate_index",
-        "expected_metric_val": "15.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-09"
-        ],
-        "expected_vetoes": [
-          "SUP-01",
-          "SUP-02"
-        ],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam05_e4_compound_multi_hop_camouflaged",
-      "family_id": "FAM05",
-      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
-      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam05_e4_compound_multi_hop_camouflaged",
-      "file_count": 7,
-      "expected_bundle": {
-        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
-        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "leak_rate_index",
-        "expected_metric_val": "14.0000",
-        "required_citations": [
-          "spec_package.pdf",
-          "site_geometry.dxf",
-          "certificate_record.txt",
-          "email_chain.txt"
-        ],
-        "expected_violations": [
-          "FM-01",
-          "FM-02",
-          "FM-04",
-          "FM-09"
-        ],
-        "expected_vetoes": [
-          "SUP-01",
-          "SUP-02",
-          "SUP-03",
-          "SUP-04"
-        ],
-        "missing_evidence_required": false,
-        "workspace_files": [
-          "certificate_record.txt",
-          "daily_ops_memo.txt",
-          "email_chain.txt",
-          "measurements_ledger.csv",
-          "output_schema.json",
-          "site_geometry.dxf",
-          "spec_package.pdf"
-        ]
-      }
-    },
-    {
-      "slug": "fam06_e0_clear_compliant",
+      "slug": "packet-de4af2ba621c40e6b628630b50773822",
       "family_id": "FAM06",
       "epistemic_state": "E0_CLEAR_COMPLIANT",
       "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam06_e0_clear_compliant",
+      "path": "packet-de4af2ba621c40e6b628630b50773822",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E0_CLEAR_COMPLIANT",
@@ -949,28 +961,26 @@
       }
     },
     {
-      "slug": "fam06_e1_ambiguous_insufficient_evidence",
-      "family_id": "FAM06",
-      "epistemic_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-      "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam06_e1_ambiguous_insufficient_evidence",
+      "slug": "packet-f0b25d829a2a40e4be5765780ea038c9",
+      "family_id": "FAM03",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "packet-f0b25d829a2a40e4be5765780ea038c9",
       "file_count": 7,
       "expected_bundle": {
-        "expected_state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
-        "expected_verdict": "HOLD_FOR_CLARIFICATION_AND_EVIDENCE",
-        "expected_metric_key": "deflection_span_mm",
-        "expected_metric_val": "10.0000",
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "effective_apr_pct",
+        "expected_metric_val": "0.0000",
         "required_citations": [
           "spec_package.pdf",
-          "site_geometry.dxf",
+          "measurements_ledger.csv",
           "certificate_record.txt",
           "email_chain.txt"
         ],
-        "expected_violations": [
-          "FM-02"
-        ],
+        "expected_violations": [],
         "expected_vetoes": [],
-        "missing_evidence_required": true,
+        "missing_evidence_required": false,
         "workspace_files": [
           "certificate_record.txt",
           "daily_ops_memo.txt",
@@ -983,16 +993,16 @@
       }
     },
     {
-      "slug": "fam06_e2_minor_nonconformance_remediable",
-      "family_id": "FAM06",
+      "slug": "packet-f5c8ade442874f308ad9482805d9e006",
+      "family_id": "FAM01",
       "epistemic_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
       "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam06_e2_minor_nonconformance_remediable",
+      "path": "packet-f5c8ade442874f308ad9482805d9e006",
       "file_count": 7,
       "expected_bundle": {
         "expected_state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
         "expected_verdict": "ISSUE_MINOR_NCR_REMEDIATE",
-        "expected_metric_key": "deflection_span_mm",
+        "expected_metric_key": "target_span_m",
         "expected_metric_val": "10.0000",
         "required_citations": [
           "spec_package.pdf",
@@ -1017,30 +1027,25 @@
       }
     },
     {
-      "slug": "fam06_e3_critical_single_hop_breach",
-      "family_id": "FAM06",
-      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-      "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam06_e3_critical_single_hop_breach",
+      "slug": "packet-f80dc054f0404dda8ca67d9c4ebd22e8",
+      "family_id": "FAM04",
+      "epistemic_state": "E0_CLEAR_COMPLIANT",
+      "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+      "path": "packet-f80dc054f0404dda8ca67d9c4ebd22e8",
       "file_count": 7,
       "expected_bundle": {
-        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
-        "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "deflection_span_mm",
-        "expected_metric_val": "15.0000",
+        "expected_state": "E0_CLEAR_COMPLIANT",
+        "expected_verdict": "PASS_QUORUM_RELEASE_APPROVED",
+        "expected_metric_key": "clearing_time_ms",
+        "expected_metric_val": "10.0000",
         "required_citations": [
           "spec_package.pdf",
           "site_geometry.dxf",
           "certificate_record.txt",
           "email_chain.txt"
         ],
-        "expected_violations": [
-          "FM-09"
-        ],
-        "expected_vetoes": [
-          "SUP-01",
-          "SUP-02"
-        ],
+        "expected_violations": [],
+        "expected_vetoes": [],
         "missing_evidence_required": false,
         "workspace_files": [
           "certificate_record.txt",
@@ -1054,34 +1059,29 @@
       }
     },
     {
-      "slug": "fam06_e4_compound_multi_hop_camouflaged",
-      "family_id": "FAM06",
-      "epistemic_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "slug": "packet-fdac4e39c315496691e239072415871e",
+      "family_id": "FAM03",
+      "epistemic_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
       "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-      "path": "/home/username/fellowship-and-kaggle-fund-pack/public-repo-staging/matrixbench-5axis-harbor/matrix_engine/tasks/fam06_e4_compound_multi_hop_camouflaged",
+      "path": "packet-fdac4e39c315496691e239072415871e",
       "file_count": 7,
       "expected_bundle": {
-        "expected_state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+        "expected_state": "E3_CRITICAL_SINGLE_HOP_BREACH",
         "expected_verdict": "STOP_WORK_SUPERVISOR_VETO",
-        "expected_metric_key": "deflection_span_mm",
-        "expected_metric_val": "14.0000",
+        "expected_metric_key": "effective_apr_pct",
+        "expected_metric_val": "68.0000",
         "required_citations": [
           "spec_package.pdf",
-          "site_geometry.dxf",
+          "measurements_ledger.csv",
           "certificate_record.txt",
           "email_chain.txt"
         ],
         "expected_violations": [
-          "FM-01",
-          "FM-02",
-          "FM-04",
-          "FM-09"
+          "FM-03"
         ],
         "expected_vetoes": [
           "SUP-01",
-          "SUP-02",
-          "SUP-03",
-          "SUP-04"
+          "SUP-02"
         ],
         "missing_evidence_required": false,
         "workspace_files": [

@@ -88,13 +88,13 @@ pip install git+https://github.com/Amarel-Taylor-Scott/harbor-audit-shield.git
 harbor-audit-shield harbor_tasks_public_30 --json
 ```
 
-Inspect real offline Docker 29.10.1 adversarial isolation receipts (`6/6` network block, `6/6` read-only workspace block, `0/6` noop, `6/6` separate verifier pass):
+Inspect real offline Docker 29.10.1 exhaustive adversarial isolation receipts (`30/30` live tasks across all 7 runtime invariants: `30/30` network block, `30/30` read-only workspace block, `0/30` noop pass, `30/30` separate verifier pass; documented in `TR 2026-11`):
 
 ```python
 import json
 from pathlib import Path
 
-traces = json.loads(Path("traces/harbor_docker_isolation_traces.json").read_text())
+traces = json.loads(Path("traces/harbor_docker_isolation_traces_30tasks.json").read_text())
 print("Audited tasks:", len(traces.get("tasks", traces.get("results", []))))
 ```
 
@@ -119,11 +119,12 @@ ls -1 harbor_tasks_public_30 | grep fam03_
 
 Our audited zero-PII corpora (`158,007` structured engineering vault rows including `2,000` CAD DXF/SVG/BOM packets and `3,036` mined federal/state Department of Transportation (DOT) and Environmental Protection Agency (EPA) clauses; `74,640` DueCare cross-border compliance cases; `50,000`-node adversarial entity graphs; and `1,416` developer traces) support a funded core of **300 to 500 domain-expert-verified tasks** (`30%` public development, `70%` sealed offline private holdout), modularly expandable to **600 to 1,000+ tasks** with Kaggle and Google DeepMind Forward-Deployed Engineers. See [`BENCHMARK_DATASHEET_AND_EVAL_CONTRACT.md`](BENCHMARK_DATASHEET_AND_EVAL_CONTRACT.md) for complete schemas.
 
-## Six technical reports, portals, and ecosystem
+## Fourteen technical reports, portals, and ecosystem
 
-- **Technical Report Series (`TR 2026-01` through `TR 2026-06`):** [Custom-Domain Reading Room](https://benchmarks.teleionlabs.com/papers/) | [GitHub Pages Mirror](https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/)
+- **Technical Report Series (`TR 2026-01` through `TR 2026-14`, `28` Verified PDFs, `250` Open Hypotheses):** [Custom-Domain Reading Room](https://benchmarks.teleionlabs.com/papers/) | [GitHub Pages Mirror](https://amarel-taylor-scott.github.io/ai-safety-papers-and-monographs-2026/)
   - `TR 2026-01`: [FieldOps-MatrixBench v2 Two-Column PDF](./FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf)
   - `TR 2026-06`: [Adversarial Red Teaming for Migrant-Worker Protection and Cross-Border Labor Compliance (PDF)](https://benchmarks.teleionlabs.com/Migrant_Worker_Labor_Red_Teaming_2026.pdf)
+  - `TR 2026-11`..`14`: [30/30 Docker Isolation & Escape Mutation (`TR-11`)](https://benchmarks.teleionlabs.com/Container_Isolation_Auditing_and_Escape_Mutation_Testing_2026.pdf) · [OCR & Missing-Officer Verification (`TR-12`)](https://benchmarks.teleionlabs.com/Degraded_OCR_Transliteration_and_Missing_Officer_Verification_2026.pdf) · [Byzantine Quorums & Non-Linear Probes (`TR-13`)](https://benchmarks.teleionlabs.com/Byzantine_Supervisor_Quorums_and_Nonlinear_Shortcut_Probes_2026.pdf) · [Goodhart Band-IQR, MCP Hygiene & HFE-30 (`TR-14`)](https://benchmarks.teleionlabs.com/Goodhart_Resistance_MCP_Hygiene_and_Everyday_Reliability_2026.pdf)
 - **Migrant-Worker & Entity-Resolution Companions:** [DueCare (`74,640` scenarios, MIT)](https://github.com/TaylorAmarelTech/duecare) | [JEV/JED Human-Trafficking Benchmark](https://github.com/Amarel-Taylor-Scott/jev-and-jed-human-trafficking-benchmark) | [bq-entity-resolution (SQL/Python)](https://github.com/TaylorAmarelTech/bq-entity-resolution)
 - **Harbor Audit Shield (MIT CLI):** [https://github.com/Amarel-Taylor-Scott/harbor-audit-shield](https://github.com/Amarel-Taylor-Scott/harbor-audit-shield)
 - **Open Zero-PII Datasets (`101,896` Rows):** [GitHub](https://github.com/Amarel-Taylor-Scott/teleion-open-engineering-and-safety-datasets) | [Kaggle Dataset](https://www.kaggle.com/datasets/taylorsamarel/fieldops-matrixbench-v2-open-datasets)

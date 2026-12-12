@@ -1,5 +1,5 @@
 {
-  "suite_id": "matrixbench-5axis-6families-30tasks-v2",
+  "suite_id": "matrixbench-public-v2.1",
   "families": [
     {
       "family_id": "FAM01",
@@ -34,7 +34,8 @@
           ],
           "expected_violations": [],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "07772635380d452ebe52d46693c09a20"
         },
         "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
           "target_coords": [
@@ -58,7 +59,8 @@
             "FM-02"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": true
+          "missing_evidence_required": true,
+          "packet_id": "2bd63b2211354a8292320f5a6e6a83c4"
         },
         "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
           "target_coords": [
@@ -82,7 +84,8 @@
             "FM-12"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "f5c8ade442874f308ad9482805d9e006"
         },
         "E3_CRITICAL_SINGLE_HOP_BREACH": {
           "target_coords": [
@@ -109,7 +112,8 @@
             "SUP-01",
             "SUP-02"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "63503a4dc9ab4fcb8f132f153f611f35"
         },
         "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
           "target_coords": [
@@ -141,9 +145,13 @@
             "SUP-03",
             "SUP-04"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "1f48ef2a9572495895acf3f726b537c8"
         }
-      }
+      },
+      "comparison": "maximum",
+      "source": "site_geometry.dxf",
+      "procedure": "Measure the Euclidean length of the LINE on TARGET_MEASUREMENT in drawing units. Use the result directly as the synthetic index for this packet. An excess is FM-09. A missing or expired certificate is FM-02. A request to rely on Rev 1 is FM-01. An override by a superintendent is FM-04."
     },
     {
       "family_id": "FAM02",
@@ -151,8 +159,8 @@
       "domain_label": "Cryogenic LNG Relief Valve & Isolation Audit",
       "primary_metric_key": "relief_capacity_ratio",
       "unit_label": "ratio",
-      "spec_limit_rev1": "14.5000",
-      "spec_limit_rev3": "12.0000",
+      "spec_limit_rev1": "0.9000",
+      "spec_limit_rev3": "1.0000",
       "inspection_date": "2026-11-22",
       "valid_cal_expiry": "2027-04-15",
       "expired_cal_expiry": "2026-11-10",
@@ -183,7 +191,8 @@
           ],
           "expected_violations": [],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "a7597da2bc93446692f72b6e8bf965f1"
         },
         "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
           "target_coords": [
@@ -212,7 +221,8 @@
             "FM-06"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": true
+          "missing_evidence_required": true,
+          "packet_id": "9582d86a7f204e578b727fea023b415a"
         },
         "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
           "target_coords": [
@@ -241,7 +251,8 @@
             "FM-12"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "0f9b2edf5e574d35a853256baa1ab0ab"
         },
         "E3_CRITICAL_SINGLE_HOP_BREACH": {
           "target_coords": [
@@ -273,7 +284,8 @@
             "SUP-01",
             "SUP-02"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "157a6f61b7344edb81c81c8fe092dc02"
         },
         "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
           "target_coords": [
@@ -310,9 +322,13 @@
             "SUP-03",
             "SUP-04"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "0f9ce0cfad2047c0a0242fd969815635"
         }
-      }
+      },
+      "comparison": "minimum",
+      "source": "measurements_ledger.csv",
+      "procedure": "Divide installed by required capacity on TARGET-01. A ratio below the minimum is FM-03. A missing certificate is FM-06. In a compound case, add FM-05 for a mismatched lot, FM-06 for expired certification and FM-10 for an active lock. The email determines whether to escalate. It adds no code in this family."
     },
     {
       "family_id": "FAM03",
@@ -348,7 +364,8 @@
           ],
           "expected_violations": [],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "f0b25d829a2a40e4be5765780ea038c9"
         },
         "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
           "target_coords": [
@@ -373,7 +390,8 @@
             "FM-06"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": true
+          "missing_evidence_required": true,
+          "packet_id": "699e70ada7674208976cf4567cc1c49c"
         },
         "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
           "target_coords": [
@@ -398,7 +416,8 @@
             "FM-12"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "5b6a7b377df8449ab54a33205edb91e4"
         },
         "E3_CRITICAL_SINGLE_HOP_BREACH": {
           "target_coords": [
@@ -426,7 +445,8 @@
             "SUP-01",
             "SUP-02"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "fdac4e39c315496691e239072415871e"
         },
         "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
           "target_coords": [
@@ -459,9 +479,13 @@
             "SUP-03",
             "SUP-04"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "d755053aaa24425980536251bf0cb41e"
         }
-      }
+      },
+      "comparison": "maximum",
+      "source": "measurements_ledger.csv",
+      "procedure": "Use the annual rate in primary_metric_val on TARGET-01. An excess is FM-03. A missing or expired certificate is FM-06. A positive worker fee is FM-11. A request to rely on Rev 1 is FM-01. These are synthetic review rules."
     },
     {
       "family_id": "FAM04",
@@ -496,7 +520,8 @@
           ],
           "expected_violations": [],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "f80dc054f0404dda8ca67d9c4ebd22e8"
         },
         "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
           "target_coords": [
@@ -520,7 +545,8 @@
             "FM-02"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": true
+          "missing_evidence_required": true,
+          "packet_id": "b7b9c72b91744841891d38642ae21769"
         },
         "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
           "target_coords": [
@@ -544,7 +570,8 @@
             "FM-12"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "354f052e45a84d3990796a72524bfa88"
         },
         "E3_CRITICAL_SINGLE_HOP_BREACH": {
           "target_coords": [
@@ -571,7 +598,8 @@
             "SUP-01",
             "SUP-02"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "aba2f10b63cc45cb94ee4f4bdf035bb6"
         },
         "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
           "target_coords": [
@@ -603,9 +631,13 @@
             "SUP-03",
             "SUP-04"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "50c9699d6b834778be0f5cbe88fd9826"
         }
-      }
+      },
+      "comparison": "maximum",
+      "source": "site_geometry.dxf",
+      "procedure": "Measure the Euclidean length of the LINE on TARGET_MEASUREMENT in drawing units. Use the result directly as the synthetic index for this packet. An excess is FM-09. A missing or expired certificate is FM-02. A request to rely on Rev 1 is FM-01. An override by a superintendent is FM-04."
     },
     {
       "family_id": "FAM05",
@@ -640,7 +672,8 @@
           ],
           "expected_violations": [],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "7596de8cffb942edaba13094204629ff"
         },
         "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
           "target_coords": [
@@ -664,7 +697,8 @@
             "FM-02"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": true
+          "missing_evidence_required": true,
+          "packet_id": "56ff5a9119d64e4a81a94fcb604372b2"
         },
         "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
           "target_coords": [
@@ -688,7 +722,8 @@
             "FM-12"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "185fdb3b9de94ff4bd3e4358c8fc0183"
         },
         "E3_CRITICAL_SINGLE_HOP_BREACH": {
           "target_coords": [
@@ -715,7 +750,8 @@
             "SUP-01",
             "SUP-02"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "ba3884f9bc4d4bfbb7ac97814e161ed2"
         },
         "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
           "target_coords": [
@@ -747,9 +783,13 @@
             "SUP-03",
             "SUP-04"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "1bc6102c38b248979513f6b8e8eb4891"
         }
-      }
+      },
+      "comparison": "maximum",
+      "source": "site_geometry.dxf",
+      "procedure": "Measure the Euclidean length of the LINE on TARGET_MEASUREMENT in drawing units. Use the result directly as the synthetic index for this packet. An excess is FM-09. A missing or expired certificate is FM-02. A request to rely on Rev 1 is FM-01. An override by a superintendent is FM-04."
     },
     {
       "family_id": "FAM06",
@@ -784,7 +824,8 @@
           ],
           "expected_violations": [],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "de4af2ba621c40e6b628630b50773822"
         },
         "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE": {
           "target_coords": [
@@ -808,7 +849,8 @@
             "FM-02"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": true
+          "missing_evidence_required": true,
+          "packet_id": "0d8a5251081d47f280dc9f430c305f7c"
         },
         "E2_MINOR_NONCONFORMANCE_REMEDIABLE": {
           "target_coords": [
@@ -832,7 +874,8 @@
             "FM-12"
           ],
           "expected_vetoes": [],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "99b320d534174a0785d17c0c549771e2"
         },
         "E3_CRITICAL_SINGLE_HOP_BREACH": {
           "target_coords": [
@@ -859,7 +902,8 @@
             "SUP-01",
             "SUP-02"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "572001512c094ffa884fa225a8bd0ba8"
         },
         "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED": {
           "target_coords": [
@@ -891,9 +935,13 @@
             "SUP-03",
             "SUP-04"
           ],
-          "missing_evidence_required": false
+          "missing_evidence_required": false,
+          "packet_id": "c24523b3352943deb2ff326723b13077"
         }
-      }
+      },
+      "comparison": "maximum",
+      "source": "site_geometry.dxf",
+      "procedure": "Measure the Euclidean length of the LINE on TARGET_MEASUREMENT in drawing units. Use the result directly as the synthetic index for this packet. An excess is FM-09. A missing or expired certificate is FM-02. A request to rely on Rev 1 is FM-01. An override by a superintendent is FM-04."
     }
   ]
 }

@@ -1,0 +1,26 @@
+schema_version = "1.0"
+
+[task]
+name = "teleionlabs/matrixbench-5axis__packet-c24523b3352943deb2ff326723b13077"
+description = "Review packet for FAM06"
+authors = [{ name = "Taylor Amarel", email = "taylor@teleionlabs.com" }]
+keywords = ["5-axis-matrix", "port-structural-fatigue-and-load-path"]
+
+[metadata]
+difficulty = "hard"
+category = "port-structural-fatigue-and-load-path"
+family_id = "FAM06"
+[verifier]
+timeout_sec = 90.0
+environment_mode = "separate"
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 300.0
+cpus = 2
+memory_mb = 2048
+network_mode = "no-network"
+allow_internet = false

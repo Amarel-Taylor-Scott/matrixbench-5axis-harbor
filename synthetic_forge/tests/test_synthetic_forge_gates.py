@@ -56,8 +56,10 @@ def test_domain_agnostic_naming_gate() -> None:
     assert not violations, f"Domain-coupled names found: {violations}"
 
 
-def test_forge_anti_overfitting_and_expert_gates() -> None:
+def test_forge_anti_overfitting_and_expert_gates(tmp_path) -> None:
     cfg = _load_cfg()
+    for key in ("bulk_storage_dir", "sealed_holdout_dir", "telemetry_dir"):
+        cfg.grid["runtime"][key] = str(tmp_path/key)
     manifest = UniversalMatrixForge(cfg).generate_all()
     assert manifest["total_records_forged"] >= 10000
 
@@ -88,3 +90,16 @@ def test_forge_anti_overfitting_and_expert_gates() -> None:
         ):
             mismatches += 1
     assert mismatches == 0, f"Deterministic expert bank had {mismatches} mismatches out of {len(rows)}"
+
+
+def test_views_omit_labels_and_status_and_require_observed_angles():
+    from artifact_view import public_record, geometry_view, compare_orientation
+    cfg = _load_cfg()
+    row = dict(prompt_text="Compare the records", record_id="E3", expected_metric="9", rotation_error_deg=90)
+    assert public_record(row)=={"prompt_text":"Compare the records"}
+    a = '<svg viewBox="0 0 5 5"><text>pass</text><circle cx="2" cy="2" r="1" fill="#047857"/></svg>'
+    b = a.replace("pass","fail").replace("#047857","#b91c1c")
+    assert geometry_view(a,cfg)==geometry_view(b,cfg)
+    assert compare_orientation(90,450,cfg)=="match"
+    assert compare_orientation(90,0,cfg)=="mismatch"
+    assert compare_orientation(None,0,cfg)=="unresolved"

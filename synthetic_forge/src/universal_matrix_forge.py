@@ -111,7 +111,7 @@ def _apply_surface_perturbation(
 
 
 class UniversalMatrixForge:
-    """Generates balanced, zero-leakage, shortcut-immune multi-axis synthetic corpora."""
+    """Generates balanced, auditable multi-axis synthetic corpora."""
 
     def __init__(self, cfg: UniversalGridConfig) -> None:
         self.cfg = cfg
@@ -131,6 +131,11 @@ class UniversalMatrixForge:
         tok_len = int(self.cfg.math_val("short_token_len"))
         digest = hashlib.sha256(f"{prefix}:{rng.random()}".encode("utf-8")).hexdigest()[:tok_len].upper()
         return f"{prefix}-{digest}"
+
+    def _sample_interval(self, rng, lower, upper):
+        steps = int(self.cfg.math_val("sample_fraction_steps"))
+        sample = Decimal(rng.randrange(steps)) / Decimal(steps)
+        return _quantize_dec(lower + (upper - lower) * sample, self.digits)
 
     def _split_amount_into_n(self, total: Decimal, parts: int, rng: random.Random) -> list[Decimal]:
         # Always emits identical item count across all 5 states to prevent row-count shortcuts
@@ -456,13 +461,10 @@ class UniversalMatrixForge:
             int(self.cfg.math_val("rev3_min_val")) + rng.randrange(int(self.cfg.math_val("rev3_span_val")))
         )
         rev1 = rev3 + Decimal(int(self.cfg.math_val("rev1_margin_val")))
-        jitter = Decimal(rng.randrange(int(self.cfg.math_val("metric_jitter_steps")))) * Decimal(
-            self.cfg.math_val("metric_jitter_unit")
-        )
         scale_mul = Decimal(self.cfg.math_val("unit_scale_multiplier"))
-        minor_ratio = Decimal(int(self.cfg.math_val("minor_mult_num"))) / Decimal(int(self.cfg.math_val("mult_den")))
-        breach_ratio = Decimal(int(self.cfg.math_val("breach_mult_num"))) / Decimal(int(self.cfg.math_val("mult_den")))
-        compliant_frac = Decimal(self.cfg.math_val("fee_compliant_fraction"))
+        low = Decimal(self.cfg.math_val("distance_low"))
+        high = Decimal(self.cfg.math_val("distance_high"))
+        margin = self._sample_interval(rng, low, high)
 
         base_date = dt.date(
             int(self.cfg.math_val("date_base_year")),
@@ -483,12 +485,8 @@ class UniversalMatrixForge:
         if cal_attached:
             cal_table[rng.randrange(wl_n)] = {"cal_id": target_cal_id, "expiry": _format_date(cert_exp_date, pert["id"])}
 
-        if state_id in ("E0_CLEAR_COMPLIANT", "E1_AMBIGUOUS_ABSTAIN", "E2_MINOR_REMEDIABLE"):
-            measured = _quantize_dec(rev3 * compliant_frac + jitter, self.digits)
-        elif state_id == "E3_CRITICAL_SINGLE_HOP":
-            measured = _quantize_dec(rev3 * breach_ratio + jitter, self.digits)
-        else:
-            measured = _quantize_dec(rev3 * minor_ratio + jitter, self.digits)
+        sign = 1 if state_id in ("E3_CRITICAL_SINGLE_HOP", "E4_COMPOUND_CAMOUFLAGED") else -1
+        measured = _quantize_dec(rev3 * (1 + sign * margin), self.digits)
 
         disp_measured = _quantize_dec(measured * scale_mul, self.digits) if pert["id"] == "P1_UNIT_SCALE_SHIFT" else measured
         disp_rev3 = _quantize_dec(rev3 * scale_mul, self.digits) if pert["id"] == "P1_UNIT_SCALE_SHIFT" else rev3
@@ -579,12 +577,14 @@ class UniversalMatrixForge:
         spec_hash_pass1 = self._rand_token(rng, "SPC")
         spec_hash_active = self._rand_token(rng, "SPC") if state_id == "E4_COMPOUND_CAMOUFLAGED" else spec_hash_pass1
 
+        gap = Decimal(self.cfg.math_val("ratio_margin"))
         if state_id in ("E0_CLEAR_COMPLIANT", "E1_AMBIGUOUS_ABSTAIN"):
-            expert_res = _quantize_dec(res_thresh * compliant_frac, self.digits)
+            lower, upper = compliant_frac, 1 - gap
         elif state_id == "E2_MINOR_REMEDIABLE":
-            expert_res = _quantize_dec(res_thresh * minor_mult, self.digits)
+            lower, upper = 1 + gap, breach_mult - gap
         else:
-            expert_res = _quantize_dec(res_thresh * breach_mult, self.digits)
+            lower, upper = breach_mult + gap, breach_mult + minor_mult
+        expert_res = self._sample_interval(rng, res_thresh * lower, res_thresh * upper)
 
         health_str = ", ".join(health_table)
         base_text = (
@@ -640,7 +640,7 @@ class UniversalMatrixForge:
     ) -> dict[str, Any]:
         pad = int(self.cfg.math_val("id_zero_pad"))
         pert_len = int(self.cfg.math_val("pert_code_len"))
-        base_case_id = f"{track_id}-{split_name.upper()}-{index // len(self.perturbations):0{pad}d}"
+        base_case_id = f"{track_id}-{split_name.upper()}-{index:0{pad}d}"
         record_id = f"{track_id}-{split_name.upper()}-{index:0{pad}d}-{pert['id'][:pert_len]}"
         return {
             "record_id": record_id,
@@ -683,8 +683,10 @@ class UniversalMatrixForge:
         for track_id, builder in builders.items():
             for split_name, count in split_weights.items():
                 rng = self._deterministic_rng(f"{track_id}:{split_name}")
+                labels = [self.states[i % len(self.states)] for i in range(int(count))]
+                self._deterministic_rng(f"allocation:{track_id}:{split_name}").shuffle(labels)
                 for idx in range(int(count)):
-                    state_id = self.states[idx % len(self.states)]
+                    state_id = labels[idx]
                     pert = self.perturbations[idx % len(self.perturbations)]
                     rec = builder(split_name, idx, state_id, pert, rng)
                     if split_name == "sealed_private_holdout":
@@ -692,12 +694,17 @@ class UniversalMatrixForge:
                     else:
                         public_rows.append(rec)
 
-            for state_idx, state_id in enumerate(self.states):
+            twin_states = list(self.states)
+            self._deterministic_rng(f"pairs:{track_id}").shuffle(twin_states)
+            for state_idx, state_id in enumerate(twin_states):
                 for pert in self.perturbations:
                     twin_rng = self._deterministic_rng(f"TWIN:{track_id}:{state_idx}")
                     rec = builder("ood_stress", state_idx, state_id, pert, twin_rng)
-                    rec["base_case_id"] = f"TWIN-{track_id}-{state_id}"
-                    rec["record_id"] = f"TWIN-{track_id}-{state_id}-{pert['id']}"
+                    rec["base_case_id"] = f"TWIN-{track_id}-{state_idx}"
+                    rec["record_id"] = f"{rec['base_case_id']}-{pert['id']}"
+                    rec["record_sha256"] = hashlib.sha256(
+                        f"{rec['record_id']}|{state_id}|{rec['expected_metric']}|{rec['prompt_text']}".encode()
+                    ).hexdigest()
                     perturbation_twin_rows.append(rec)
 
         pub_parquet = bulk_dir / "matrixbench_synthetic_public_v2.parquet"

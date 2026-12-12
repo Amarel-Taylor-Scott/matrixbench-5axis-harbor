@@ -1,4 +1,0 @@
-RECORD_TYPE: TRACEABILITY_AND_CALIBRATION_PACKET
-INSPECTION_DATE: 2026-11-25
-ATTACHMENT_STATUS: MISSING_NOT_UPLOADED_IN_PACKET
-NOTE: Physical/statutory verification certificate omitted from submission; cannot verify compliance or fault without missing record.

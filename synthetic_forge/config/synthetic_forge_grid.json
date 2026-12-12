@@ -10,7 +10,12 @@
     },
     "records_per_track_split": {
       "type": "choice",
-      "choices": [200, 500, 1000, 2000],
+      "choices": [
+        200,
+        500,
+        1000,
+        2000
+      ],
       "default": 500
     },
     "perturbation_count": {
@@ -33,17 +38,30 @@
     },
     "stop_head_agreement_threshold": {
       "type": "choice",
-      "choices": [0.85, 0.9, 0.95, 1.0],
+      "choices": [
+        0.85,
+        0.9,
+        0.95,
+        1.0
+      ],
       "default": 1.0
     },
     "min_entropy_ratio": {
       "type": "choice",
-      "choices": [0.9, 0.95, 0.99],
+      "choices": [
+        0.9,
+        0.95,
+        0.99
+      ],
       "default": 0.99
     },
     "max_shortcut_ood_accuracy": {
       "type": "choice",
-      "choices": [0.45, 0.55, 0.65],
+      "choices": [
+        0.45,
+        0.55,
+        0.65
+      ],
       "default": 0.55
     },
     "cv_folds_avauc": {
@@ -54,7 +72,11 @@
     },
     "tfidf_max_features": {
       "type": "choice",
-      "choices": [500, 1500, 3000],
+      "choices": [
+        500,
+        1500,
+        3000
+      ],
       "default": 1500
     },
     "cloud_request_timeout_s": {
@@ -65,7 +87,12 @@
     },
     "cloud_max_tokens": {
       "type": "choice",
-      "choices": [256, 512, 1024, 1536],
+      "choices": [
+        256,
+        512,
+        1024,
+        1536
+      ],
       "default": 1024
     },
     "cloud_eval_samples_per_track": {
@@ -150,7 +177,23 @@
     "mult_den": 10,
     "conf_min_bps": 72,
     "conf_span_bps": 25,
-    "date_jitter_days": 90
+    "date_jitter_days": 90,
+    "er_scale_total_entities": 50000,
+    "er_scale_hub_count": 250,
+    "er_scale_phoenix_rings": 600,
+    "er_scale_typo_pairs": 1200,
+    "er_scale_ring_size": 3,
+    "er_scale_hub_degree_cap": 6,
+    "er_scale_fs_threshold_bps": 65,
+    "er_scale_weight_addr_bps": 45,
+    "er_scale_weight_officer_bps": 40,
+    "er_scale_weight_token_bps": 70,
+    "er_scale_weight_name_bps": 35,
+    "cloud_eval_concurrency": 5,
+    "sample_fraction_steps": 10000,
+    "distance_low": "0.01",
+    "distance_high": "0.18",
+    "ratio_margin": "0.01"
   },
   "split_weights": {
     "train": 1000,
@@ -228,7 +271,10 @@
       "@cf/qwen/qwen3.8-27b",
       "@cf/meta/llama-4-scout-17b-16e-instruct",
       "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
-    ]
+    ],
+    "geometry_ink": "#263f50",
+    "geometry_paper": "#ffffff",
+    "angle_cycle": "360"
   },
   "pii_forbidden_patterns": [
     "\\b\\d{3}-\\d{2}-\\d{4}\\b",

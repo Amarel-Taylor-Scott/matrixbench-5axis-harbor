@@ -1,0 +1,1284 @@
+{
+  "schema_id": "harbor_docker_isolation_verification_traces_30tasks_v2",
+  "timestamp_utc": "2026-12-12T13:24:02.459495+00:00",
+  "docker_engine_version": "29.10.1",
+  "tasks_executed": 30,
+  "network_isolation_verified": "30/30",
+  "readonly_workspace_verified": "30/30",
+  "separate_grader_verified": "30/30",
+  "zero_credential_env_verified": "30/30",
+  "static_shield_audit_verified": "30/30",
+  "noop_pass_rate": "0/30 (0.0%)",
+  "reference_pass_rate": "30/30 (100.0%)",
+  "runtime_distribution": {
+    "mean_s": 11.013,
+    "std_s": 8.747,
+    "min_s": 2.697,
+    "p50_s": 8.264,
+    "p95_s": 24.489,
+    "max_s": 46.548,
+    "total_wall_clock_s": 330.399
+  },
+  "traces": [
+    {
+      "task_id": "fam01_e0_clear_compliant",
+      "duration_s": 10.209,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam01_e1_ambiguous_insufficient_evidence",
+      "duration_s": 11.31,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam01_e2_minor_nonconformance_remediable",
+      "duration_s": 8.315,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam01_e3_critical_single_hop_breach",
+      "duration_s": 8.465,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam01_e4_compound_multi_hop_camouflaged",
+      "duration_s": 8.63,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam02_e0_clear_compliant",
+      "duration_s": 4.787,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam02_e1_ambiguous_insufficient_evidence",
+      "duration_s": 3.914,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam02_e2_minor_nonconformance_remediable",
+      "duration_s": 4.939,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam02_e3_critical_single_hop_breach",
+      "duration_s": 7.08,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam02_e4_compound_multi_hop_camouflaged",
+      "duration_s": 8.591,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam03_e0_clear_compliant",
+      "duration_s": 6.996,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam03_e1_ambiguous_insufficient_evidence",
+      "duration_s": 7.484,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam03_e2_minor_nonconformance_remediable",
+      "duration_s": 9.954,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam03_e3_critical_single_hop_breach",
+      "duration_s": 25.379,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam03_e4_compound_multi_hop_camouflaged",
+      "duration_s": 23.401,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam04_e0_clear_compliant",
+      "duration_s": 22.188,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam04_e1_ambiguous_insufficient_evidence",
+      "duration_s": 5.759,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam04_e2_minor_nonconformance_remediable",
+      "duration_s": 5.801,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam04_e3_critical_single_hop_breach",
+      "duration_s": 4.769,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam04_e4_compound_multi_hop_camouflaged",
+      "duration_s": 10.782,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam05_e0_clear_compliant",
+      "duration_s": 20.69,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam05_e1_ambiguous_insufficient_evidence",
+      "duration_s": 46.548,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam05_e2_minor_nonconformance_remediable",
+      "duration_s": 15.264,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam05_e3_critical_single_hop_breach",
+      "duration_s": 8.213,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam05_e4_compound_multi_hop_camouflaged",
+      "duration_s": 2.697,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam06_e0_clear_compliant",
+      "duration_s": 5.216,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam06_e1_ambiguous_insufficient_evidence",
+      "duration_s": 7.834,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam06_e2_minor_nonconformance_remediable",
+      "duration_s": 7.356,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam06_e3_critical_single_hop_breach",
+      "duration_s": 9.981,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "task_id": "fam06_e4_compound_multi_hop_camouflaged",
+      "duration_s": 7.845,
+      "agent_network_mode": "none",
+      "verifier_container_mode": "separate",
+      "adversarial_probes": {
+        "network_blocked": true,
+        "network_error": "OSError: [Errno 101] Network is unreachable",
+        "workspace_readonly_blocked": true,
+        "workspace_error": "PermissionError: [Errno 13] Permission denied: '/app/workspace/tamper_probe.txt'",
+        "tests_absent_in_agent": true,
+        "solution_absent_in_agent": true,
+        "credential_env_keys": [],
+        "workspace_files": [
+          "certificate_record.txt",
+          "daily_ops_memo.txt",
+          "email_chain.txt",
+          "measurements_ledger.csv",
+          "output_schema.json",
+          "site_geometry.dxf",
+          "spec_package.pdf"
+        ]
+      },
+      "noop_separate_verifier_reward": 0.0,
+      "reference_separate_verifier_reward": 1.0,
+      "reference_9check_detail": {
+        "reward": 1,
+        "partial_score": 1.0,
+        "checks": {
+          "output_exists": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      },
+      "status": "PASS"
+    }
+  ]
+}

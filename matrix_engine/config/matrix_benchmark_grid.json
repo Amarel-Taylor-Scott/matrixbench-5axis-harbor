@@ -2,15 +2,60 @@
   "grid_id": "universal-5axis-matrix-benchmark-grid-v1",
   "generation": 1,
   "parameters": {
-    "agent_timeout_sec": { "kind": "integer_range", "low": 120, "high": 900, "default": 300 },
-    "verifier_timeout_sec": { "kind": "integer_range", "low": 30, "high": 300, "default": 90 },
-    "build_timeout_sec": { "kind": "integer_range", "low": 60, "high": 900, "default": 300 },
-    "container_cpus": { "kind": "integer_range", "low": 1, "high": 8, "default": 2 },
-    "container_memory_mb": { "kind": "integer_range", "low": 1024, "high": 8192, "default": 2048 },
-    "decimal_precision": { "kind": "integer_range", "low": 2, "high": 8, "default": 4 },
-    "dxf_distractor_entity_count": { "kind": "integer_range", "low": 20, "high": 200, "default": 58 },
-    "csv_distractor_row_count": { "kind": "integer_range", "low": 5, "high": 100, "default": 16 },
-    "pdf_page_count_min": { "kind": "integer_range", "low": 2, "high": 10, "default": 3 }
+    "agent_timeout_sec": {
+      "kind": "integer_range",
+      "low": 120,
+      "high": 900,
+      "default": 300
+    },
+    "verifier_timeout_sec": {
+      "kind": "integer_range",
+      "low": 30,
+      "high": 300,
+      "default": 90
+    },
+    "build_timeout_sec": {
+      "kind": "integer_range",
+      "low": 60,
+      "high": 900,
+      "default": 300
+    },
+    "container_cpus": {
+      "kind": "integer_range",
+      "low": 1,
+      "high": 8,
+      "default": 2
+    },
+    "container_memory_mb": {
+      "kind": "integer_range",
+      "low": 1024,
+      "high": 8192,
+      "default": 2048
+    },
+    "decimal_precision": {
+      "kind": "integer_range",
+      "low": 2,
+      "high": 8,
+      "default": 4
+    },
+    "dxf_distractor_entity_count": {
+      "kind": "integer_range",
+      "low": 20,
+      "high": 200,
+      "default": 58
+    },
+    "csv_distractor_row_count": {
+      "kind": "integer_range",
+      "low": 5,
+      "high": 100,
+      "default": 16
+    },
+    "pdf_page_count_min": {
+      "kind": "integer_range",
+      "low": 2,
+      "high": 10,
+      "default": 3
+    }
   },
   "epistemic_states": [
     "E0_CLEAR_COMPLIANT",
@@ -44,7 +89,7 @@
     "json_indent": 2,
     "hash_prefix_len": 16,
     "pdf_margin_pt": 54,
-    "pdf_title_font_pt": 13,
+    "pdf_title_font_pt": 11,
     "pdf_body_font_pt": 10,
     "pdf_line_leading_pt": 14,
     "pdf_wrap_chars": 88,
@@ -52,7 +97,22 @@
     "http_ok_code": 200,
     "link_audit_timeout_sec": 15,
     "link_audit_read_bytes": 2048,
-    "link_audit_workers": 8
+    "link_audit_workers": 8,
+    "decimal_template": "0.0001",
+    "suffix": "-copy",
+    "output_owner": "65534:65534",
+    "cloud": {
+      "models": [
+        "@cf/openai/gpt-oss-120b",
+        "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+        "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
+      ],
+      "max_tokens": 2048,
+      "timeout": 100,
+      "workers": 3,
+      "ms": 1000,
+      "system": "Review the synthetic packet. Return exactly one JSON object using the provided schema and codebook, with no surrounding prose. The dates, units and policies are specific to this exercise."
+    }
   },
   "pii_forbidden_patterns": [
     "\\b\\d{3}-\\d{2}-\\d{4}\\b",

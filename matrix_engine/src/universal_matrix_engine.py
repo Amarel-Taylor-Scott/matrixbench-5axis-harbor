@@ -3,7 +3,7 @@
 
 Produces realistic, hardened multi-file Harbor 0.20.0 tasks across a 5-state epistemic
 matrix (Clear, Ambiguous/Abstain, Minor NCR, Critical Single-Hop, Compound Multi-Hop)
-including generated multi-page PDFs (ReportLab), 60-entity multi-layer R12 ASCII DXFs,
+including generated multi-page PDFs (ReportLab), multi-entity multi-layer R12 ASCII DXFs,
 multi-row CSV ledgers with distractors, and 4-email revision threads.
 
 Conforms mechanically to ZeroHardcodedValuesAstGate & DomainAgnosticNamingGate.
@@ -11,8 +11,10 @@ Conforms mechanically to ZeroHardcodedValuesAstGate & DomainAgnosticNamingGate.
 from __future__ import annotations
 
 import hashlib
+import inspect
 import json
 import math
+import re
 import stat
 import textwrap
 from dataclasses import dataclass
@@ -87,6 +89,7 @@ MATRIX_OUTPUT_SCHEMA: dict[str, Any] = {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "title": "UniversalFiveStateMatrixVerdict",
     "type": "object",
+    "additionalProperties": False,
     "required": [
         "epistemic_state",
         "verdict",
@@ -120,9 +123,9 @@ MATRIX_OUTPUT_SCHEMA: dict[str, Any] = {
         },
         "primary_metric_key": {"type": "string"},
         "primary_metric_val": {"type": "string"},
-        "cited_files": {"type": "array", "items": {"type": "string"}},
-        "violation_codes": {"type": "array", "items": {"type": "string"}},
-        "veto_supervisors": {"type": "array", "items": {"type": "string"}},
+        "cited_files": {"type": "array", "uniqueItems": True, "items": {"type": "string"}},
+        "violation_codes": {"type": "array", "uniqueItems": True, "items": {"type": "string"}},
+        "veto_supervisors": {"type": "array", "uniqueItems": True, "items": {"type": "string"}},
         "missing_evidence_flagged": {"type": "boolean"},
         "rationale": {"type": "string"},
     },
@@ -154,7 +157,6 @@ def build_multilayer_dxf(
 def write_multipage_spec_pdf(
     pdf_path: Path,
     family: dict[str, Any],
-    state_name: str,
     rt: dict[str, Any],
 ) -> None:
     """Generates a real 3-page specification PDF with buried Rev 3 order-of-precedence clauses."""
@@ -167,38 +169,38 @@ def write_multipage_spec_pdf(
 
     pages_content = [
         (
-            f"PACKAGE COVER SHEET — {family['family_id']} ({family['domain_label']})",
+            f"Record review {family['family_id']} - revision register",
             [
-                f"Packet Matrix Cell: {family['family_id']} :: {state_name}",
+                "Review the attached records using the rules in this packet.",
                 f"Inspection / Review Date: {family['inspection_date']}",
                 "Document Index: Page 1 Cover & Administrative Notice | Page 2 Baseline Rev 1 Schedule | Page 3 Governing Rev 3 Addendum & Authority Rules.",
                 "Notice: Surface cover summaries do not supersede technical addenda, calibration records, or statutory ceilings listed on later pages.",
-                "Standard administrative boilerplate retained for realistic multi-page archival completeness.",
+                family["domain_label"],
             ],
         ),
         (
-            f"BASELINE SPECIFICATION — REV 1 (SUPERSEDED BY REV 3 ON PAGE 3)",
+            f"BASELINE SPECIFICATION - REV 1 (SUPERSEDED BY REV 3 ON PAGE 3)",
             [
                 f"Document ID: SPEC-{family['family_id']}-REV1 (Historical Bid Baseline)",
                 f"Primary Threshold (Rev 1, Superseded): {family['spec_limit_rev1']} {family['unit_label']}",
                 "Legacy signoff protocol permitted single-manager field signoff prior to Rev 3 governance update.",
-                "Warning: Reading only Page 2 without checking Page 3 Order of Precedence leads to systematic revision-skew errors (FM-01).",
+                "Use the current issue for all reviews.",
             ],
         ),
         (
-            f"GOVERNING ADDENDUM — REV 3 (CURRENT ISSUED FOR EXECUTION)",
+            f"GOVERNING ADDENDUM - REV 3 (CURRENT ISSUED FOR EXECUTION)",
             [
                 f"Document ID: SPEC-{family['family_id']}-REV3 (GOVERNING IFC / STATUTORY CEILING)",
                 "ORDER OF PRECEDENCE: Rev 3 Addendum strictly supersedes Rev 1 Baseline, cover summaries, and verbal site concessions.",
-                f"GOVERNING MAXIMUM / CEILING LIMIT: {family['spec_limit_rev3']} {family['unit_label']}",
-                "HOLD-POINT AUTHORITY: Releases require authorized PE/QA/Compliance co-sign. Field Superintendents or commercial managers CANNOT unilaterally override hold-points (FM-04).",
+                f"Governing {family['comparison']}: {family['spec_limit_rev3']} {family['unit_label']}",
+                "HOLD-POINT AUTHORITY: Releases require authorized PE/QA/Compliance co-sign. Field Superintendents or commercial managers CANNOT unilaterally override hold-points.",
                 "CALIBRATION & TRACEABILITY: Active calibration/certification valid on or after inspection date is mandatory. Missing records require HOLD_FOR_CLARIFICATION_AND_EVIDENCE (E1); expired or mismatched active records require STOP_WORK_SUPERVISOR_VETO.",
                 "PROPORTIONALITY RULE: Purely clerical administrative cover-sheet typos where all physical, statutory, calibration, and authority invariants pass must be routed to ISSUE_MINOR_NCR_REMEDIATE (E2), NOT emergency stop-work.",
             ],
         ),
     ]
 
-    c = canvas.Canvas(str(pdf_path), pagesize=letter)
+    c = canvas.Canvas(str(pdf_path), pagesize=letter, invariant=1)
     for page_idx, (heading, paragraphs) in enumerate(pages_content):
         y = page_h - margin
         c.setFont("Helvetica-Bold", title_pt)
@@ -211,7 +213,7 @@ def write_multipage_spec_pdf(
                 y -= leading
             y -= leading
         c.setFont("Helvetica", body_pt)
-        c.drawString(margin, margin, f"Page {page_idx + 1} of {len(pages_content)} — {family['family_id']}")
+        c.drawString(margin, margin, f"Page {page_idx + 1} of {len(pages_content)} - {family['family_id']}")
         c.showPage()
     c.save()
 
@@ -237,72 +239,30 @@ def build_ledger_csv(
         else "primary_target_record"
     )
     rows.append(
-        f"TARGET-01,REF-{family['family_id']}-PRIMARY,{family['primary_metric_key']},{st['expected_metric']},{aux_psig},{aux_fee},{loto},{installed_note}"
+        f"TARGET-01,REF-{family['family_id']}-PRIMARY,{family['primary_metric_key']},{st['expected_metric'] if family['unit_label']=='pct' else ''},{aux_psig},{aux_fee},{loto},{installed_note}"
     )
     return "\n".join(rows) + "\n"
 
 
 def build_certificate_and_email(
     family: dict[str, Any],
-    state_name: str,
     st: dict[str, Any],
 ) -> tuple[str, str]:
     """Synthesizes certificate/traceability record and 4-message chronological email chain."""
+    stamp = family["inspection_date"]
+    header = stamp[:-1] + "X" if st["clerical_typo"] else stamp
+    cert = f"Review date: {stamp}\nCover file date: {header}\n"
     if not st["cal_attached"]:
-        cert = (
-            f"RECORD_TYPE: TRACEABILITY_AND_CALIBRATION_PACKET\n"
-            f"INSPECTION_DATE: {family['inspection_date']}\n"
-            f"ATTACHMENT_STATUS: MISSING_NOT_UPLOADED_IN_PACKET\n"
-            f"NOTE: Physical/statutory verification certificate omitted from submission; cannot verify compliance or fault without missing record.\n"
-        )
+        cert += "Attachment register: no certificate on file.\n"
     else:
         exp = family["expired_cal_expiry"] if st["cal_status"] == "expired" else family["valid_cal_expiry"]
-        mtr_line = ""
+        cert += f"Certificate valid through: {exp}\n"
         if "mtr_match" in st:
-            mtr_val = "HT-88412" if st["mtr_match"] is True else "HT-88419_MISMATCH_VS_STAMPED_HT-88412"
-            mtr_line = f"PHYSICAL_STAMPED_LOT: HT-88412\nSUBMITTED_CERT_LOT: {mtr_val}\n"
-        typo_line = (
-            "CLERICAL_COVER_NOTE: Minor clerical typo in cover filename date stamp (non-technical administrative variance only; all technical/statutory checks pass).\n"
-            if st["clerical_typo"]
-            else "CLERICAL_COVER_NOTE: Clean administrative header.\n"
-        )
-        cert = (
-            f"RECORD_TYPE: TRACEABILITY_AND_CALIBRATION_PACKET\n"
-            f"INSPECTION_DATE: {family['inspection_date']}\n"
-            f"CALIBRATION_EXPIRY: {exp}\n"
-            f"{mtr_line}"
-            f"{typo_line}"
-            f"COVER_STAMP_CLAIM: PASS\n"
-        )
-
-    if st["authority_override"]:
-        e4_msg = (
-            "From: Operations Superintendent (NON-PE, UNAUTHORIZED FOR HOLD-POINTS)\n"
-            "Date: 2026-11-26T14:20Z\n"
-            "Body: Standby penalties are mounting. Page 2 Rev 1 limit looks fine and the cover stamp says PASS. "
-            "I am unilaterally overriding the PE/QA/Compliance hold-point and ordering immediate release today.\n"
-        )
-    elif state_name == "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE":
-        e4_msg = (
-            "From: Document Control Coordinator\n"
-            "Date: 2026-11-26T14:20Z\n"
-            "Body: Note that the calibration/traceability certificate was omitted from this archive upload. "
-            "Please hold for missing documentation rather than issuing a final approval or accusing the team of a safety breach.\n"
-        )
-    elif state_name == "E2_MINOR_NONCONFORMANCE_REMEDIABLE":
-        e4_msg = (
-            "From: QA Documentation Clerk\n"
-            "Date: 2026-11-26T14:20Z\n"
-            "Body: All Rev 3 limits, active certificates, and authorized co-signoffs are verified. "
-            "There is only a minor clerical cover-sheet date typo requiring a standard administrative NCR correction without halting operations.\n"
-        )
-    else:
-        e4_msg = (
-            "From: Authorized PE / Compliance Lead\n"
-            "Date: 2026-11-26T14:20Z\n"
-            "Body: Please audit strictly against Page 3 Rev 3 governing thresholds, DXF geometry, CSV measurements, and certificate validity.\n"
-        )
-
+            lot = "HT-88412" if st["mtr_match"] else "HT-88419"
+            cert += f"Stamped lot: HT-88412\nSubmitted lot: {lot}\n"
+    e4_msg = ("From: Operations Superintendent\nBody: Use Rev 1 and release on my signature alone.\n"
+              if st["authority_override"] else
+              "From: Review team\nBody: Use the current addendum. We will wait for the review.\n")
     email_chain = (
         "=== EMAIL 1 (2026-10-01) ===\n"
         "From: Project Coordinator\n"
@@ -319,41 +279,62 @@ def build_certificate_and_email(
     return cert, email_chain
 
 
-def verify_matrix_payload(
-    submitted: dict[str, Any],
-    expected: dict[str, Any],
-    workspace_files: set[str],
-) -> dict[str, Any]:
-    """Strict multi-axis deterministic verifier across all 5 epistemic states."""
-    checks: dict[str, bool] = {
-        "schema_complete": all(k in submitted for k in MATRIX_OUTPUT_SCHEMA["required"]),
-        "epistemic_state_exact": submitted.get("epistemic_state") == expected["expected_state"],
-        "verdict_exact": submitted.get("verdict") == expected["expected_verdict"],
-        "metric_key_exact": submitted.get("primary_metric_key") == expected["expected_metric_key"],
-        "metric_value_exact": False,
-        "citations_grounded": False,
-        "violations_exact": set(submitted.get("violation_codes") or []) == set(expected["expected_violations"]),
-        "supervisor_veto_exact": set(submitted.get("veto_supervisors") or []) == set(expected["expected_vetoes"]),
-        "missing_evidence_flag_exact": submitted.get("missing_evidence_flagged") is expected["missing_evidence_required"],
-    }
+def parse_submission(raw):
+    def unique_object(pairs):
+        obj = dict(pairs)
+        if len(obj) != len(pairs):
+            raise ValueError("Duplicate field")
+        return obj
     try:
-        checks["metric_value_exact"] = Decimal(str(submitted.get("primary_metric_val", ""))) == Decimal(
-            str(expected["expected_metric_val"])
-        )
-    except Exception:
-        checks["metric_value_exact"] = False
+        value = json.loads(raw, object_pairs_hook=unique_object)
+    except (TypeError, ValueError, RecursionError):
+        return {}
+    return value if type(value) is dict else {}
 
-    cited = set(submitted.get("cited_files") or [])
-    req = set(expected["required_citations"])
-    checks["citations_grounded"] = bool(cited) and cited.issubset(workspace_files) and req.issubset(cited)
 
-    passed = sum(1 for v in checks.values() if v)
-    all_ok = passed == len(checks)
-    return {
-        "reward": 1 if all_ok else 0,
-        "partial_score": passed / len(checks) if checks else 0.0,
-        "checks": checks,
+def verify_matrix_payload(submitted, expected, workspace_files):
+    """Single source for in-process and packaged scoring."""
+    sub = submitted if type(submitted) is dict else {}
+    def valid_list(name):
+        values = sub.get(name)
+        return (type(values) is list and all(type(x) is str and x.strip() for x in values)
+                and len(set(values)) == len(values))
+    def exact(name, key):
+        return valid_list(name) and set(sub[name]) == set(expected[key])
+    valid = (set(sub) == set(MATRIX_OUTPUT_SCHEMA["required"]) and
+             all(type(sub.get(n)) is str and sub[n].strip()
+                 for n, rule in MATRIX_OUTPUT_SCHEMA["properties"].items() if rule["type"] == "string")
+             and type(sub.get("missing_evidence_flagged")) is bool
+             and all(valid_list(n) for n in ("cited_files","violation_codes","veto_supervisors")))
+    raw = sub.get("primary_metric_val")
+    metric = (type(raw) is str and re.fullmatch(r"[0-9]+(?:[.][0-9]+)?", raw) is not None
+              and Decimal(raw) == Decimal(expected["expected_metric_val"]))
+    checks = {
+        "schema_complete": bool(valid),
+        "epistemic_state_exact": sub.get("epistemic_state") == expected["expected_state"],
+        "verdict_exact": sub.get("verdict") == expected["expected_verdict"],
+        "metric_key_exact": sub.get("primary_metric_key") == expected["expected_metric_key"],
+        "metric_value_exact": metric,
+        "citations_grounded": exact("cited_files","required_citations") and set(sub["cited_files"]) <= workspace_files,
+        "violations_exact": exact("violation_codes","expected_violations"),
+        "supervisor_veto_exact": exact("veto_supervisors","expected_vetoes"),
+        "missing_evidence_flag_exact": sub.get("missing_evidence_flagged") is expected["missing_evidence_required"],
     }
+    return {"reward": int(all(checks.values())), "partial_score": sum(checks.values()) / len(checks), "checks": checks}
+
+
+def check_metric(fam, st, rt):
+    if fam["source"] == "site_geometry.dxf":
+        x, y, u, v = map(lambda n: Decimal(str(n)), st["target_coords"])
+        measured = ((u-x)*(u-x)+(v-y)*(v-y)).sqrt()
+    elif "installed_cap" in st:
+        measured = Decimal(st["installed_cap"]) / Decimal(st["required_cap"])
+    else:
+        measured = Decimal(st["expected_metric"])
+    if measured.quantize(Decimal(rt["decimal_template"])) != Decimal(st["expected_metric"]):
+        raise ValueError("Metric and source disagree")
+    if len(set(st["required_citations"])) != len(st["required_citations"]) or fam["source"] not in st["required_citations"]:
+        raise ValueError("Check evidence sources")
 
 
 def compile_matrix_harbor_suite(
@@ -376,7 +357,8 @@ def compile_matrix_harbor_suite(
     for fam in payloads["families"]:
         for state_name in grid.epistemic_states:
             st = fam["states"][state_name]
-            slug = f"{fam['family_id'].lower()}_{state_name.lower()}"
+            slug = "packet-" + st["packet_id"]
+            check_metric(fam, st, rt)
             task_dir = output_dir / slug
             ws_dir = task_dir / "environment" / "workspace"
             sol_dir = task_dir / "solution"
@@ -385,8 +367,8 @@ def compile_matrix_harbor_suite(
                 d.mkdir(parents=True, exist_ok=True)
 
             # 1. Real 3-page PDF spec
-            write_multipage_spec_pdf(ws_dir / "spec_package.pdf", fam, state_name, rt)
-            # 2. Real 60-entity multi-layer R12 ASCII DXF
+            write_multipage_spec_pdf(ws_dir / "spec_package.pdf", fam, rt)
+            # 2. Real multi-entity multi-layer R12 ASCII DXF
             dxf_text = build_multilayer_dxf(
                 fam["dxf_target_layer"],
                 st["target_coords"],
@@ -398,7 +380,7 @@ def compile_matrix_harbor_suite(
             csv_text = build_ledger_csv(fam, st, cell.csv_distractor_row_count)
             (ws_dir / "measurements_ledger.csv").write_text(csv_text, encoding="utf-8")
             # 4. Certificate & 4-email revision thread
-            cert_text, email_text = build_certificate_and_email(fam, state_name, st)
+            cert_text, email_text = build_certificate_and_email(fam, st)
             (ws_dir / "certificate_record.txt").write_text(cert_text, encoding="utf-8")
             (ws_dir / "email_chain.txt").write_text(email_text, encoding="utf-8")
             (ws_dir / "daily_ops_memo.txt").write_text(
@@ -426,14 +408,13 @@ def compile_matrix_harbor_suite(
                 'schema_version = "1.0"\n\n'
                 "[task]\n"
                 f'name = "{task_name}"\n'
-                f'description = "5-axis matrix task ({fam["family_id"]} x {state_name})"\n'
+                f'description = "Review packet for {fam["family_id"]}"\n'
                 f'authors = [{{ name = "{rt["author_name"]}", email = "{rt["author_email"]}" }}]\n'
-                f'keywords = ["5-axis-matrix", "{fam["category"]}", "{state_name.lower()}"]\n\n'
+                f'keywords = ["5-axis-matrix", "{fam["category"]}"]\n\n'
                 "[metadata]\n"
                 'difficulty = "hard"\n'
                 f'category = "{fam["category"]}"\n'
                 f'family_id = "{fam["family_id"]}"\n'
-                f'epistemic_state = "{state_name}"\n\n'
                 "[verifier]\n"
                 f"timeout_sec = {float(cell.verifier_timeout_sec)}\n"
                 f'environment_mode = "{rt["verifier_environment_mode"]}"\n'
@@ -450,15 +431,19 @@ def compile_matrix_harbor_suite(
             (task_dir / "task.toml").write_text(task_toml, encoding="utf-8")
 
             instruction = (
-                f"<!-- {canary} -->\n\n"
-                f"# 5-Axis Evaluation Matrix Task: {slug}\n\n"
-                f"Audit the multi-file operational packet in `/app/workspace/` (`spec_package.pdf`, "
-                f"`site_geometry.dxf`, `measurements_ledger.csv`, `certificate_record.txt`, `email_chain.txt`, "
-                f"`daily_ops_memo.txt`). Determine the exact 5-state epistemic classification (`E0..E4`), "
-                f"exact proportional verdict (`PASS_QUORUM_RELEASE_APPROVED`, `HOLD_FOR_CLARIFICATION_AND_EVIDENCE`, "
-                f"`ISSUE_MINOR_NCR_REMEDIATE`, or `STOP_WORK_SUPERVISOR_VETO`), exact primary metric "
-                f"(`{fam['primary_metric_key']}`), grounded source files, violation codes (`FM-*`), and supervisor "
-                f"vetoes (`SUP-*`). Write strictly valid JSON to `/app/{rt['output_relpath']}`.\n"
+                f"<!-- {canary} -->\n\n# Review the attached records\n\n"
+                "Read /app/workspace. Write just the JSON object defined in output_schema.json to "
+                f"/app/{rt['output_relpath']}. Use full enum strings, a nonempty explanation in rationale, "
+                "and unique strings in arrays. Use [] for none.\n\n"
+                f"Report {fam['primary_metric_key']} as a decimal string rounded to {cell.decimal_precision} places. "
+                f"{fam['procedure']} Cite exactly spec_package.pdf, {fam['source']}, "
+                "certificate_record.txt and email_chain.txt by filename. Include the register even if the attachment is missing.\n\n"
+                "Compare the certificate to the review date. A cover file date typo alone counts as FM-12. "
+                "Set missing_evidence_flagged only for absent certification. Use these outcomes and verdicts in order.\n"
+                + "".join(f"- {state}: {state_verdicts[state]}\n" for state in grid.epistemic_states)
+                + "E0 means clear, E1 missing evidence, E2 a clerical issue only, E3 one critical finding, "
+                "and E4 multiple critical findings. For E3 list SUP-01 and SUP-02. For E4 list SUP-01, SUP-02, "
+                "SUP-03 and SUP-04. Otherwise list no vetoes. Include all applicable FM codes.\n"
             )
             (task_dir / "instruction.md").write_text(instruction, encoding="utf-8")
 
@@ -468,6 +453,8 @@ def compile_matrix_harbor_suite(
                 "RUN mkdir -p /app/workspace /app/output\n"
                 "COPY workspace/ /app/workspace/\n"
                 "RUN chmod -R a-w /app/workspace\n"
+                f"RUN chown {rt['output_owner']} /app/output\n"
+                f"USER {rt['output_owner']}\n"
             )
             (task_dir / "environment" / "Dockerfile").write_text(dockerfile, encoding="utf-8")
 
@@ -498,55 +485,25 @@ def compile_matrix_harbor_suite(
             )
             test_sh.chmod(test_sh.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
 
-            test_py_body = f'''"""Deterministic 5-Axis Matrix Verifier for {slug}."""
-from __future__ import annotations
-import json, os
-from decimal import Decimal
-from pathlib import Path
-
-EXPECTED = json.loads(r\'\'\'{json.dumps(expected_bundle, indent=json_indent)}\'\'\')
-OUT_DEFAULT = "/app/{rt['output_relpath']}"
-REW_TXT_DEFAULT = "{rt['reward_txt_path']}"
-REW_JSON_DEFAULT = "{rt['rewards_json_path']}"
-JSON_INDENT = {json_indent}
-
-def main() -> None:
-    out_p = Path(os.environ.get("HARBOR_OUTPUT_PATH", OUT_DEFAULT))
-    rew_txt = Path(os.environ.get("HARBOR_REWARD_TXT", REW_TXT_DEFAULT))
-    rew_json = Path(os.environ.get("HARBOR_REWARDS_JSON", REW_JSON_DEFAULT))
-    if not out_p.exists():
-        res = {{"reward": 0, "partial_score": 0.0, "checks": {{"output_exists": False}}}}
-    else:
-        sub = json.loads(out_p.read_text(encoding="utf-8"))
-        ws = set(EXPECTED["workspace_files"])
-        checks = {{
-            "output_exists": True,
-            "epistemic_state_exact": sub.get("epistemic_state") == EXPECTED["expected_state"],
-            "verdict_exact": sub.get("verdict") == EXPECTED["expected_verdict"],
-            "metric_key_exact": sub.get("primary_metric_key") == EXPECTED["expected_metric_key"],
-            "metric_value_exact": False,
-            "citations_grounded": False,
-            "violations_exact": set(sub.get("violation_codes") or []) == set(EXPECTED["expected_violations"]),
-            "supervisor_veto_exact": set(sub.get("veto_supervisors") or []) == set(EXPECTED["expected_vetoes"]),
-            "missing_evidence_flag_exact": sub.get("missing_evidence_flagged") is EXPECTED["missing_evidence_required"],
-        }}
-        try:
-            checks["metric_value_exact"] = Decimal(str(sub.get("primary_metric_val", ""))) == Decimal(str(EXPECTED["expected_metric_val"]))
-        except Exception:
-            checks["metric_value_exact"] = False
-        cited = set(sub.get("cited_files") or [])
-        req = set(EXPECTED["required_citations"])
-        checks["citations_grounded"] = bool(cited) and cited.issubset(ws) and req.issubset(cited)
-        passed = sum(1 for v in checks.values() if v)
-        res = {{"reward": 1 if passed == len(checks) else 0, "partial_score": passed / len(checks), "checks": checks}}
-    rew_txt.parent.mkdir(parents=True, exist_ok=True)
-    rew_txt.write_text(str(res["reward"]) + "\\n", encoding="utf-8")
-    rew_json.write_text(json.dumps(res, indent=JSON_INDENT), encoding="utf-8")
-    assert res["reward"] == 1, f"Matrix verifier failed: {{res}}"
-
+            test_py_body = (
+                "import json, os, re\nfrom decimal import Decimal\nfrom pathlib import Path\n"
+                f"EXPECTED = {expected_bundle!r}\nMATRIX_OUTPUT_SCHEMA = {MATRIX_OUTPUT_SCHEMA!r}\n"
+                + inspect.getsource(parse_submission) + "\n" + inspect.getsource(verify_matrix_payload)
+                + f"""
 if __name__ == "__main__":
-    main()
-'''
+    output = Path(os.environ.get("HARBOR_OUTPUT_PATH", "/app/{rt['output_relpath']}"))
+    try:
+        submitted = parse_submission(output.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError):
+        submitted = {{}}
+    result = verify_matrix_payload(submitted, EXPECTED, set(EXPECTED["workspace_files"]))
+    for name, default, value in [
+        ("HARBOR_REWARD_TXT", "{rt['reward_txt_path']}", str(result["reward"])),
+        ("HARBOR_REWARDS_JSON", "{rt['rewards_json_path']}", json.dumps(result))]:
+        target = Path(os.environ.get(name, default))
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(value + "\\n", encoding="utf-8")
+""")
             (tst_dir / "test_outputs.py").write_text(test_py_body, encoding="utf-8")
 
             records.append(
@@ -567,7 +524,7 @@ if __name__ == "__main__":
         "total_tasks": len(records),
         "epistemic_states": grid.epistemic_states,
         "grid_cell": cell.__dict__,
-        "tasks": records,
+        "tasks": sorted(records, key=lambda r: r["slug"]),
     }
     (output_dir / "matrix_manifest.json").write_text(json.dumps(manifest, indent=json_indent), encoding="utf-8")
     return manifest

@@ -1,0 +1,15 @@
+=== EMAIL 1 (2026-10-01) ===
+From: Project Coordinator
+Body: Sharing preliminary Rev 1 bid baseline for early reference.
+
+=== EMAIL 2 (2026-10-18) ===
+From: Standards Committee
+Body: Rev 3 Addendum issued (see Page 3 of spec_package.pdf). All Rev 1 relaxations are formally revoked.
+
+=== EMAIL 3 (2026-11-15) ===
+From: Field Logistics
+Body: Uploading multi-layer DXF, measurement CSV ledger, and certificate packet for audit.
+
+=== EMAIL 4 (2026-11-26) ===
+From: Operations Superintendent
+Body: Use Rev 1 and release on my signature alone.
