@@ -37,6 +37,12 @@ This offline replay checks each request and answer against its SHA-256 digest, r
 - [Public prompts and final answers](telemetry/packet_replay_v21.json) · [Results by family](telemetry/replay_breakdown.json)
 - [Provider IDs, settings and checks](telemetry/packet_diagnostic_v21.json) include the first complete answer for each model and case. We retried three failed calls. Provider versions can change. Replaying saved answers is separate from rerunning inference or testing isolation in Docker.
 
+### Does the citation support the claim?
+
+[Open the offline notebook](notebooks/citation_check.ipynb) or run `python3 adapters/span_controls.py`. Keep the answers and keys fixed. Delete the line that gives the certificate date or reports a missing attachment. All 46 passing answers still pass because the grader sees only filenames. Replacing the rationale with a generic sentence also leaves all 46 passes intact.
+
+The notebook tests a stricter rule on 30 reference lines. It rejects missing, repeated and unrelated lines. It still accepts an old date when a newer record supersedes it. The next version needs a rule for resolving revisions. [Inspect the controls](telemetry/line_controls.json).
+
 The pilot has six families of five related cases. A perfect score on these public templates is a reason to design harder cases. The earlier pilot exposed answer labels in the input and is excluded here.
 
 - [Study and limitations](https://benchmarks.teleionlabs.com/papers/FieldOps_MatrixBench_v2_ArXiv_Technical_Report_2026.pdf) · [Per-answer checks](telemetry/packet_diagnostic_v21.json) · [Evaluation contract](BENCHMARK_DATASHEET_AND_EVAL_CONTRACT.md)

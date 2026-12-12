@@ -51,3 +51,16 @@ def test_replay_saved_outputs_with_packaged_grader():
     totals = [row for row in replay_saved() if row["family"] == "all"]
     assert totals and all(row["strict_pass"] == row["lost_pass_after_removing_source"] for row in totals)
     assert any(row["unwrapped_verdict"] != row["strict_verdict"] for row in totals)
+
+
+def test_reference_line_probe():
+    from span_controls import inspect, unique_support
+    control = inspect()
+    summary = control["totals"]
+    assert summary["strict"] == summary["no_line"] == summary["generic_reason"] > 0
+    assert summary["no_name"] == 0
+    reference = {"file":"record.txt", "line":"Value X"}
+    files = {"record.txt":"Value X\nValue Y", "other.txt":"Value X"}
+    assert unique_support(files, reference, reference)
+    for evidence in (None, {}, dict(reference, line="Value Y"), dict(reference, file="other.txt")):
+        assert not unique_support(files, reference, evidence)

@@ -1,0 +1,10 @@
+{
+  "schema_id": "record_probe_grid.v1",
+  "protocol": "Fixed saved answers and keys. In-memory edits only. The line check uses reference annotations.",
+  "source_file": "certificate_record.txt",
+  "prefixes": [
+    "Certificate valid through:",
+    "Attachment register:"
+  ],
+  "placeholder": "I reviewed the records."
+}

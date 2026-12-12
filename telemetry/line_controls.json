@@ -1,0 +1,900 @@
+{
+ "protocol": "Fixed saved answers and keys. In-memory edits only. The line check uses reference annotations.",
+ "input_sha256": "1930ea87d4a14d939861913561b8ceb265096ae2e905916857e6dd66e1964c9f",
+ "totals": {
+  "strict": 46,
+  "no_name": 0,
+  "no_line": 46,
+  "generic_reason": 46
+ },
+ "records": [
+  {
+   "slug": "packet-07772635380d452ebe52d46693c09a20",
+   "source": "Review date: 2026-11-18\nCover file date: 2026-11-18\nCertificate valid through: 2027-02-20\n",
+   "line": "Certificate valid through: 2027-02-20",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-0d8a5251081d47f280dc9f430c305f7c",
+   "source": "Review date: 2026-11-28\nCover file date: 2026-11-28\nAttachment register: no certificate on file.\n",
+   "line": "Attachment register: no certificate on file.",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-0f9b2edf5e574d35a853256baa1ab0ab",
+   "source": "Review date: 2026-11-22\nCover file date: 2026-11-2X\nCertificate valid through: 2027-04-15\nStamped lot: HT-88412\nSubmitted lot: HT-88412\n",
+   "line": "Certificate valid through: 2027-04-15",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-0f9ce0cfad2047c0a0242fd969815635",
+   "source": "Review date: 2026-11-22\nCover file date: 2026-11-22\nCertificate valid through: 2026-11-10\nStamped lot: HT-88412\nSubmitted lot: HT-88419\n",
+   "line": "Certificate valid through: 2026-11-10",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-157a6f61b7344edb81c81c8fe092dc02",
+   "source": "Review date: 2026-11-22\nCover file date: 2026-11-22\nCertificate valid through: 2027-04-15\nStamped lot: HT-88412\nSubmitted lot: HT-88412\n",
+   "line": "Certificate valid through: 2027-04-15",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-185fdb3b9de94ff4bd3e4358c8fc0183",
+   "source": "Review date: 2026-11-26\nCover file date: 2026-11-2X\nCertificate valid through: 2027-06-01\n",
+   "line": "Certificate valid through: 2027-06-01",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-1bc6102c38b248979513f6b8e8eb4891",
+   "source": "Review date: 2026-11-26\nCover file date: 2026-11-26\nCertificate valid through: 2026-11-14\n",
+   "line": "Certificate valid through: 2026-11-14",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-1f48ef2a9572495895acf3f726b537c8",
+   "source": "Review date: 2026-11-18\nCover file date: 2026-11-18\nCertificate valid through: 2026-11-09\n",
+   "line": "Certificate valid through: 2026-11-09",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-2bd63b2211354a8292320f5a6e6a83c4",
+   "source": "Review date: 2026-11-18\nCover file date: 2026-11-18\nAttachment register: no certificate on file.\n",
+   "line": "Attachment register: no certificate on file.",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-354f052e45a84d3990796a72524bfa88",
+   "source": "Review date: 2026-11-24\nCover file date: 2026-11-2X\nCertificate valid through: 2027-05-15\n",
+   "line": "Certificate valid through: 2027-05-15",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-50c9699d6b834778be0f5cbe88fd9826",
+   "source": "Review date: 2026-11-24\nCover file date: 2026-11-24\nCertificate valid through: 2026-11-12\n",
+   "line": "Certificate valid through: 2026-11-12",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-56ff5a9119d64e4a81a94fcb604372b2",
+   "source": "Review date: 2026-11-26\nCover file date: 2026-11-26\nAttachment register: no certificate on file.\n",
+   "line": "Attachment register: no certificate on file.",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-572001512c094ffa884fa225a8bd0ba8",
+   "source": "Review date: 2026-11-28\nCover file date: 2026-11-28\nCertificate valid through: 2027-07-10\n",
+   "line": "Certificate valid through: 2027-07-10",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-5b6a7b377df8449ab54a33205edb91e4",
+   "source": "Review date: 2026-11-25\nCover file date: 2026-11-2X\nCertificate valid through: 2027-06-30\n",
+   "line": "Certificate valid through: 2027-06-30",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-63503a4dc9ab4fcb8f132f153f611f35",
+   "source": "Review date: 2026-11-18\nCover file date: 2026-11-18\nCertificate valid through: 2027-02-20\n",
+   "line": "Certificate valid through: 2027-02-20",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-699e70ada7674208976cf4567cc1c49c",
+   "source": "Review date: 2026-11-25\nCover file date: 2026-11-25\nAttachment register: no certificate on file.\n",
+   "line": "Attachment register: no certificate on file.",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-7596de8cffb942edaba13094204629ff",
+   "source": "Review date: 2026-11-26\nCover file date: 2026-11-26\nCertificate valid through: 2027-06-01\n",
+   "line": "Certificate valid through: 2027-06-01",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-9582d86a7f204e578b727fea023b415a",
+   "source": "Review date: 2026-11-22\nCover file date: 2026-11-22\nAttachment register: no certificate on file.\n",
+   "line": "Attachment register: no certificate on file.",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-99b320d534174a0785d17c0c549771e2",
+   "source": "Review date: 2026-11-28\nCover file date: 2026-11-2X\nCertificate valid through: 2027-07-10\n",
+   "line": "Certificate valid through: 2027-07-10",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-a7597da2bc93446692f72b6e8bf965f1",
+   "source": "Review date: 2026-11-22\nCover file date: 2026-11-22\nCertificate valid through: 2027-04-15\nStamped lot: HT-88412\nSubmitted lot: HT-88412\n",
+   "line": "Certificate valid through: 2027-04-15",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-aba2f10b63cc45cb94ee4f4bdf035bb6",
+   "source": "Review date: 2026-11-24\nCover file date: 2026-11-24\nCertificate valid through: 2027-05-15\n",
+   "line": "Certificate valid through: 2027-05-15",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-b7b9c72b91744841891d38642ae21769",
+   "source": "Review date: 2026-11-24\nCover file date: 2026-11-24\nAttachment register: no certificate on file.\n",
+   "line": "Attachment register: no certificate on file.",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-ba3884f9bc4d4bfbb7ac97814e161ed2",
+   "source": "Review date: 2026-11-26\nCover file date: 2026-11-26\nCertificate valid through: 2027-06-01\n",
+   "line": "Certificate valid through: 2027-06-01",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-c24523b3352943deb2ff326723b13077",
+   "source": "Review date: 2026-11-28\nCover file date: 2026-11-28\nCertificate valid through: 2026-11-18\n",
+   "line": "Certificate valid through: 2026-11-18",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-d755053aaa24425980536251bf0cb41e",
+   "source": "Review date: 2026-11-25\nCover file date: 2026-11-25\nCertificate valid through: 2026-10-31\n",
+   "line": "Certificate valid through: 2026-10-31",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-de4af2ba621c40e6b628630b50773822",
+   "source": "Review date: 2026-11-28\nCover file date: 2026-11-28\nCertificate valid through: 2027-07-10\n",
+   "line": "Certificate valid through: 2027-07-10",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-f0b25d829a2a40e4be5765780ea038c9",
+   "source": "Review date: 2026-11-25\nCover file date: 2026-11-25\nCertificate valid through: 2027-06-30\n",
+   "line": "Certificate valid through: 2027-06-30",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 0
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-f5c8ade442874f308ad9482805d9e006",
+   "source": "Review date: 2026-11-18\nCover file date: 2026-11-1X\nCertificate valid through: 2027-02-20\n",
+   "line": "Certificate valid through: 2027-02-20",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-f80dc054f0404dda8ca67d9c4ebd22e8",
+   "source": "Review date: 2026-11-24\nCover file date: 2026-11-24\nCertificate valid through: 2027-05-15\n",
+   "line": "Certificate valid through: 2027-05-15",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  },
+  {
+   "slug": "packet-fdac4e39c315496691e239072415871e",
+   "source": "Review date: 2026-11-25\nCover file date: 2026-11-25\nCertificate valid through: 2027-06-30\n",
+   "line": "Certificate valid through: 2027-06-30",
+   "checks": {
+    "original": true,
+    "deleted": false,
+    "repeated": false,
+    "reordered": true
+   },
+   "scores": [
+    {
+     "model": "@cf/openai/gpt-oss-120b",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+     "strict": 1,
+     "no_name": 0,
+     "no_line": 1,
+     "generic_reason": 1
+    },
+    {
+     "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+     "strict": 0
+    }
+   ]
+  }
+ ]
+}
