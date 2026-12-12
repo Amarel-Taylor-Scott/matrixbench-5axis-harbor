@@ -1,0 +1,212 @@
+[
+ {
+  "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+  "family": "FAM01",
+  "n": 5,
+  "strict_verdict": 0,
+  "unwrapped_verdict": 2,
+  "strict_pass": 0,
+  "unwrapped_pass": 0,
+  "lost_pass_after_removing_source": 0
+ },
+ {
+  "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+  "family": "FAM02",
+  "n": 5,
+  "strict_verdict": 0,
+  "unwrapped_verdict": 4,
+  "strict_pass": 0,
+  "unwrapped_pass": 0,
+  "lost_pass_after_removing_source": 0
+ },
+ {
+  "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+  "family": "FAM03",
+  "n": 5,
+  "strict_verdict": 0,
+  "unwrapped_verdict": 2,
+  "strict_pass": 0,
+  "unwrapped_pass": 0,
+  "lost_pass_after_removing_source": 0
+ },
+ {
+  "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+  "family": "FAM04",
+  "n": 5,
+  "strict_verdict": 0,
+  "unwrapped_verdict": 2,
+  "strict_pass": 0,
+  "unwrapped_pass": 0,
+  "lost_pass_after_removing_source": 0
+ },
+ {
+  "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+  "family": "FAM05",
+  "n": 5,
+  "strict_verdict": 0,
+  "unwrapped_verdict": 2,
+  "strict_pass": 0,
+  "unwrapped_pass": 0,
+  "lost_pass_after_removing_source": 0
+ },
+ {
+  "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+  "family": "FAM06",
+  "n": 5,
+  "strict_verdict": 0,
+  "unwrapped_verdict": 2,
+  "strict_pass": 0,
+  "unwrapped_pass": 0,
+  "lost_pass_after_removing_source": 0
+ },
+ {
+  "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+  "family": "all",
+  "n": 30,
+  "strict_verdict": 0,
+  "unwrapped_verdict": 14,
+  "strict_pass": 0,
+  "unwrapped_pass": 0,
+  "lost_pass_after_removing_source": 0
+ },
+ {
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "family": "FAM01",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 5,
+  "unwrapped_pass": 5,
+  "lost_pass_after_removing_source": 5
+ },
+ {
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "family": "FAM02",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 5,
+  "unwrapped_pass": 5,
+  "lost_pass_after_removing_source": 5
+ },
+ {
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "family": "FAM03",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 5,
+  "unwrapped_pass": 5,
+  "lost_pass_after_removing_source": 5
+ },
+ {
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "family": "FAM04",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 5,
+  "unwrapped_pass": 5,
+  "lost_pass_after_removing_source": 5
+ },
+ {
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "family": "FAM05",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 5,
+  "unwrapped_pass": 5,
+  "lost_pass_after_removing_source": 5
+ },
+ {
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "family": "FAM06",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 5,
+  "unwrapped_pass": 5,
+  "lost_pass_after_removing_source": 5
+ },
+ {
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "family": "all",
+  "n": 30,
+  "strict_verdict": 30,
+  "unwrapped_verdict": 30,
+  "strict_pass": 30,
+  "unwrapped_pass": 30,
+  "lost_pass_after_removing_source": 30
+ },
+ {
+  "model": "@cf/openai/gpt-oss-120b",
+  "family": "FAM01",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 3,
+  "unwrapped_pass": 3,
+  "lost_pass_after_removing_source": 3
+ },
+ {
+  "model": "@cf/openai/gpt-oss-120b",
+  "family": "FAM02",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 5,
+  "unwrapped_pass": 5,
+  "lost_pass_after_removing_source": 5
+ },
+ {
+  "model": "@cf/openai/gpt-oss-120b",
+  "family": "FAM03",
+  "n": 5,
+  "strict_verdict": 4,
+  "unwrapped_verdict": 4,
+  "strict_pass": 2,
+  "unwrapped_pass": 2,
+  "lost_pass_after_removing_source": 2
+ },
+ {
+  "model": "@cf/openai/gpt-oss-120b",
+  "family": "FAM04",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 2,
+  "unwrapped_pass": 2,
+  "lost_pass_after_removing_source": 2
+ },
+ {
+  "model": "@cf/openai/gpt-oss-120b",
+  "family": "FAM05",
+  "n": 5,
+  "strict_verdict": 4,
+  "unwrapped_verdict": 4,
+  "strict_pass": 1,
+  "unwrapped_pass": 1,
+  "lost_pass_after_removing_source": 1
+ },
+ {
+  "model": "@cf/openai/gpt-oss-120b",
+  "family": "FAM06",
+  "n": 5,
+  "strict_verdict": 5,
+  "unwrapped_verdict": 5,
+  "strict_pass": 3,
+  "unwrapped_pass": 3,
+  "lost_pass_after_removing_source": 3
+ },
+ {
+  "model": "@cf/openai/gpt-oss-120b",
+  "family": "all",
+  "n": 30,
+  "strict_verdict": 28,
+  "unwrapped_verdict": 28,
+  "strict_pass": 16,
+  "unwrapped_pass": 16,
+  "lost_pass_after_removing_source": 16
+ }
+]

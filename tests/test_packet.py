@@ -44,3 +44,10 @@ def test_visibility_and_fail_closed_scoring():
         assert score({k:v for k,v in answer.items() if k!="rationale"}) == 0
     with pytest.raises(ValueError):
         grade_candidate_submission(tasks[0], {}, "../bad")
+
+
+def test_replay_saved_outputs_with_packaged_grader():
+    from replay_answers import replay_saved
+    totals = [row for row in replay_saved() if row["family"] == "all"]
+    assert totals and all(row["strict_pass"] == row["lost_pass_after_removing_source"] for row in totals)
+    assert any(row["unwrapped_verdict"] != row["strict_verdict"] for row in totals)
