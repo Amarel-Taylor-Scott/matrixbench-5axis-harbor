@@ -258,13 +258,13 @@
     }
   ],
   "runtime": {
-    "bulk_storage_dir": "/run/media/username/New Volume/teleion_matrixbench_synthetic",
-    "sealed_holdout_dir": "/home/username/fellowship-and-kaggle-fund-pack/sealed_private_holdout/matrix_v2_sealed",
-    "harbor_expanded_dir": "/home/username/fellowship-and-kaggle-fund-pack/matrix-benchmark-engine/harbor_tasks_30",
-    "telemetry_dir": "/home/username/fellowship-and-kaggle-fund-pack/synthetic-matrix-forge/telemetry",
+    "bulk_storage_dir": "build/generated",
+    "sealed_holdout_dir": "../unpublished-evaluation/records",
+    "harbor_expanded_dir": "build/tasks",
+    "telemetry_dir": "build/receipts",
     "s3_archive_uri": "s3://teleion-flexible-fabric-cas-558037577736/datasets/matrixbench-v2",
     "cloudflare_account_id": "333b665a0a9c9bfefb92860037e603d5",
-    "wrangler_config_path": "/home/username/.config/.wrangler/config/default.toml",
+    "wrangler_config_path": "~/.config/.wrangler/config/default.toml",
     "cloud_models": [
       "@cf/openai/gpt-oss-120b",
       "@cf/deepseek-ai/deepseek-v4.1-flash-1017",

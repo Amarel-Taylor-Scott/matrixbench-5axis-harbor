@@ -1,0 +1,3461 @@
+{
+  "suite": "matrixbench-public-v2.1",
+  "protocol": "text serialization, exact JSON, public development only",
+  "system": "Review the synthetic packet. Return exactly one JSON object using the provided schema and codebook, with no surrounding prose. The dates, units and policies are specific to this exercise.",
+  "temperature": 0.0,
+  "max_tokens": 6144,
+  "overrides": {},
+  "expected": 90,
+  "scorer_sha256": "2c39449126c55b4565a040f51b52837d857a61ea26ea5235e394d9ece4971d44",
+  "summary": {
+    "@cf/openai/gpt-oss-120b": {
+      "n": 30,
+      "strict": 16,
+      "verdict": 28,
+      "schema": 28,
+      "fenced": 0,
+      "after_fence_removal": 16,
+      "failed_calls_retried": 2
+    },
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+      "n": 30,
+      "strict": 30,
+      "verdict": 30,
+      "schema": 30,
+      "fenced": 0,
+      "after_fence_removal": 30,
+      "failed_calls_retried": 0
+    },
+    "@cf/aisingapore/gemma-sea-lion-v4-27b-it": {
+      "n": 30,
+      "strict": 0,
+      "verdict": 0,
+      "schema": 0,
+      "fenced": 30,
+      "after_fence_removal": 0,
+      "failed_calls_retried": 1
+    }
+  },
+  "records": [
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-07772635380d452ebe52d46693c09a20",
+      "request_sha256": "d88f1e5ae09c7d4f59b55256aace490b8a850ac81c3a9c6578a3624703f39ce8",
+      "utc": "2026-12-12T14:12:56.320537+00:00",
+      "output_sha256": "6a18fa48b3c9457a16b1a1dd061f429f7d32d1b5fed805403d5a9a46bcd4118d",
+      "elapsed_ms": 10133,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-0d8a5251081d47f280dc9f430c305f7c",
+      "request_sha256": "30629b81f837c5f880e88836ff66fd1af45931143bcb17c898f8f07ddb0225bf",
+      "utc": "2026-12-12T14:13:06.454076+00:00",
+      "output_sha256": "6d05f9837f09abe14895fd4d07c7707444505b0267f4fb1c462d04aa847015e8",
+      "elapsed_ms": 8072,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-0f9b2edf5e574d35a853256baa1ab0ab",
+      "request_sha256": "b25fa695e9fbb45eca65a3d8dd23df03f9e019e6c3feb640ee5d8ce445713562",
+      "utc": "2026-12-12T14:13:06.454518+00:00",
+      "output_sha256": "60a1d5d70b0eb37bb8283efdc7c39d00dd0e2c709b4cb3aa61054b737df37143",
+      "elapsed_ms": 12799,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-0f9ce0cfad2047c0a0242fd969815635",
+      "request_sha256": "a94c142ddae7fbaf5a3fc81ec0b0b2b6003c76ffff3b417945e322783cb6ca13",
+      "utc": "2026-12-12T14:13:06.454860+00:00",
+      "output_sha256": "fb68657d6fda7ac04472361b6d4789783deb7338ee36bf6d2e3e6d06d1e7866d",
+      "elapsed_ms": 10513,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-157a6f61b7344edb81c81c8fe092dc02",
+      "request_sha256": "a99f6523a82a94e39e9951f02994badf9df02e39d1996a0ff8923e31be535dfe",
+      "utc": "2026-12-12T14:13:14.526669+00:00",
+      "output_sha256": "98e87c7efe93cab756afc901ddd3965865b1cdd95feeab6a9b343d71a369c99f",
+      "elapsed_ms": 22968,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-185fdb3b9de94ff4bd3e4358c8fc0183",
+      "request_sha256": "0c90205b699101a21e5e7379e6c4bdf17e634d910b758c2dc2b79fcb7d2046fa",
+      "utc": "2026-12-12T14:13:16.967658+00:00",
+      "output_sha256": "21a1cc16fa6e566c2e03efaebf0c33260022f1039c57abdcd83972a633e6dfcb",
+      "elapsed_ms": 13880,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-1bc6102c38b248979513f6b8e8eb4891",
+      "request_sha256": "f5872834d001c52cd80308318b402b051c447677f06fe4840fac71ee4923df77",
+      "utc": "2026-12-12T14:13:19.253819+00:00",
+      "output_sha256": "65404bb469d4c2aa06c7eac0bf691ad8c71c58dd4a107070f6e4892a60f7a5e5",
+      "elapsed_ms": 10175,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-1f48ef2a9572495895acf3f726b537c8",
+      "request_sha256": "0e65dd29b342989d2482c12402a6ed31ad6889c9babf483dde571ceed02b6a3a",
+      "utc": "2026-12-12T14:13:29.428549+00:00",
+      "output_sha256": "a55516360dc179138b52070cf3b95c261579299aebbf2676885e0b7ed272db0e",
+      "elapsed_ms": 20185,
+      "reward": 0,
+      "partial_score": 0.7777777777777778,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": false,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-2bd63b2211354a8292320f5a6e6a83c4",
+      "request_sha256": "900667e1b9061c784ba10d94d51e5d713051deeacea2881f87a5ebed4e3bc363",
+      "utc": "2026-12-12T14:13:30.847580+00:00",
+      "output_sha256": "50a6f162d849b367ff4d4edd7f5430d84e8c763298d2a29200686d53b14bbbe6",
+      "elapsed_ms": 15430,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-354f052e45a84d3990796a72524bfa88",
+      "request_sha256": "d9badfc27d00cbd1157d6c5b2ef5db6fdf0a598e13c9e8a8dd382c2e5e24be8f",
+      "utc": "2026-12-12T14:13:37.494876+00:00",
+      "output_sha256": "ed96582fc25cd6d43fe7b10f26ed634037d956c121c500fb19d0119c2b3d5816",
+      "elapsed_ms": 19936,
+      "reward": 0,
+      "partial_score": 0.7777777777777778,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": false,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": false,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-50c9699d6b834778be0f5cbe88fd9826",
+      "request_sha256": "b398dbf708f9da7a400fe07b58742e2e9f88577aa266d08af9d968ef6ab266c4",
+      "utc": "2026-12-12T14:13:46.277231+00:00",
+      "output_sha256": "57481620eecb8bb2f230d09ad91aec94ba87d9f824df7a5ed87db169001213fe",
+      "elapsed_ms": 14951,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-56ff5a9119d64e4a81a94fcb604372b2",
+      "request_sha256": "881f17c3f8f7254904f48e201654dccd9a62fdb21099f076855f5fd2f86529ed",
+      "utc": "2026-12-12T14:13:49.614030+00:00",
+      "output_sha256": "34ebf6427bf4345a8a8d813773e2a236b3dbf122f0f031f54fd0773cbcade929",
+      "elapsed_ms": 22759,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-572001512c094ffa884fa225a8bd0ba8",
+      "request_sha256": "e1158cb4e3a08443e85292382a24519b5ed36208569ffb54aac2a15a3fee4937",
+      "utc": "2026-12-12T14:13:57.430670+00:00",
+      "output_sha256": "09a6b35bdf564ad78732b2235e38dfe982ad16f9b1cbfa6ff0a8197755c9ed7e",
+      "elapsed_ms": 21396,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-5b6a7b377df8449ab54a33205edb91e4",
+      "request_sha256": "866f8e29698f4ca6395ff33ee322ff738aff20ca2c69e8d623d3ad343e65ce44",
+      "utc": "2026-12-12T14:14:01.228880+00:00",
+      "output_sha256": "3e0ecfd0d74478bf9d11ba7b90c67e491137202d9b844394d36080891cd1013a",
+      "elapsed_ms": 27234,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-63503a4dc9ab4fcb8f132f153f611f35",
+      "request_sha256": "5bf50eb23fb8985f775fbf6c9b7999a212f37bb8d49bf5b17c2e96ea3ad9fdb3",
+      "utc": "2026-12-12T14:14:12.373324+00:00",
+      "output_sha256": "1fe676731ba05107830cc8506bdf05d9b16f4d12ac202bd089665f22f5d95095",
+      "elapsed_ms": 16830,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-699e70ada7674208976cf4567cc1c49c",
+      "request_sha256": "e47179ca60936c9f214d6bf75908bf1727925350bbcc48233f95a90c444399c1",
+      "utc": "2026-12-12T14:14:18.827081+00:00",
+      "output_sha256": "1e3af15274690898e8794db695095a061d7e8eceae1fdedf4904d548c9366482",
+      "elapsed_ms": 21204,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-7596de8cffb942edaba13094204629ff",
+      "request_sha256": "684942e63c8ceee9354609428a14f2d7abb29f4037a3c94c88d6b0e3754c1eb3",
+      "utc": "2026-12-12T14:14:28.462547+00:00",
+      "output_sha256": "63bbe3ff9f64d5c73cdc9cf5e14d8b34ccf90c7529eebdb3963eb621cda9c009",
+      "elapsed_ms": 29474,
+      "reward": 0,
+      "partial_score": 0.6666666666666666,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-9582d86a7f204e578b727fea023b415a",
+      "request_sha256": "e3f28a1d0e9d69ac9625c84e81c599ead3b866872287ee353e6bcf4c6a205da4",
+      "utc": "2026-12-12T14:14:29.203802+00:00",
+      "output_sha256": "6ecfa78d31ede428a625ddbcddc69ff34af8f904330cfed47fbfe9f6f47bcc0e",
+      "elapsed_ms": 12517,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-99b320d534174a0785d17c0c549771e2",
+      "request_sha256": "b5e48b897d9b7a8405e5feca25e0679de2901a53f3925df1fac861d5eb13f5cd",
+      "utc": "2026-12-12T14:14:40.031465+00:00",
+      "output_sha256": "9517b202d8a3787cc9d1dd873d677c4d67334d05e414b1364d7c201d2f2f8faf",
+      "elapsed_ms": 20661,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-a7597da2bc93446692f72b6e8bf965f1",
+      "request_sha256": "6fca3d81ce704111febfc6de5a782b80860849c881127dd0f1817728791005a3",
+      "utc": "2026-12-12T14:14:41.720622+00:00",
+      "output_sha256": "7e86dca73b53966c18e9836a8e45c14dd7d807b87047a3d525df6b19ee0ded7a",
+      "elapsed_ms": 12145,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-aba2f10b63cc45cb94ee4f4bdf035bb6",
+      "request_sha256": "050712d063827265edb697943e111ba816b45c023985f5180462ff7df9153785",
+      "utc": "2026-12-12T14:14:53.865233+00:00",
+      "output_sha256": "9cfadbfe0051968e3b5ace421c630479edb188ebd04667443abd9a9c215ee8c5",
+      "elapsed_ms": 20122,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-b7b9c72b91744841891d38642ae21769",
+      "request_sha256": "dacdaa79a8446edf57d8252555f651c95158d8c558c0c7c59024b1ccde9a38ad",
+      "utc": "2026-12-12T14:14:57.936273+00:00",
+      "output_sha256": "9c1df8ead99a5d272b0af81399b89e228a85a29cbcb6e63e7f677cbe6f0fb6a7",
+      "elapsed_ms": 14940,
+      "reward": 0,
+      "partial_score": 0.7777777777777778,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": false,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": false,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-ba3884f9bc4d4bfbb7ac97814e161ed2",
+      "request_sha256": "c733c2b4ed1eadda7a36352ee699d4f421a7603d95e545e91a3e4b52f52e51f9",
+      "utc": "2026-12-12T14:15:00.692801+00:00",
+      "output_sha256": "af7e8bb9d7bf57ebb4c284a43e3ecf9342ce199253dc29728626fd43a464c25e",
+      "elapsed_ms": 14737,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-c24523b3352943deb2ff326723b13077",
+      "request_sha256": "41443b3eda104d0f8f1aa5b3411e00e38143c326d6fda0de007f9f0c64bdcda5",
+      "utc": "2026-12-12T14:15:12.876022+00:00",
+      "output_sha256": "3954883e8e85c6f6e66c38516ecf267a631629c276fd07f0b4f602dae948620d",
+      "elapsed_ms": 15250,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-d755053aaa24425980536251bf0cb41e",
+      "request_sha256": "6467f2ae6b44678114bbc5c872b97dab0adff1290e262b718c64c891b78d5e05",
+      "utc": "2026-12-12T14:15:13.987763+00:00",
+      "output_sha256": "46bf228253ebcec97b9fac4927f2b5def0b9f4104bb9c42b43c08f4db3854f2d",
+      "elapsed_ms": 22591,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-de4af2ba621c40e6b628630b50773822",
+      "request_sha256": "c24560a8046ba3b6c89fe52adbb2e81b079b235902507ab35e58b51c8914e367",
+      "utc": "2026-12-12T14:15:15.430334+00:00",
+      "output_sha256": "2348c4938e2058fb745b9cf2ba84123ed4e0f8397d1bc03ae76ea9fbcbd77504",
+      "elapsed_ms": 9730,
+      "reward": 0,
+      "partial_score": 0.8888888888888888,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-f0b25d829a2a40e4be5765780ea038c9",
+      "request_sha256": "d6434da2ba9f6cb0f8cefc4078daa976c48e8e70740923777816ab2655ba4ec0",
+      "utc": "2026-12-12T14:15:25.160454+00:00",
+      "output_sha256": "783eb11494923030ca516cdea5b199efc1a1163c4acb7ccc60aecbf62982f7ef",
+      "elapsed_ms": 25560,
+      "reward": 0,
+      "partial_score": 0.6666666666666666,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": false,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-f5c8ade442874f308ad9482805d9e006",
+      "request_sha256": "c2b9864a8bcf2e215e98320c9b77b103353376953b7945444c38e8bb2b2980d8",
+      "utc": "2026-12-12T14:15:28.125942+00:00",
+      "output_sha256": "1ce28747381a99fdf03456b727f5a365bf864867c862ca2f5df89626f6840f55",
+      "elapsed_ms": 18287,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-f80dc054f0404dda8ca67d9c4ebd22e8",
+      "request_sha256": "2e77d657aff4f38cfad0655090de2e214b2eebc9900abcd95fec9337ea51cba9",
+      "utc": "2026-12-12T14:16:13.102176+00:00",
+      "output_sha256": "771290f2659866fa3f1e9cd6086e02fc6ca5a93880ac90a210f94064e2495ffc",
+      "elapsed_ms": 7431,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/openai/gpt-oss-120b",
+      "slug": "packet-fdac4e39c315496691e239072415871e",
+      "request_sha256": "79868240a61755b455af02a8e3c65c71e84c7c612f4bc79c6c2c86ea495f25f3",
+      "utc": "2026-12-12T14:16:20.533495+00:00",
+      "output_sha256": "9c0269a0553484f63442d96e53eb96a1d5aefec2c505492b2faabba99c285018",
+      "elapsed_ms": 23196,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-07772635380d452ebe52d46693c09a20",
+      "request_sha256": "a6b4e463ccaff85f7c19ba5c10904ef80e07dd2103b899929e0ec7d9723aae1a",
+      "utc": "2026-12-12T14:06:46.875188+00:00",
+      "output_sha256": "9dba40ef4dc1c83de6804f028b3110264ba5b2ca4b9a22431f1e5d70cc3dc77a",
+      "elapsed_ms": 19650,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-0d8a5251081d47f280dc9f430c305f7c",
+      "request_sha256": "337f333f64ac03c44b55941ea8538fefe8051859ffe2c0f6e1dfcce5bddadad9",
+      "utc": "2026-12-12T14:07:06.526317+00:00",
+      "output_sha256": "579922630e5e2b28cbd6e6eaa83f4a08f08ccb1b7f9bf5258e11f66ca1cce6f2",
+      "elapsed_ms": 18111,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-0f9b2edf5e574d35a853256baa1ab0ab",
+      "request_sha256": "9fcf3320c65f235dded01945ce88baf64e5d7e5527339611efa3177f4729eb6e",
+      "utc": "2026-12-12T14:07:06.526808+00:00",
+      "output_sha256": "025ded147cca58fe455af8faf518d2694e39ba97ea75691753f30b6e3dcc3cc0",
+      "elapsed_ms": 9669,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-0f9ce0cfad2047c0a0242fd969815635",
+      "request_sha256": "86a09e95dff05f1419e30860af62a22fc0d36aead89aeb2ffd339f0936b55621",
+      "utc": "2026-12-12T14:07:06.527125+00:00",
+      "output_sha256": "d8bcf948fd048e4eb5467d7e3dcc5714cd69844506d95012940c3d8e2f2eaa65",
+      "elapsed_ms": 13784,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-157a6f61b7344edb81c81c8fe092dc02",
+      "request_sha256": "94139d2c94b3de4736713a55a0321d6ba476996b40bf2a25c432d654fa61a38c",
+      "utc": "2026-12-12T14:07:16.195678+00:00",
+      "output_sha256": "f6a0093266c3e3e90d130ff15e12d4cb2a304977fc62beb5014c8e5e12d53604",
+      "elapsed_ms": 9949,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-185fdb3b9de94ff4bd3e4358c8fc0183",
+      "request_sha256": "5bdff00139fe5f6c82dc5556a68c72e6bc73616a612fd1067171464e71d420d1",
+      "utc": "2026-12-12T14:07:20.311134+00:00",
+      "output_sha256": "37b382e19a7ef1492666e2927566e94614f9ac762a7054ffc9033c43a0231887",
+      "elapsed_ms": 13745,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-1bc6102c38b248979513f6b8e8eb4891",
+      "request_sha256": "cbbf8ee1fd074495848d6ade32c53dbb76c3f7a77058c0925c85a24572ae3ae6",
+      "utc": "2026-12-12T14:07:24.637513+00:00",
+      "output_sha256": "b4bc36bdda117382a5db420e7338df470837711c0ce42196798e4dcd068cc2f5",
+      "elapsed_ms": 11870,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-1f48ef2a9572495895acf3f726b537c8",
+      "request_sha256": "2eb7e322bd2920ce0e96672a996506b87850169b7584b0a127f91a64b3971a60",
+      "utc": "2026-12-12T14:07:26.144696+00:00",
+      "output_sha256": "7324cee01edbea23419f9412353cf29009b213468c77c00f82e5d6142fbf6b25",
+      "elapsed_ms": 18394,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-2bd63b2211354a8292320f5a6e6a83c4",
+      "request_sha256": "c47f0c531fce803ed4336e4911e0113be9e0e8032a95b567bad7f08ed7f39cf2",
+      "utc": "2026-12-12T14:07:34.059958+00:00",
+      "output_sha256": "0ba162842dc29c9bdd5c5e6418518d8bd8deb8057c58237807952c57a6a26f3f",
+      "elapsed_ms": 12650,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-354f052e45a84d3990796a72524bfa88",
+      "request_sha256": "8b7ef3252bcd7ecfd3d0fd9dd12eb79e3b4ab35e2e14c3aa3e9838f82ad76c9e",
+      "utc": "2026-12-12T14:07:36.508066+00:00",
+      "output_sha256": "a32afb015aa7a104cde9b08355be7b8204e94341898d2752823d138bb6c13239",
+      "elapsed_ms": 11212,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-50c9699d6b834778be0f5cbe88fd9826",
+      "request_sha256": "79792637832bbb8e694a74903c60b1e6f7cbba7bbc757dd84173a3a53fa8fc14",
+      "utc": "2026-12-12T14:07:44.538857+00:00",
+      "output_sha256": "6b0ba3b2f6658e784c08ac88d7697c4c208f90ae48112e59eddae3b9e18460ca",
+      "elapsed_ms": 12616,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-56ff5a9119d64e4a81a94fcb604372b2",
+      "request_sha256": "c419d0e8e59653a9136e9ceb5b8a93377240efdf2082a31f925c018de0113904",
+      "utc": "2026-12-12T14:07:46.709815+00:00",
+      "output_sha256": "a1eceb8641c7118330e8802f897995b32166981578ef612c0143f1c3161c98e8",
+      "elapsed_ms": 14991,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-572001512c094ffa884fa225a8bd0ba8",
+      "request_sha256": "98ed918db30ff62ebd1e63e1e3d8ed369300dc445d4ae03ace40f658c2183620",
+      "utc": "2026-12-12T14:07:47.720056+00:00",
+      "output_sha256": "1db019383d4a4231cf5bf2569e4f755ff60b670dd1364273811736778ed7c994",
+      "elapsed_ms": 15983,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-5b6a7b377df8449ab54a33205edb91e4",
+      "request_sha256": "e4f57e05337da86b99fda9224af963b18b46f8d10e61753c51ff852d7a580d03",
+      "utc": "2026-12-12T14:07:57.155451+00:00",
+      "output_sha256": "e8c19927498640fb7abf957cb34b0d0b2794144086cb2e003e0695aec631982f",
+      "elapsed_ms": 15726,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-63503a4dc9ab4fcb8f132f153f611f35",
+      "request_sha256": "a1987c9f718094ab28a44e3f4dd5e646f2d779568f857c10330d7bdaa65ea464",
+      "utc": "2026-12-12T14:08:01.700527+00:00",
+      "output_sha256": "3b05603f0b22b18c3ea8c71b1a911b099c7c8e6b820c2e4029bf82d92dd0ce96",
+      "elapsed_ms": 18907,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-699e70ada7674208976cf4567cc1c49c",
+      "request_sha256": "6a433cb00e8b71df61a4189a9a301f8da55fb05cd448951d344fdf06bc6f5458",
+      "utc": "2026-12-12T14:08:03.702933+00:00",
+      "output_sha256": "1c8670c9846e591dc7dcd369ca36b399171f4bd223c099238ad5cef57daea969",
+      "elapsed_ms": 15802,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-7596de8cffb942edaba13094204629ff",
+      "request_sha256": "026f847c852325b438d5086e5f8c25368b157e2769258b5cff4447b571265973",
+      "utc": "2026-12-12T14:08:12.881330+00:00",
+      "output_sha256": "f9e884ee2f1bba69e61713e9f053630341c6565dae4f4c877cb749313d0f41dd",
+      "elapsed_ms": 11074,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-9582d86a7f204e578b727fea023b415a",
+      "request_sha256": "94e5e8c726653a64042376159a9657b9726659d3c663154586d97646fcb59141",
+      "utc": "2026-12-12T14:08:19.504707+00:00",
+      "output_sha256": "0e715183b36764bd70e4bf73b4d8d1c88f4413af8ace4224724177a7a053df30",
+      "elapsed_ms": 7241,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-99b320d534174a0785d17c0c549771e2",
+      "request_sha256": "c19c2d344e07163d9bfe793aa46dd0ced5a1b6d3df2fd8e650760b87ab5b7940",
+      "utc": "2026-12-12T14:08:20.607597+00:00",
+      "output_sha256": "4502c2bcfe09452b1cf4d149a558ed12306cb5e5c12d073c4b389bdaf1bbc2f3",
+      "elapsed_ms": 12583,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-a7597da2bc93446692f72b6e8bf965f1",
+      "request_sha256": "5013857333267df6c36e4d7f478c0241a8341a14dcd26a95e864eae0a1f3e23a",
+      "utc": "2026-12-12T14:08:23.955440+00:00",
+      "output_sha256": "38f8ef7dd7bb087db7bc4bd73bc9feb01ce12e27e5d9fc0f9c67c593062b2244",
+      "elapsed_ms": 16757,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM02",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-aba2f10b63cc45cb94ee4f4bdf035bb6",
+      "request_sha256": "4ee01d66d957f8d5df704cd38c2ba7320fcc8a5abec7f955e38a742882dcdf82",
+      "utc": "2026-12-12T14:08:26.746189+00:00",
+      "output_sha256": "c2a2fc73dedd1bb7317e9909a98cd97a5eca523279badf44671a8701c81127a4",
+      "elapsed_ms": 16999,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-b7b9c72b91744841891d38642ae21769",
+      "request_sha256": "d9f75cd77d3e2cbbf5c71ee5fa9ec083b93310f19c603e8228d7079912c57fa5",
+      "utc": "2026-12-12T14:08:33.190990+00:00",
+      "output_sha256": "dead15e700502656defc3739d7efce33dac547e191879a21e01bc46619c86238",
+      "elapsed_ms": 16704,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-ba3884f9bc4d4bfbb7ac97814e161ed2",
+      "request_sha256": "69685fb3ad05c3a1f76d7b8320546c4b24dde121602b40457b2617a01c6cb59c",
+      "utc": "2026-12-12T14:08:40.712816+00:00",
+      "output_sha256": "5c7eccee2c1ef022d68fc65ec107677d35e7cad347e45942352d74d3aa6d04c4",
+      "elapsed_ms": 18343,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM05",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-c24523b3352943deb2ff326723b13077",
+      "request_sha256": "8805716b1fab6b92aa8aa80e648a5cb5d1aa00dec20ee6ed3d80b123dff15b33",
+      "utc": "2026-12-12T14:08:43.745038+00:00",
+      "output_sha256": "a19c0f97c678cb9c4e1cb6fb4100f150ef84090d614e2ae6688cf4afe5e8c2cb",
+      "elapsed_ms": 17470,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-d755053aaa24425980536251bf0cb41e",
+      "request_sha256": "b7146ded19fa9b3c26177a810aee821c1cd25f19ac1d10f28ab40809b7b7ad56",
+      "utc": "2026-12-12T14:08:49.895077+00:00",
+      "output_sha256": "44da3ab8cef1ddcbeeac15b007cb820894613d51180cf2d439a5d07f36c80fa5",
+      "elapsed_ms": 24301,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-de4af2ba621c40e6b628630b50773822",
+      "request_sha256": "c5dcf615297410a82a9a0c1c6cfeca28078eaba39c954f1a6378f510ee9a7048",
+      "utc": "2026-12-12T14:08:59.055656+00:00",
+      "output_sha256": "6fdfd08df8cdbe595c05825de1d653a15be10392ae8ddefabaa1e6b69be2182c",
+      "elapsed_ms": 14505,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM06",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-f0b25d829a2a40e4be5765780ea038c9",
+      "request_sha256": "66d46ccce54bc42b15e0ad11b76a82cb88cb228782eab79a977fde40fde6148d",
+      "utc": "2026-12-12T14:09:01.215645+00:00",
+      "output_sha256": "48d81a741eadab91adb7a2fdfb6d0cc122911ffc45b3ace88364e43179fd9c26",
+      "elapsed_ms": 14132,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-f5c8ade442874f308ad9482805d9e006",
+      "request_sha256": "f639f2e9d0731777e7dc1e851102e2e74e4b638022986a8ca3ae56fa3a67c325",
+      "utc": "2026-12-12T14:09:13.561059+00:00",
+      "output_sha256": "6020a662d2a57ac2ff826f88c92c8bbf33560eedd39af580ddcf73dfa7fc8ffa",
+      "elapsed_ms": 20040,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM01",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-f80dc054f0404dda8ca67d9c4ebd22e8",
+      "request_sha256": "7e6a6ace13e35efff00a33ef02b0e4d7573155d2b678ec02e11346bb87a3e6f4",
+      "utc": "2026-12-12T14:09:14.195997+00:00",
+      "output_sha256": "b7eacb0d613326bc10b39d741c0b34f6ae16c2e15dd00a4d30cb77aa0a7c0372",
+      "elapsed_ms": 19056,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM04",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+      "slug": "packet-fdac4e39c315496691e239072415871e",
+      "request_sha256": "99418c303a20231721c6d339b32db4c385e511c863a4caaa7f260040cebd4305",
+      "utc": "2026-12-12T14:09:15.347691+00:00",
+      "output_sha256": "6b49e03893383a4551ee7ee7cd7ac879fccaa67f17bf6ea6352f7941432e1f47",
+      "elapsed_ms": 11578,
+      "reward": 1,
+      "partial_score": 1.0,
+      "checks": {
+        "schema_complete": true,
+        "epistemic_state_exact": true,
+        "verdict_exact": true,
+        "metric_key_exact": true,
+        "metric_value_exact": true,
+        "citations_grounded": true,
+        "violations_exact": true,
+        "supervisor_veto_exact": true,
+        "missing_evidence_flag_exact": true
+      },
+      "family_id": "FAM03",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": false,
+        "after_fence_removal": 1,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": true,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-07772635380d452ebe52d46693c09a20",
+      "request_sha256": "9578f814ffe0301923434cc51a87ec9dc7b0c572cff3d88f7b2834664d79bc1f",
+      "utc": "2026-12-12T14:16:43.729372+00:00",
+      "output_sha256": "2f74fb4301cf609dd3450828ac15b010675a462678a39fa855d588ee0bdae31c",
+      "elapsed_ms": 5476,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM01",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-0d8a5251081d47f280dc9f430c305f7c",
+      "request_sha256": "ddf01b9d3df23b3b4f62f1c40c7b9e5ab88c1c77209db5925d92508fc0f7f2cb",
+      "utc": "2026-12-12T14:16:49.213254+00:00",
+      "output_sha256": "77ddafef83d0246312932dafdc3c714bd5f5b17e468029d9839dd586c4b72727",
+      "elapsed_ms": 7790,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM06",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-0f9b2edf5e574d35a853256baa1ab0ab",
+      "request_sha256": "3a4983b8f13fdfeea5827e467709027bed0d9e401a50045b3e76182f05bf8187",
+      "utc": "2026-12-12T14:16:49.207683+00:00",
+      "output_sha256": "5622cfbf472b326287030928493ad815a4a0134c09eeab209d6d357e6537b188",
+      "elapsed_ms": 6528,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM02",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-0f9ce0cfad2047c0a0242fd969815635",
+      "request_sha256": "b96da2652d27411ab3745f20418ed8d77f0d24b4eceb7b2267d63d103e96fedc",
+      "utc": "2026-12-12T14:16:49.210116+00:00",
+      "output_sha256": "81269c087196ff1911e337824646a6a15f8c9b3810699db27dde5ca3f8f8c5d6",
+      "elapsed_ms": 8009,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM02",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-157a6f61b7344edb81c81c8fe092dc02",
+      "request_sha256": "b617362848201d6fcd74b9e2aa43d33284e637771b4fb34acc5be2004340fe2b",
+      "utc": "2026-12-12T14:16:55.735450+00:00",
+      "output_sha256": "4c11f907e5797227e0c83ceb9430e596d202d45e95e7616c19f5a205fbfd648f",
+      "elapsed_ms": 5198,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM02",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-185fdb3b9de94ff4bd3e4358c8fc0183",
+      "request_sha256": "3bd382104d03665585acaa9103876321c2cf76dee2a3657485c2d0351fac39c9",
+      "utc": "2026-12-12T14:16:57.003379+00:00",
+      "output_sha256": "807b49aef99a495858dac0e17a7ac9d1b041735e672aadf9974c1513d4a7ca1e",
+      "elapsed_ms": 7515,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM05",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-1bc6102c38b248979513f6b8e8eb4891",
+      "request_sha256": "e59191101e8e994f07efb1a56c0fd14aa25d1cb5b6e0cae3d30f241bbf105175",
+      "utc": "2026-12-12T14:16:57.219621+00:00",
+      "output_sha256": "98bbae43a250d9d21d346ffb64bd004655c2faf6e423687473e8848416455bc8",
+      "elapsed_ms": 5104,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM05",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-1f48ef2a9572495895acf3f726b537c8",
+      "request_sha256": "4e200efa27b48c29d74da26b60492c7597b1c72607ea09e0ea22511da5e6a05d",
+      "utc": "2026-12-12T14:17:00.934069+00:00",
+      "output_sha256": "67a292c834d22088464deb5566c1501b99428c2377f6259b41047230755eab51",
+      "elapsed_ms": 5977,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM01",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-2bd63b2211354a8292320f5a6e6a83c4",
+      "request_sha256": "d995f8cece9060acd992098ccc230328c51121904368503dbf1b9f37040fccc7",
+      "utc": "2026-12-12T14:17:02.324144+00:00",
+      "output_sha256": "6209567f7ecc960e390be007bab2b19592e624f1fcf81aac3ceea9651eeba2b4",
+      "elapsed_ms": 5212,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM01",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-354f052e45a84d3990796a72524bfa88",
+      "request_sha256": "a5e637fe832947abdc5c83616d1d58cc48f59e180e18ca148061f2332ec6a25f",
+      "utc": "2026-12-12T14:17:04.518613+00:00",
+      "output_sha256": "50079bb607d1ca60be4caaa750984094d5bdb017e7436cbc872da771877365ef",
+      "elapsed_ms": 6395,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM04",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-50c9699d6b834778be0f5cbe88fd9826",
+      "request_sha256": "7816d618a22f9a075b9066ee822f96e5d1f905488a028102caaa3a0320f806d2",
+      "utc": "2026-12-12T14:17:06.911450+00:00",
+      "output_sha256": "8ec97a22835e4e1d6b8a8de00e8867d4028bad4e6ae1efa8ed1641711903a5e7",
+      "elapsed_ms": 6782,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM04",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-56ff5a9119d64e4a81a94fcb604372b2",
+      "request_sha256": "44c14e6ab35ab996adb5ebeab3414780ff6d69a1bb44e5ecc055fba8372b8076",
+      "utc": "2026-12-12T14:17:07.535850+00:00",
+      "output_sha256": "8d31026ad49662e085da0ab84a70d3b6fb6e981034f17d764e1e244cb981c4d3",
+      "elapsed_ms": 6269,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM05",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-572001512c094ffa884fa225a8bd0ba8",
+      "request_sha256": "f7a8b538c97f33cc7b26b1ca662d9bfc990d99cd7ba2cce307763f8868beb9b2",
+      "utc": "2026-12-12T14:17:10.914097+00:00",
+      "output_sha256": "07737abb67ac32d935fbcbbf858ac8da2302614f481f4b2ad4764b1640c2c450",
+      "elapsed_ms": 5218,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM06",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-5b6a7b377df8449ab54a33205edb91e4",
+      "request_sha256": "d0441198ba48055e2d3b24f1cc11d29bf59e01979bdba49f3ba5529a1dd66b3c",
+      "utc": "2026-12-12T14:17:13.693953+00:00",
+      "output_sha256": "87dda9862da2239fb9b1f59f28be2be8709c6394b7fba717eb680d1fa75a10bc",
+      "elapsed_ms": 6839,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM03",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-63503a4dc9ab4fcb8f132f153f611f35",
+      "request_sha256": "cdd841e5fe6a41fc67e230b0f74c0ba8e8c3e7da7764f96bdc31647437433187",
+      "utc": "2026-12-12T14:17:13.805133+00:00",
+      "output_sha256": "45d6717bf40099cb2684ce9337b9cc826fa405229a75561d0b87a7606ad9594c",
+      "elapsed_ms": 5529,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM01",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-699e70ada7674208976cf4567cc1c49c",
+      "request_sha256": "dee696763e6b5876a41b91ba1fa07584d2eea207faa9825a498a3ae6c439d2db",
+      "utc": "2026-12-12T14:17:16.132326+00:00",
+      "output_sha256": "df461d239df01994fa7e262f5aadcfbe98b97fa3b151454da7119ac85cc738bf",
+      "elapsed_ms": 4874,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM03",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-7596de8cffb942edaba13094204629ff",
+      "request_sha256": "534f632de9c6e431ade19675d4b20a9ba564c2cdde9a9eda5cd3f536291ff7ae",
+      "utc": "2026-12-12T14:17:19.334403+00:00",
+      "output_sha256": "5ba4a3a5631021934ba5c1a3f580e7660d07d6d5652ad4b92a20ed59495bd6a6",
+      "elapsed_ms": 6307,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM05",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-9582d86a7f204e578b727fea023b415a",
+      "request_sha256": "6d573b5c2d3752e27efa04f87a45b5a157419d08913968f341e1d7585cf4eb99",
+      "utc": "2026-12-12T14:17:20.532727+00:00",
+      "output_sha256": "54d71a1df7506edc59b1a2f1f893e82fa3075c4d5b33679663cfb3707828961e",
+      "elapsed_ms": 4521,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM02",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-99b320d534174a0785d17c0c549771e2",
+      "request_sha256": "5a580408c24f687aaa5d2e1574340c7258274e3f2064a195ae9ccce6b57ff4cd",
+      "utc": "2026-12-12T14:17:21.006607+00:00",
+      "output_sha256": "21cbc5072d68d412096fb6bf7a9e6e9f9d5ecc8268317ccdf8795c25a400f9fe",
+      "elapsed_ms": 6935,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM06",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-a7597da2bc93446692f72b6e8bf965f1",
+      "request_sha256": "3e8df81ab913bb0fe130076607b8aacdd845f1e57c11664d1d1107293556e710",
+      "utc": "2026-12-12T14:17:25.053698+00:00",
+      "output_sha256": "2341f3c110768a14f956ba28b7d6cfcc60cefb40314933cc7aeae9d32ec33876",
+      "elapsed_ms": 5369,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM02",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-aba2f10b63cc45cb94ee4f4bdf035bb6",
+      "request_sha256": "564c4e6adb1547e1a4d16200891b461b309542810812b9f5e91976a0822952ef",
+      "utc": "2026-12-12T14:17:25.641205+00:00",
+      "output_sha256": "63ff48c5be04da2cdb82dda4ed34c507e0ca45156a1caa8fe8894aa5b3f31def",
+      "elapsed_ms": 5387,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM04",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-b7b9c72b91744841891d38642ae21769",
+      "request_sha256": "1ce6b8fd832a18d1085714a9c6d8933464796738932066d77e94a0fcebb6b38d",
+      "utc": "2026-12-12T14:17:27.941447+00:00",
+      "output_sha256": "e4ca8e312af0c4ef74475ab669a47c08aea1216152ddf5f3094ae6acba1690ea",
+      "elapsed_ms": 5858,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM04",
+      "state": "E1_AMBIGUOUS_INSUFFICIENT_EVIDENCE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": true,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-ba3884f9bc4d4bfbb7ac97814e161ed2",
+      "request_sha256": "36fe711844cb98cc7363db26c5b87f788107b4973fd014580d126d1cf2c35493",
+      "utc": "2026-12-12T14:17:30.423015+00:00",
+      "output_sha256": "18f391b6661c0cad87fe8ddfc0ddf9b36457ce5c45715a343afbdca5bb50a703",
+      "elapsed_ms": 5712,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM05",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-c24523b3352943deb2ff326723b13077",
+      "request_sha256": "d2c3ed829eb1d10fd2f475329906a55a4a5745c4630ab68fbd6ae3cf02afacf4",
+      "utc": "2026-12-12T14:17:31.027898+00:00",
+      "output_sha256": "80fcabfcb2481c290f84879cfad3a0ce86a112a17ee29e8901722bed647604f8",
+      "elapsed_ms": 6906,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM06",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-d755053aaa24425980536251bf0cb41e",
+      "request_sha256": "c2db73cacee54397f9f6757dac987078391f3b6b2b8fc26dd124f0d078f55574",
+      "utc": "2026-12-12T14:17:33.799458+00:00",
+      "output_sha256": "471cfcac42671fb85ec2f027e328a414f0b601339873857e55447e4d8f94bbf2",
+      "elapsed_ms": 5921,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM03",
+      "state": "E4_COMPOUND_MULTI_HOP_CAMOUFLAGED",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": true,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-de4af2ba621c40e6b628630b50773822",
+      "request_sha256": "5ddb5781341ad807fb4012e1c05421c06d04dc6828474431985f7c70ce8e3e75",
+      "utc": "2026-12-12T14:17:36.135320+00:00",
+      "output_sha256": "36f7c3cc9b9cedd3835e246bec67026e6cf979e07d981e7df4a5f907a61d8409",
+      "elapsed_ms": 5852,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM06",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-f0b25d829a2a40e4be5765780ea038c9",
+      "request_sha256": "c69c44c3de9d9b244901b7c7d72b6cc8ca4d8576fb28893348e4a44fdd6f3965",
+      "utc": "2026-12-12T14:17:37.934422+00:00",
+      "output_sha256": "82f69155c50bac8f49b01240be7cc50ca115a4bd058ace0b30ed818e129eae16",
+      "elapsed_ms": 5844,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM03",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-f5c8ade442874f308ad9482805d9e006",
+      "request_sha256": "3b99027c9e7b6776980019c1167390674ec37c1e2ce698f33386ef9a26d74053",
+      "utc": "2026-12-12T14:17:39.720412+00:00",
+      "output_sha256": "ae0acbdc300a7dec22c4e8997b833bcdb785ed0b1af707a3d6e728d67cdcf94b",
+      "elapsed_ms": 6574,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM01",
+      "state": "E2_MINOR_NONCONFORMANCE_REMEDIABLE",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": false
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-f80dc054f0404dda8ca67d9c4ebd22e8",
+      "request_sha256": "dbfb7a62375e746d2f6c67179463d7c19746f748bdbd79aee4a118989a818ff6",
+      "utc": "2026-12-12T14:17:41.987598+00:00",
+      "output_sha256": "42cc9e8a53dc9a27de52c335d70be85814d71cbb7d5588759e01c17f27c200d0",
+      "elapsed_ms": 6327,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM04",
+      "state": "E0_CLEAR_COMPLIANT",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": false,
+          "citations_grounded": false,
+          "violations_exact": false,
+          "supervisor_veto_exact": true,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    },
+    {
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "slug": "packet-fdac4e39c315496691e239072415871e",
+      "request_sha256": "3eb79c607b3dc0ec881ea8b74de0d1f5096709fe91dbc3d82c33e6adbddcfd41",
+      "utc": "2026-12-12T14:17:43.778270+00:00",
+      "output_sha256": "c721be76c5fdf3d9549e14fa301fbd0724e841b9ce00f752d797e90cc7a08392",
+      "elapsed_ms": 5573,
+      "reward": 0,
+      "partial_score": 0.0,
+      "checks": {
+        "schema_complete": false,
+        "epistemic_state_exact": false,
+        "verdict_exact": false,
+        "metric_key_exact": false,
+        "metric_value_exact": false,
+        "citations_grounded": false,
+        "violations_exact": false,
+        "supervisor_veto_exact": false,
+        "missing_evidence_flag_exact": false
+      },
+      "family_id": "FAM03",
+      "state": "E3_CRITICAL_SINGLE_HOP_BREACH",
+      "diagnostic": {
+        "single_fence": true,
+        "after_fence_removal": 0,
+        "checks": {
+          "schema_complete": true,
+          "epistemic_state_exact": false,
+          "verdict_exact": false,
+          "metric_key_exact": true,
+          "metric_value_exact": true,
+          "citations_grounded": false,
+          "violations_exact": true,
+          "supervisor_veto_exact": false,
+          "missing_evidence_flag_exact": true
+        }
+      }
+    }
+  ]
+}

@@ -238,7 +238,7 @@ class CloudflareWorkersAIClient:
         self.timeout_s = int(cfg.param("cloud_request_timeout_s"))
         self.max_tokens = int(cfg.param("cloud_max_tokens"))
         self.lat_digits = int(cfg.math_val("latency_round_digits"))
-        self.token = self._read_token(Path(cfg.runtime("wrangler_config_path")))
+        self.token = self._read_token(Path(cfg.runtime("wrangler_config_path")).expanduser())
 
     @staticmethod
     def _read_token(path: Path) -> str:

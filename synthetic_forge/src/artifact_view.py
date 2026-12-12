@@ -1,6 +1,7 @@
 """Build a geometry-only view of trusted generator output and compare supplied orientations."""
 from decimal import Decimal
 from xml.etree import ElementTree as ET
+import re
 
 # Only reconstruct geometry. Text, styles, comments, IDs and embedded scripts are excluded.
 FIELDS = {
@@ -13,6 +14,8 @@ FIELDS = {
 }
 
 def geometry_view(svg, cfg):
+    # Some archived drawings have a bare ampersand in a discarded text label.
+    svg = re.sub(r"&(?=\s)", "&amp;", svg)
     root = ET.fromstring(svg)
     view = ET.Element("svg", {"xmlns":"http://www.w3.org/2000/svg", "viewBox":root.attrib["viewBox"]})
     for elem in root:

@@ -47,7 +47,7 @@ jobs:
           PY
       - name: Run container isolation and synthetic forge AST/naming gates
         run: |
-          pytest -v tests/test_container_isolation_audit_gate.py
+          pytest -v tests/
           pytest -v synthetic_forge/tests/test_synthetic_forge_gates.py -k "ast or naming"
       - name: Check external links with lychee
         uses: lycheeverse/lychee-action@v2

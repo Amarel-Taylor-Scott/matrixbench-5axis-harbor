@@ -6,3 +6,7 @@ __pycache__/
 *sealed*
 *private_holdout*
 .DS_Store
+
+/build/
+/synthetic_forge/build/
+/matrix_engine/telemetry/

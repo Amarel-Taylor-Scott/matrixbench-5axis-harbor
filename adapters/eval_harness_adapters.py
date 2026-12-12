@@ -7,6 +7,8 @@ deterministic verifier contract. All scoring delegates to each task's tests/test
 from __future__ import annotations
 
 import json
+import os
+from tempfile import TemporaryDirectory
 import subprocess
 import sys
 from pathlib import Path
@@ -35,22 +37,27 @@ def discover_matrix_tasks(tasks_root: Path) -> list[dict[str, Any]]:
 
 
 def grade_candidate_submission(task_dir: Path, submission_payload: dict[str, Any], output_filename: str) -> dict[str, Any]:
-    """Execute the task's native deterministic pytest verifier against a structured payload."""
-    out_file = task_dir / "workspace" / output_filename
-    out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.write_text(json.dumps(submission_payload, indent=2) + "\n", encoding="utf-8")
-    proc = subprocess.run(
-        [sys.executable, "-m", "pytest", "-q", str(task_dir / "tests" / "test_outputs.py")],
-        cwd=str(task_dir),
-        capture_output=True,
-        text=True,
-    )
-    return {
-        "task_id": task_dir.name,
-        "passed": proc.returncode == 0,
-        "returncode": proc.returncode,
-        "summary": (proc.stdout.strip().splitlines() or [""])[-1],
-    }
+    """Run a trusted, checked-out development verifier. Treat a missing reward as an error."""
+    if output_filename != "matrix_verdict.json":
+        raise ValueError("Expected matrix_verdict.json")
+    task_dir = task_dir.resolve(strict=True)
+    with TemporaryDirectory() as tmp:
+        base = Path(tmp)
+        output = base / output_filename
+        output.write_text(json.dumps(submission_payload, allow_nan=False), encoding="utf-8")
+        details = base / "details.json"
+        reward = base / "reward.txt"
+        proc = subprocess.run(
+            [sys.executable, "-I", str(task_dir / "tests/test_outputs.py")],
+            env={**os.environ, "HARBOR_OUTPUT_PATH": str(output),
+                 "HARBOR_REWARD_TXT": str(reward), "HARBOR_REWARDS_JSON": str(details)},
+            cwd=tmp, capture_output=True, text=True, check=True,
+        )
+        result = json.loads(details.read_text(encoding="utf-8"))
+        if result["reward"] not in (0, 1) or str(result["reward"]) != reward.read_text().strip():
+            raise ValueError("Inconsistent verifier result")
+        return {"task_id": task_dir.name, "passed": bool(result["reward"]),
+                "returncode": proc.returncode, "summary": result["checks"], **result}
 
 
 def export_inspect_ai_dataset(tasks_root: Path) -> list[dict[str, Any]]:

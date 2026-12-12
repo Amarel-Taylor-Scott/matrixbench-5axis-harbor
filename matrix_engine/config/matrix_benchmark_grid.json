@@ -107,11 +107,12 @@
         "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
         "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
       ],
-      "max_tokens": 2048,
+      "max_tokens": 6144,
       "timeout": 100,
       "workers": 3,
       "ms": 1000,
-      "system": "Review the synthetic packet. Return exactly one JSON object using the provided schema and codebook, with no surrounding prose. The dates, units and policies are specific to this exercise."
+      "system": "Review the synthetic packet. Return exactly one JSON object using the provided schema and codebook, with no surrounding prose. The dates, units and policies are specific to this exercise.",
+      "final_budget_overrides": {}
     }
   },
   "pii_forbidden_patterns": [

@@ -20,15 +20,15 @@ from universal_matrix_engine import (  # noqa: E402
     verify_matrix_payload,
 )
 
-HARBOR_PYTHON = "/home/username/.local/share/uv/tools/harbor/bin/python"
+HARBOR_PYTHON = os.environ.get("HARBOR_PYTHON", sys.executable)
 ALLOWED_IDENTITIES = {0, 1, -1, 0.0, 1.0}
 
 
-def test_compile_30_matrix_tasks_and_harbor_validation() -> None:
+def test_compile_30_matrix_tasks_and_harbor_validation(tmp_path) -> None:
     manifest = compile_matrix_harbor_suite(
         grid_path=ROOT / "config" / "matrix_benchmark_grid.json",
         payloads_path=ROOT / "config" / "matrix_families_payload.json",
-        output_dir=ROOT / "tasks",
+        output_dir=tmp_path / "tasks",
     )
     assert manifest["total_tasks"] == 30
 
@@ -47,7 +47,7 @@ def test_compile_30_matrix_tasks_and_harbor_validation() -> None:
             for pat in grid.pii_patterns:
                 assert not re.search(pat, content), f"PII pattern {pat} in {txt_file}"
 
-    # Native Harbor 0.20.0 validation across all 15 tasks
+    # Native Harbor 0.20.0 validation across all 30 tasks
     check_code = (
         "import sys; from pathlib import Path; "
         "from harbor.models.task.task import Task; "
@@ -69,7 +69,7 @@ def test_noop_zero_constant_baselines_fail_and_reference_100() -> None:
         noop_ok += verify_matrix_payload({}, exp, ws_files)["reward"]
 
         # Run actual Harbor test_outputs.py against solution/solve.sh output
-        tdir = Path(t["path"])
+        tdir = ROOT / "tasks" / t["slug"]
         solve_text = (tdir / "solution" / "solve.sh").read_text(encoding="utf-8")
         ref_body = solve_text.split("<<'EOF' > /app/output/matrix_verdict.json\n", 1)[1].rsplit("\nEOF", 1)[0]
         with tempfile.TemporaryDirectory() as td:

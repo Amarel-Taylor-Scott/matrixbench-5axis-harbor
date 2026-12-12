@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.290 --> 00:00:02.850
+The job offer says the employer pays the fee.
+
+00:00:03.100 --> 00:00:06.387
+So why is the worker’s first paycheck forty dollars short?
+
+00:00:07.357 --> 00:00:11.703
+If the worker paid, flag it. If the employer paid, clear it.
+
+00:00:11.953 --> 00:00:13.814
+No pay slip? Ask for it.
+
+00:00:14.790 --> 00:00:18.294
+Taylor’s red team study earned an honorable mention on Kaggle.
+
+00:00:18.544 --> 00:00:22.550
+It led to DueCare, an open source project for migrant workers.
+
+00:00:23.523 --> 00:00:28.475
+FieldOps asks an agent to make a decision, show the amount, and cite the files.
+
+00:00:28.725 --> 00:00:30.995
+Then, explain what happens next.
+
+00:00:31.957 --> 00:00:37.774
+On thirty public cases, G P T O S S got twenty-eight verdicts right.
+
+00:00:38.024 --> 00:00:40.724
+Only sixteen answers passed every check.
+
+00:00:41.690 --> 00:00:47.442
+DeepSeek passed all thirty. Gemma passed none, even with its formatting fixed.
+
+00:00:47.692 --> 00:00:51.601
+We gave them the text. Finding the files is a separate test.
+
+00:00:52.590 --> 00:00:56.279
+We're proposing three hundred to five hundred new tasks,
+
+00:00:56.279 --> 00:00:57.509
+with independent reviewers.
+
+00:00:57.758 --> 00:00:59.717
+Seventy percent would stay private.
+
+00:01:00.690 --> 00:01:03.552
+Take a correct answer and remove one citation.
+
+00:01:03.802 --> 00:01:06.993
+Run the grader and see what changes. The code is open.
