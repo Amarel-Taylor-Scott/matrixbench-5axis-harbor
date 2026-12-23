@@ -262,7 +262,7 @@
     "sealed_holdout_dir": "../unpublished-evaluation/records",
     "harbor_expanded_dir": "build/tasks",
     "telemetry_dir": "build/receipts",
-    "s3_archive_uri": "s3://teleion-flexible-fabric-cas-558037577736/datasets/matrixbench-v2",
+    "s3_archive_uri": "s3://YOUR-BUCKET/datasets/matrixbench-v2",
     "cloudflare_account_id": "333b665a0a9c9bfefb92860037e603d5",
     "wrangler_config_path": "~/.config/.wrangler/config/default.toml",
     "cloud_models": [

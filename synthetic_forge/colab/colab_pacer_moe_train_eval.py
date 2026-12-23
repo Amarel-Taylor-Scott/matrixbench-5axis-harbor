@@ -269,7 +269,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--parquet", default="/run/media/username/New Volume/teleion_matrixbench_synthetic/matrixbench_synthetic_public_v2.parquet")
     ap.add_argument("--twins", default="/run/media/username/New Volume/teleion_matrixbench_synthetic/matrixbench_perturbation_twins_v2.parquet")
-    ap.add_argument("--out", default="/home/username/fellowship-and-kaggle-fund-pack/synthetic-matrix-forge/telemetry/pacer_moe_10seed_pytorch_eval.json")
+    ap.add_argument("--out", default="pacer_moe_10seed_pytorch_eval.json")
     ap.add_argument("--seeds", type=int, default=10)
     ap.add_argument("--epochs", type=int, default=90)
     args = ap.parse_args()

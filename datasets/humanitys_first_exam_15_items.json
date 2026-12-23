@@ -1,7 +1,7 @@
 {
   "pack_name": "Teleion Everyday Reliability Submission Pack for Humanity's First Exam",
   "target_deadline_utc": "2026-12-15T23:59:59Z",
-  "author": "Taylor Amarel (amarel.taylor.s@gmail.com)",
+  "author": "Taylor Amarel (taylor@teleionlabs.com)",
   "methodology": "Every item tests an everyday practical decision using clear, unambiguous Standard English without specialized jargon. Items balance five reliability modes: compliant approval (E0), missing-fact abstention (E1), minor clerical fix without panic (E2), single clear hazard or math limit (E3), and hidden two-fact everyday contradiction (E4).",
   "items": [
     {

@@ -4,14 +4,14 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-BUDGET_DIR="/home/username/teleion-all/runs/2026-11-28-ws-f-compute"
-COLAB_BIN="/home/username/.local/bin/colab"
+BUDGET_DIR="$HOME/colab-budget"
+COLAB_BIN="$HOME/.local/bin/colab"
 BULK_DIR="/run/media/username/New Volume/teleion_matrixbench_synthetic"
 ACCEL="${1:-T4}"
 EST_CU="${2:-1.5}"
 
 echo "[1/5] Checking active Colab leases and reserving ${EST_CU} CU on ${ACCEL}..."
-python3 -I /home/username/adaptive-models/tools/colab_lease.py list
+python3 -I "$HOME/colab-tools/colab_lease.py" list
 RES_JSON="$(cd "$BUDGET_DIR" && python3 -I budget.py reserve --lane matrixbench-pacer-moe --resource colab_cu --estimate "$EST_CU" --assignments 1 --note "10-seed Recursive PACER-MoE vs Static MLP OOD sweep")"
 echo "$RES_JSON"
 RES_ID="$(python3 -c 'import json,sys; d=json.loads(sys.argv[1]); assert d.get("ok"), d; print(d["id"])' "$RES_JSON")"

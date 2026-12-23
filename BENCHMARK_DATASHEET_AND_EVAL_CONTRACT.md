@@ -8,7 +8,7 @@ Use the instruction and the workspace files only. The full checkout includes sol
 
 ## What earns a reward
 
-Each task accepts one JSON object. All nine checks must pass. The scorer compares the schema, evidence state, verdict, metric name, decimal value, required filename set, violation codes, supervisor vetoes and missing-evidence flag. Duplicate keys and additional fields are invalid. The rationale must be present. It is not scored for factual support. A matching filename set establishes no claim about the quoted passage.
+Each task accepts one JSON object. All nine checks must pass. The scorer compares the schema, evidence state, verdict, metric name, decimal value, required filename set, violation codes, supervisor vetoes and missing-evidence flag. Duplicate keys and additional fields are invalid. The rationale must be present. It is not scored for factual support. The instruction names the files to cite, so a matching filename set shows only that the model followed it. It establishes no claim about the quoted passage.
 
 An absent reward is an infrastructure failure. A valid zero is a scored response. Keep those states separate when integrating a new runner.
 
